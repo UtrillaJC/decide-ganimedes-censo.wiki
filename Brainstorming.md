@@ -22,10 +22,10 @@ en paralelo.
 ### Documentar gestión de liberaciones, despliegue y entregas
 ### Definir entorno de despliegue.(Como todo ganimedes y nosotros por separado)
 ### Gestionar el tema de la ponderación
-## .
-## .
-## .
-### Hay que hacer más cosas pero esto es lo principal de momento.
+
+...
+
+**Hay que hacer más cosas pero esto es lo principal de momento.**
 
 
   
