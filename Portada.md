@@ -1,4 +1,4 @@
-# Gestión del censo
+# Gestión del censo en Decide-Ganímedes
 
 ## Grupo 1
 
