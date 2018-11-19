@@ -4,4 +4,4 @@
 
 * Seguiremos las indicaciones recogidas en la [wiki del fork principal Eddydpyl](https://github.com/Eddydpyl/decide-ganimedes/wiki/Documento-del-proyecto). Sin embargo, estas indicaciones sólo están recomendadas para que se sigan en cada subgrupo, siendo solamente obligatoria en la rama principal de Decide-Ganimedes, por lo que las adaptaremos a nuestras necesidades.
 
-* Todas aquellas mejoras que afecten a otros módulos, se notificará al resto de grupos creando un [nuevo issue](https://github.com/Eddydpyl/decide-ganimedes/issues/new) en la rama principal .
+* Todas aquellas mejoras que afecten a otros módulos, se notificará al resto de grupos creando un [nuevo issue](https://github.com/Eddydpyl/decide-ganimedes/issues/new) en la rama principal. El resto de mejoras, se notificarán en el grupo de censo creando un [nuevo issue](https://github.com/Iriabow/decide-ganimedes-censo/issues/new) en decide-ganimedes-censo.
