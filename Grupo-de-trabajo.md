@@ -11,4 +11,6 @@
 * [Romero Esparraga, David](https://github.com/davidromesp):
 * [Utrilla Martín, Juan Carlos](https://github.com/kain90/): 
 
+[FALTA DEFINIR IMPLICACIÓN]
+
 ## Enlaces de interés
