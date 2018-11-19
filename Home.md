@@ -6,3 +6,7 @@
 
 * **Mejoras a desarrollar**: todas aquellas mejoras que afecten a otros módulos, se notificará al resto de grupos creando un [nuevo issue](https://github.com/Eddydpyl/decide-ganimedes/issues/new) en la rama principal. El resto de mejoras, se notificarán en el grupo de decide-ganimedes-censo creando un [nuevo issue](https://github.com/Iriabow/decide-ganimedes-censo/issues/new).
 
+### Índice:
+
+* [Portada](https://github.com/Iriabow/decide-ganimedes-censo/wiki/Portada)
+
