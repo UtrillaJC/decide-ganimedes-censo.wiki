@@ -1,4 +1,5 @@
 ### Documentar entorno de trabajo.
+  * Python con Django.
   * Pycharm.
   * Docker.
   * Cualquier sistema operativo.
