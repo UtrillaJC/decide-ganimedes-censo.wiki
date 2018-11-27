@@ -2,7 +2,7 @@
 
 ## Grupo 1
 
-## ID de opera: 24
+## ID de opera: [129](http://opera.eii.us.es/egc/public/trabajo/ver/id/129)
 
 ## Miembros del grupo
 
