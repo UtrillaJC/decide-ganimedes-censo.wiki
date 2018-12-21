@@ -1,0 +1,19 @@
+Hemos gestionado las incidencias a través de los issues de Github. Por regla general, cada issue se debe asociar a una tarea concreta (bug, funcionalidad, etc) y se incluye en un tablero Kanban, que controla el estado en el que se encuentra cada una. Cada estado se define una columna del tablero Kanban. A continuación detallamos cada una de ellas:
+
+* Pendientes de hacer: se incluyen aquellas tareas (issues) que todavía no han comenzado.
+* En proceso: se incluyen aquellas tareas que están en desarrollo.
+* En revisión: se incluyen aquellas tareas en las que su implementación está en proceso de verificación. 
+* Pendiente de subir a master (censo): tareas que están pendiente de subir a la rama principal de censo (master).  
+* Pendiente Pull-Request: tareas que están preparadas para ser subidas al repositorio principal (decide-ganimedes).
+* En decide-ganimedes (master): tareas que están subidas al fork principal (decide-ganimedes).  
+
+En cuanto a el título de cada issue, el grupo decide-ganimedes ha establecido que deben ser breve y conciso, teniendo que llevar una descripción que describa el problema con el suficiente detalle como para que alguien ajeno pueda abordarlo.
+
+Las etiquetas utilizadas vienen definidas en [decide-ganimedes](https://github.com/decide-ganimedes/decide-ganimedes/wiki/Documento-del-proyecto#etiquetas-prioridades-y-tipos). 
+
+El issue se cierra cuando una tarea se incluye en la columna "En decide-ganimedes (master)", cerrándose de forma manual y haciendo una referencia al commit que lo cierra.
+
+¿Qué ocurre si surgen algún problema del tipo bug una vez cerrado un issue? Se crea un nuevo issue añadiendole la etiqueta de error correspondiente. Para más información, 
+consultar el siguiente enlace:
+
+https://github.com/decide-ganimedes/decide-ganimedes/wiki/Documento-del-proyecto#etiquetas-prioridades-y-tipos	
