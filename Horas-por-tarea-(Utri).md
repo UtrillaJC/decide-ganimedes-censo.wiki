@@ -11,13 +11,13 @@ Donde TE es el tiempo estimado, y TR el tiempo que se ha tardado realmente.
 
  ### M1
 
- * Estudio del despliegue con Docker #16, TE: 2h, TR: 2h
- * Desarrollo de script de docker - versión 1.0 #16, TE: 5h, TR: 9h
-   Descripción: se ha tardado más de la cuenta debido a problemas de configuración con el equipo y aprendizaje del lenguaje de Scripting Bash.
- * Despliegue de Docker en local #16, TE: 2h, TR: 2h
-   Despliegue: con mi compañero Jesús, hemos configurado docker para que el despliegue se haga desde local. 
- * Tutoría con Antonio Resinas, TE #16: 45m, TR: 45m
-   Descripción: me ha servido para mejorar la comprensión del funcionamiento de Docker.
+ * **Estudio del despliegue con Docker #16**, TE: 2h, TR: 2h
+ * **Desarrollo de script de docker - versión 1.0 #16**, TE: 5h, TR: 9h
+   **Descripción**: se ha tardado más de la cuenta debido a problemas de configuración con el equipo y aprendizaje del lenguaje de Scripting Bash.
+ * **Despliegue de Docker en local #16**, TE: 2h, TR: 2h
+   **Descripción**: con mi compañero Jesús, hemos configurado docker para que el despliegue se haga desde local. 
+ * **Tutoría con Antonio Resinas #16**, TE: 45m, TR: 45m
+   **Descripción**: me ha servido para mejorar la comprensión del funcionamiento de Docker.
   
 
  ### M2
