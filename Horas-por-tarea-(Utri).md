@@ -34,11 +34,10 @@ Donde TE es el tiempo estimado, y TR el tiempo que se ha tardado realmente.
    Descripción: revisión de toda la rama de Marta, redactados en los varios issues.
  * Corrección de plantillas de la rama Marta, TE: 1h, TR: 1h
    Descripción: debido a las últimas correcciones que indiqué a mis compañeros, he colaborado con Marta en la corrección del listado de censos para que sea más intuitivo.
- * Implementación de Importar censo #:
-
- * Implementación de Exportar censo #:
-
- * Implementación de addCustomCensus #: 
+ * Implementación de Importar censo #1, TE: 1h, TR: 1.5h
+ * Implementación de Exportar censo #2, TE: 2h, TR: 2h
+ * Implementación de addCustomCensus #14, TE: 4h, TR: 6h 
+   Descripción: se ha tardado más de la cuenta debido a la falta de experiencia en Django.
  * Ayuda con el equipo de autenticación con Docker #26, TE: 1h, TR: 1h
    Descripción: he colaborado para la resolución de un error del fichero docker-compose.yml.
  * 
