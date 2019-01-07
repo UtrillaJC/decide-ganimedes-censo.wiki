@@ -1,6 +1,6 @@
 ## Id poniendo todo lo que se os ocurra respecto a la gestión que hemos hecho despues se revisa.
 
-* A la hora de utilizar Git, deberíamos haber creado una rama de desarrollo para fusionar los cambios de las ramas de cada miembro del grupo decide-ganimedes-censo y no combinarlo directamente con master.
+* **Rama de desarrollo en Git**: a la hora de utilizar Git, deberíamos haber creado una rama de desarrollo para fusionar los cambios de las ramas de cada miembro del grupo decide-ganimedes-censo y no combinarlo directamente con master.
 
 * **Formularios y QuerySet**: hay que tener cuidado a la hora de trabajar con los formularios si necesitamos una serie de atributos. De no utilizarse, provocarán errores a la hora de hacer makemigrations y migrate. Para su correcto funcionamiento debemos usar los siguientes campos:
 
