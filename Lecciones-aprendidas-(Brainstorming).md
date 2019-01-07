@@ -77,11 +77,11 @@ Al hacer uso del script generado para realizar el despliegue de docker, se produ
 ![image](https://user-images.githubusercontent.com/9322398/50798518-f12ced00-12d8-11e9-940d-117d023c824e.png)
 
 
-En determinadas máquinas Linux (no en todas) aparecen errores en el despliegue debido a que el fichero docker-compose.yml se descarga determinadas versiones que causan conflictos con el resto de contenedores.
+En determinadas máquinas Linux (no en todas) aparecen errores en el despliegue debido a que el fichero `docker-compose.yml` se descarga determinadas versiones que causan conflictos con el resto de contenedores.
 
 **Sistema operativo de pruebas**: [Ubuntu Bionic Reaver 18.04 [x64]](http://releases.ubuntu.com/18.04/ubuntu-18.04.1-desktop-amd64.iso) 
 
-Desconozco porque ocurre, ya que a mi me pasó y lo solucioné editando el docker-compose.yml para que descargase una versión concreta y se solucionó, pero por diversos motivos, tuve que formatear mi equipo y al desplegarlo con la configuración del docker-compose.yml por defecto volvió a funcionar. No se si estará relacionado con las dependencias del sistema operativo local. 
+Desconozco porque ocurre, ya que a mi me pasó y lo solucioné editando el `docker-compose.yml` para que descargase una versión concreta y se solucionó, pero por diversos motivos, tuve que formatear mi equipo y al desplegarlo con la configuración del `docker-compose.yml` por defecto volvió a funcionar. No se si estará relacionado con las dependencias del sistema operativo local. 
 
 ### Visualización de errores de los contenedores:
 
