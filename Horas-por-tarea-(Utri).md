@@ -25,6 +25,8 @@ Donde TE es el tiempo estimado, y TR el tiempo que se ha tardado realmente.
    Descripción: por motivos de compatibilidad, en el entorno de desarrrollo voy a utililar sqlLite3.
  * Configuración de Heroku, TE: 2h, TR: 7h
    Descripción: con mi compañero Jesús, hemos intentado automatizar el despliegue en Heroku, pero no lo hemos conseguido por fallos en el localsettings.py.
+ * Correcciones de la rama principal, TE:1h, TR: 3h
+   Descripción: debido a que el resto de grupo no usaban bien los Pull Request, tuvimos que reunirnos 3 grupos para solventar varios errores cometidos a la hora de subir los cambios.
  
  ### M3
 
@@ -40,4 +42,3 @@ Donde TE es el tiempo estimado, y TR el tiempo que se ha tardado realmente.
    Descripción: se ha tardado más de la cuenta debido a la falta de experiencia en Django.
  * Ayuda con el equipo de autenticación con Docker #26, TE: 1h, TR: 1h
    Descripción: he colaborado para la resolución de un error del fichero docker-compose.yml.
- * 
