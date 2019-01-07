@@ -10,6 +10,7 @@ Donde TE es el tiempo estimado, y TR el tiempo que se ha tardado realmente.
 **Meted las tareas en milestone que corresponda**
 
  ### M1
+
  * Estudio del despliegue con Docker #16, TE: 2h, TR: 2h
  * Desarrollo de script de docker - versión 1.0 #16, TE: 5h, TR: 9h
    Descripción: se ha tardado más de la cuenta debido a problemas de configuración con el equipo y aprendizaje del lenguaje de Scripting Bash.
@@ -26,5 +27,18 @@ Donde TE es el tiempo estimado, y TR el tiempo que se ha tardado realmente.
    Descripción: con mi compañero Jesús, hemos intentado automatizar el despliegue en Heroku, pero no lo hemos conseguido por fallos en el localsettings.py.
  
  ### M3
- * Revisión de la interfaz de usuario de rama de Marta #18 #21 #22 #23 #25, TE: 2h, TR: 2.50h
+
+ * Integración con los cambios de decide-ganimedes, TE: 1h, TR: 1h
+   Descripción: debido a los errores cometidos en la gestión de la rama principal, hemos integrado todos los cambios y corregido diversos problemas de integración.
+ * Revisión de la interfaz de usuario de la rama Marta #18 #21 #22 #23 #25, TE: 2h, TR: 2.50h
    Descripción: revisión de toda la rama de Marta, redactados en los varios issues.
+ * Corrección de plantillas de la rama Marta, TE: 1h, TR: 1h
+   Descripción: debido a las últimas correcciones que indiqué a mis compañeros, he colaborado con Marta en la corrección del listado de censos para que sea más intuitivo.
+ * Implementación de Importar censo #:
+
+ * Implementación de Exportar censo #:
+
+ * Implementación de addCustomCensus #: 
+ * Ayuda con el equipo de autenticación con Docker #26, TE: 1h, TR: 1h
+   Descripción: he colaborado para la resolución de un error del fichero docker-compose.yml.
+ * 
