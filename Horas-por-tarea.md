@@ -2,7 +2,8 @@
 ```
 Usad el formato:
 
-Tarea #idIssue (si dicha tarea estuviera asociada a una issue), TE: x, TR: y.
+* Tarea #idIssue (si dicha tarea estuviera asociada a una issue), TE: x, TR: y.
+  Descripción: (si fuera necesaria, normalmente cuando no pertenece a una issue).
 
 Donde TE es el tiempo estimado, y TR el tiempo que se ha tardado realmente.
 ```
