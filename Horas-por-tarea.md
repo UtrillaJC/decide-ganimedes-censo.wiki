@@ -7,3 +7,9 @@ Usad el formato:
 
 Donde TE es el tiempo estimado, y TR el tiempo que se ha tardado realmente.
 ```
+**Meted las tareas en milestone que corresponda**
+ ### M1
+
+ ### M2
+
+ ### M3
