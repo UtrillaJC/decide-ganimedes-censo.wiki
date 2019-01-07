@@ -17,5 +17,7 @@ Donde TE es el tiempo estimado, y TR el tiempo que se ha tardado realmente.
    Descripción: me ha servido para mejorar la comprensión del funcionamiento de Docker.
 
  ### M2
+ * Testing de base de datos en local, TE:30m, TR:20m
+   Descripción: por motivos de compatibilidad, en el entorno de desarrrollo voy a utililar sqlLite3.
 
  ### M3
