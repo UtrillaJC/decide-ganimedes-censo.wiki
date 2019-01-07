@@ -2,3 +2,9 @@
 
 * A la hora de utilizar Git, deberíamos haber creado una rama de desarrollo para fusionar los cambios de las ramas de cada miembro del grupo decide-ganimedes-censo y no combinarlo directamente con master.
 
+* **Formularios y QuerySet**: hay que tener cuidado a la hora de trabajar con los formularios si necesitamos una serie de atributos. De no utilizarse, provocarán errores a la hora de hacer makemigrations y migrate. Para su correcto funcionamiento debemos usar los siguientes campos:
+
+              * ModelChoiceField en lugar de ChoiceField 
+              * ModelMutipleChoiceField en lugar de MultipleChoiceField.
+
+![image](https://user-images.githubusercontent.com/9322398/50795464-9c847480-12ce-11e9-94a8-b838efbe7bf2.png)
