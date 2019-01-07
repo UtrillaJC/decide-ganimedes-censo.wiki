@@ -13,11 +13,18 @@ Donde TE es el tiempo estimado, y TR el tiempo que se ha tardado realmente.
  * Estudio del despliegue con Docker #16, TE: 2h, TR: 2h
  * Desarrollo de script de docker - versión 1.0 #16, TE: 5h, TR: 9h
    Descripción: se ha tardado más de la cuenta debido a problemas de configuración con el equipo y aprendizaje del lenguaje de Scripting Bash.
- * Tutoría con Antonio Resinas, TE#16: 45m, TR: 45m
+ * Despliegue de Docker en local #16, TE: 2h, TR: 2h
+   Despliegue: con mi compañero Jesús, hemos configurado docker para que el despliegue se haga desde local. 
+ * Tutoría con Antonio Resinas, TE #16: 45m, TR: 45m
    Descripción: me ha servido para mejorar la comprensión del funcionamiento de Docker.
+  
 
  ### M2
  * Testing de base de datos en local, TE:30m, TR:20m
    Descripción: por motivos de compatibilidad, en el entorno de desarrrollo voy a utililar sqlLite3.
-
+ * Configuración de Heroku, TE: 2h, TR: 7h
+   Descripción: con mi compañero Jesús, hemos intentado automatizar el despliegue en Heroku, pero no lo hemos conseguido por fallos en el localsettings.py.
+ 
  ### M3
+ * Revisión de la interfaz de usuario de rama de Marta #18 #21 #22 #23 #25, TE: 2h, TR: 2.50h
+   Descripción: revisión de toda la rama de Marta, redactados en los varios issues.
