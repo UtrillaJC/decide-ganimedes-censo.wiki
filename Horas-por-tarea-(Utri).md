@@ -8,7 +8,11 @@ Usad el formato:
 Donde TE es el tiempo estimado, y TR el tiempo que se ha tardado realmente.
 ```
 **Meted las tareas en milestone que corresponda**
+
  ### M1
+ * Estudio del despliegue con Docker, TE: 2h, TR: 2h
+ * Desarrollo de script de docker - versión 1.0, TE: 5h, TR: 9h
+   Descripción: se ha tardado más de la cuenta debido a problemas de configuración con el equipo y aprendizaje del lenguaje de Scripting Bash.
 
  ### M2
 
