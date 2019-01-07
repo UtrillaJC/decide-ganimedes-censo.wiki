@@ -92,7 +92,7 @@ Desconozco porque ocurre, ya que a mi me pasó y lo solucioné editando el docke
 
 ### Solución:
 
-Tendréis que indicar manualmente en el docker-compose.yml qué versión de imagen tenéis que descargarse para que deje de dar conflicto. Eso se ve fácilmente observando los logs que devuelven los contenedores.
+Tendréis que indicar manualmente en el `docker-compose.yml` qué versión de imagen tenéis que descargarse para que deje de dar conflicto. Eso se ve fácilmente observando los logs que devuelven los contenedores.
 
 Buscaremos una imágen en **Docker Hub** que solucione esta incidencia. En este caso, se soluciona escribiendo la versión de **[PostgreSQL 11.1-alpine](https://hub.docker.com/_/postgres)** de **[Docker Hub](https://hub.docker.com/)** en el fichero `docker-compose.yml`
 
