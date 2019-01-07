@@ -10,9 +10,11 @@ Donde TE es el tiempo estimado, y TR el tiempo que se ha tardado realmente.
 **Meted las tareas en milestone que corresponda**
 
  ### M1
- * Estudio del despliegue con Docker, TE: 2h, TR: 2h
- * Desarrollo de script de docker - versión 1.0, TE: 5h, TR: 9h
+ * Estudio del despliegue con Docker #16, TE: 2h, TR: 2h
+ * Desarrollo de script de docker - versión 1.0 #16, TE: 5h, TR: 9h
    Descripción: se ha tardado más de la cuenta debido a problemas de configuración con el equipo y aprendizaje del lenguaje de Scripting Bash.
+ * Tutoría con Antonio Resinas, TE#16: 45m, TR: 45m
+   Descripción: me ha servido para mejorar la comprensión del funcionamiento de Docker.
 
  ### M2
 
