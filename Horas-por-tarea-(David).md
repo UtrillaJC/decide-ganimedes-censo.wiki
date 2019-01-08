@@ -27,9 +27,9 @@
 * Implementación de la funcionalidad addAllInCity #11, #10, #9 TE: 3h, TR: 3h.
 **Descripción**: Esta funcionalidad permitirá añadir a todos los usuarios de una misma ciudad al censo de una votación de forma automática. Incluye el testing del mismo en la aplicación, uso de restricciones y mensajes personalizados.
 * Implementación de la funcionalidad addAllBySex #12, #10, 9# TE: 3h, TR: 3h.
-**Descripción: Esta funcionalidad permitirá añadir a todos los usuarios de un mismo sexo al censo de una votación de forma automática. Incluye el testing del mismo en la aplicación. Incluye el testing del mismo en la aplicación, uso de restricciones y mensajes personalizados.
+**Descripción:** Esta funcionalidad permitirá añadir a todos los usuarios de un mismo sexo al censo de una votación de forma automática. Incluye el testing del mismo en la aplicación. Incluye el testing del mismo en la aplicación, uso de restricciones y mensajes personalizados.
 * Realización de los tests de JUnit de las funcionalidades anteriores #13, TE: 8h, TR: 12h.
-**Descripción: La familiarización y entendimiento de los mismos me ha llevado una buena parte del tiempo dedicado. En el archivo test.py, se han añadido 1 test positivo y dos negativos para las funcionalidades addAllRegistered, addAllInCity.
+**Descripción:** La familiarización y entendimiento de los mismos me ha llevado una buena parte del tiempo dedicado. En el archivo test.py, se han añadido 1 test positivo y dos negativos para las funcionalidades addAllRegistered, addAllInCity.
 * Subida de los cambios a git y solución de conflictos, TE: 1h, TR:3h.
 **Descripción**: Una vez subido los cambios y solucionados los conflictos en mi rama, los subí a nuestra rama master. Por motivos ajenos a nuestro grupo, tuve que revertir mis cambios a una versión anterior y volver a subir los cambios.
 * Gestión de Github, TE:4h, TR: 4h, gestión de incidencias, gestión del tablero Kanban, elaboración de tareas realizadas.
