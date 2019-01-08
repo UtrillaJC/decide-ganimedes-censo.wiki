@@ -1,7 +1,7 @@
 # Id poniendo todo lo que se os ocurra respecto a la gestión que hemos hecho despues se revisa.
 
 ## Rama de desarrollo en Git
-A la hora de utilizar Git, deberíamos haber creado una rama de desarrollo para fusionar los cambios de las ramas de cada miembro del grupo decide-ganimedes-censo y no combinarlo directamente con master.
+A la hora de utilizar Git, deberíamos haber creado una rama de desarrollo para fusionar los cambios de las ramas de cada miembro del grupo decide-ganimedes-censo y no combinarlo directamente con master. De esa forma, master estará siempre estable y en la rama de trabajo podremos combinar los cambios de funcionalidades parcialmente implementadas.
 
 ***
 
