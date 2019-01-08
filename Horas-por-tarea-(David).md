@@ -5,6 +5,7 @@
 * Familiarización con los comandos de git, clonación del proyecto decide TE: 2h, TR: 3h.
 
 * Preparación del Milestone 1, TE: 3h, TR: 3h.
+
 &nbsp;
 **Descripción**: Preparar la plantilla del Milestone 1, decidiendo las tareas que realizaré, y reunión con el grupo de trabajo para la elaboración de la misma.
 
