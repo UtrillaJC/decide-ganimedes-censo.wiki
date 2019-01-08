@@ -2,9 +2,11 @@
 * Familiarización y despligue de la aplicación con docker en Windows 10, TE: 4h, TR: 5h.
 **Descripción:** Instalación de docker for windows, aprendizaje de comandos y funcionamiento, corrección de errores y configuración del mismo.
 
-* Familiarización con los comandos de git, clonación del proyecto decide TE: 2h, TR: 3h.
+* Familiarización con los comandos de git, clonación del proyecto decide, TE: 2h, TR: 3h.
 
 * Preparación del Milestone 1, TE: 3h, TR: 3h.
+
+
 **Descripción**: Preparar la plantilla del Milestone 1, decidiendo las tareas que realizaré, y reunión con el grupo de trabajo para la elaboración de la misma.
 
  ### M2
