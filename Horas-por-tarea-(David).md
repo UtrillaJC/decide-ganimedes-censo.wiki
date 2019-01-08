@@ -4,7 +4,7 @@
 Donde TE es el tiempo estimado, y TR el tiempo que se ha tardado realmente.
 
  ### M1
-* Familiarización y despligue de la aplicación con docker en Windows 10, TE: 4h, TR: 5h. 
+* Familiarización y despligue de la aplicación con docker en Windows 10, TE: 4h, TR: 5h. &nbsp;
 **Descripción:** Instalación de docker for windows, aprendizaje de comandos y funcionamiento, corrección de errores y configuración del mismo.
 
 * Familiarización con los comandos de git, clonación del proyecto decide TE: 2h, TR: 3h.
