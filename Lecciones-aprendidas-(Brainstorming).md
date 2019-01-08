@@ -5,6 +5,14 @@ A la hora de utilizar Git, deberíamos haber creado una rama de desarrollo para 
 
 ***
 
+## No añadir identificadores de los issues en los mensajes de los commits
+
+Al principio se decidió que para mejorar la gestión de los issues en Docker, se añadiría una referencia de dicho issue en el mensaje de cada commit. Si es para un proyecto que no tiene ningún fork  puede ser una buena solución. El problema viene cuando dichos commits se suben al fork principal, ya que dichos issues hacen referencia al commit hijo y no al commit padre, por lo que al comprobar con qué issue corresponde, solo buscará issues en el fork en el que se encuentre, es decir, si estamos en un fork padre y miramos el issue en el commit, este hará una mala referencia pensando que es un issue del padre y no del hijo.
+
+
+***
+
+
 ## Comprendiendo el significado de Pull Request
 
 Cuando hacemos un fork, estamos haciendo una copia de ese repositorio del que sí somos propietarios. Al ser propietarios, podemos realizar cambios y subirlos.
