@@ -38,11 +38,30 @@ En Decide-Ganimedes-Censo hemos elegido dos entornos de desarrollo (IDE) dependi
 
 #### Instalación de PyCharm Professional 
 
-##### Descarga de la licencia:
+##### Descarga de la licencia
 
-Para descargar la licencia utilizaremos 
+- **Paso 1**: rellenamos los datos de [este formulario](https://www.jetbrains.com/shop/eform/students) utilizando el correo de la Universidad de Sevilla para obtener nuestra licencia. 
 
-##### Instalación de PyCharm Professional 18.04 sobre Ubuntu 18.04 Bionic Beaver [x64]: 
+   ![image](https://user-images.githubusercontent.com/9322398/50969949-438c2a80-14e0-11e9-9840-f33c7560cd12.png)
+
+- **Paso 2**: confirmamos la petición envíada por JetBrains redirigiendo a un documento de subscripción.
+
+   ![image](https://user-images.githubusercontent.com/9322398/50970113-cc0acb00-14e0-11e9-8ebb-33940192c16d.png)
+
+- **Paso 3**: aceptamos el documento de subscripción
+
+   ![image](https://user-images.githubusercontent.com/9322398/50970322-63701e00-14e1-11e9-930e-e908a0e37e54.png)
+
+- **Paso 4**: si todo ha salido bien, nos aparecerá un mensaje de aprobación de la solicitud. Acto seguido nos logueamos en la cuenta de JetBrains.
+
+   ![image](https://user-images.githubusercontent.com/9322398/50970482-c661b500-14e1-11e9-856d-74101dea470c.png)
+
+- **Paso 5**: nos aparecerá la licencia disponible y lista para descargar haciendo clic en **Download activation code**
+
+![image](https://user-images.githubusercontent.com/9322398/50970745-8fd86a00-14e2-11e9-96c6-bc1e099125a1.png)
+
+
+ ##### Instalación de PyCharm Professional 18.04 sobre Ubuntu 18.04 Bionic Beaver [x64]: 
 
 - **Paso 1**: Para evitar problemas con las dependencias del sistema operativo se ha optado por instalar como paquete snap. Podemos hacer de [dos formas](https://snapcraft.io/pycharm-professional):
 
