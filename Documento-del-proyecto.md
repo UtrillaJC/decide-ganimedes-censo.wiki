@@ -11,34 +11,35 @@
 * [Romero Esparraga, David](https://github.com/davidromesp): 5
 * [Utrilla Martín, Juan Carlos](https://github.com/UtrillaJC): 5
 
-### Resumen
+## Resumen
 
-### Introducción del contexto
+## Introducción del contexto
 
-### Descripción del sistema
+## Descripción del sistema
 
-### Planificación del proyecto
+## Planificación del proyecto
 
-### Entorno de desarrollo
-
-La configuración de cada entorno de desarrollo depende del sistema operativo que se haya utilizado. La lista de sistemas operativos utilizados se detallan a continuación:
-
-   | Miembro | Sistema operativo utilizado |
-   | --- | --- |
-   | [Ortiz Calleja, Jesús](https://github.com/Iriabow) | Manjaro 18.0.2 (enlace de descarga no disponible) |
-   | [Ramírez González, Marta](https://github.com/chainwarden16) | [Máquina virtual Lubuntu 18.04 Bionic Beaver [x64] de OSBoxes](https://sourceforge.net/projects/osboxes/files/v/vb/33-Lb--t/18.10/L181064.7z/download) | 
-   | [Romero Esparraga, David](https://github.com/davidromesp) | [Windows 10](https://software-download.microsoft.com/pr/Win10_1809Oct_Spanish_x64.iso?t=584f85d8-5dd8-46ff-9ce0-55ecdfcf1554&e=1547206623&h=8f861b3773ee936dde8e5605c01c51c1) | 
-   | [Utrilla Martín, Juan Carlos](https://github.com/UtrillaJC) | [Ubuntu 18.04 Bionic Beaver [x64]](http://releases.ubuntu.com/18.04/ubuntu-18.04.1-desktop-amd64.iso) |
-
+## Entorno de desarrollo
 
 En Decide-Ganimedes-Censo hemos elegido dos entornos de desarrollo (IDE) dependiendo de la experiencia de cada miembro: 
  - [PyCharm Professional  2018.3](https://www.jetbrains.com/pycharm/download/download-thanks.html) (con licencia de la Universidad de Sevilla).
  - [Sublime Text 3.1.1](https://www.sublimetext.com/3) (Unregistered version)
 
+La configuración de cada entorno de desarrollo depende del sistema operativo que se haya utilizado. La lista de sistemas operativos utilizados junto al entorno de desarrollo utilizado se detallan a continuación:
 
-#### Instalación de PyCharm Professional 
+   | Miembro | Sistema operativo utilizado | Entorno de desarrollo |
+   | --- | --- | --- | 
+   | [Ortiz Calleja, Jesús](https://github.com/Iriabow) | Manjaro 18.0.2 (enlace de descarga no disponible) | [PyCharm Professional  2018.3](https://www.jetbrains.com/pycharm/download/download-thanks.html) |
+   | [Ramírez González, Marta](https://github.com/chainwarden16) | [Máquina virtual Lubuntu 18.04 Bionic Beaver [x64] de OSBoxes](https://sourceforge.net/projects/osboxes/files/v/vb/33-Lb--t/18.10/L181064.7z/download) | [Sublime Text 3.1.1](https://www.sublimetext.com/3) |
+   | [Romero Esparraga, David](https://github.com/davidromesp) | [Windows 10](https://software-download.microsoft.com/pr/Win10_1809Oct_Spanish_x64.iso?t=584f85d8-5dd8-46ff-9ce0-55ecdfcf1554&e=1547206623&h=8f861b3773ee936dde8e5605c01c51c1) | [PyCharm Professional  2018.3](https://www.jetbrains.com/pycharm/download/download-thanks.html) |
+   | [Utrilla Martín, Juan Carlos](https://github.com/UtrillaJC) | [Ubuntu 18.04 Bionic Beaver [x64]](http://releases.ubuntu.com/18.04/ubuntu-18.04.1-desktop-amd64.iso) | [PyCharm Professional  2018.3](https://www.jetbrains.com/pycharm/download/download-thanks.html) |
 
-##### Descarga de licencia de la Universidad de Sevilla
+
+***
+
+### Instalación de PyCharm Professional 2018.3
+
+#### Descarga de licencia de la Universidad de Sevilla
 
 - **Paso 1**: rellenamos los datos de [este formulario](https://www.jetbrains.com/shop/eform/students) utilizando el correo de la Universidad de Sevilla para obtener nuestra licencia. 
 
@@ -60,7 +61,7 @@ En Decide-Ganimedes-Censo hemos elegido dos entornos de desarrollo (IDE) dependi
 
 ![image](https://user-images.githubusercontent.com/9322398/50970745-8fd86a00-14e2-11e9-96c6-bc1e099125a1.png)
 
-##### Añadiendo la licencia de a Pycharm Professional
+#### Añadiendo la licencia de a Pycharm Professional
 
 - **Paso 1**: copiamos el contenido de la licencia de PyCharm.
 
@@ -72,7 +73,7 @@ En Decide-Ganimedes-Censo hemos elegido dos entornos de desarrollo (IDE) dependi
 
 
 
- ##### Instalación de PyCharm Professional 18.04 sobre Ubuntu 18.04 Bionic Beaver [x64]: 
+#### Instalación de PyCharm Professional 18.04 sobre Ubuntu 18.04 Bionic Beaver [x64]: 
 
 - **Paso 1**: Para evitar problemas con las dependencias del sistema operativo se ha optado por instalar como paquete snap. Podemos hacer de [dos formas](https://snapcraft.io/pycharm-professional):
 
@@ -84,3 +85,29 @@ En Decide-Ganimedes-Censo hemos elegido dos entornos de desarrollo (IDE) dependi
 
          sudo snap install pycharm-professional --classic
  
+#### Instalación de PyCharm Professional sobre Manjaro 18.0.2 [x64]:
+
+
+#### Instalación de PyCharm Professional sobre Máquina virtual Lubuntu 18.04 Bionic Beaver [x64] de OSBoxes:
+
+
+#### Instalación de Pycharm Professional sobre Windows 10:
+
+
+***
+
+
+### Configuración de las dependencias
+
+
+**Virtualenv** es una herramienta para usar entornos virtuales. Con ellos podemos mantener los paquetes de nuestros proyectos agrupados y separados de los paquetes de otros proyectos.
+
+Para la instalación de virtualenv utilizamos el gestor de paquetes pip que suele venir incluido con la instalación de Python. 
+
+**Nota**: el repositorio principal que usa pip para encontrar paquetes de código abierto es Python Package Index (PyPI). 
+
+- **Paso 1**: instalamos virtualenv mediante el gestor de paquetes pip utilizando el comando: 
+
+         pip install virtualenv
+ 
+  **Importante**: no importa que la versión de python que utilicemos en pip en Ubuntu sea 2.7, ya que, cuando creemos un nuevo entorno virtual, podremos instalar la versión de Python que necesitemos. 
