@@ -20,3 +20,7 @@
 ### Planificación del proyecto
 
 ### Entorno de desarrollo
+
+En Decide-Ganimedes-Cabina hemos optado por dos entornos de desarrollo (IDE): 
+ - PyCharm Professional  2018.3 (con licencia de la Universidad de Sevilla).
+ - 
