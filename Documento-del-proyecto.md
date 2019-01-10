@@ -29,4 +29,4 @@ La configuración de cada entorno de desarrollo depende del sistema operativo qu
  - [Ubuntu 18.04 Bionic Beaver [x64]](http://releases.ubuntu.com/18.04/ubuntu-18.04.1-desktop-amd64.iso)
  - Manjaro 18.0.2 (enlace de descarga no disponible)
  - [Windows 10](https://software-download.microsoft.com/pr/Win10_1809Oct_Spanish_x64.iso?t=584f85d8-5dd8-46ff-9ce0-55ecdfcf1554&e=1547206623&h=8f861b3773ee936dde8e5605c01c51c1)
- - [Lubuntu 18.04 Bionic Beaver en máquina virtual de OSBoxes](https://sourceforge.net/projects/osboxes/files/v/vb/33-Lb--t/18.10/L181064.7z/download)
+ - [Lubuntu 18.04 Bionic Beaver [x64] en máquina virtual de OSBoxes](https://sourceforge.net/projects/osboxes/files/v/vb/33-Lb--t/18.10/L181064.7z/download)
