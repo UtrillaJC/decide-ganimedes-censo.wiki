@@ -180,7 +180,13 @@ En nuestro caso, mediante virtualenv hemos creado un entorno virtual e instalado
 
 ### Configurando la base de datos
 
-La base de datos utiliza en este proyecto es PostgreSQL. 
+Para configurar la base de datos correctamente realizaremos los siguientes pasos:
+
+- **Paso 1**: renombramos el fichero decide-ganimedes-censo/decide/**local_settings.example.py** a **local_settings.py**. En este caso, podemos optar por la base de datos utilizada en este proyecto, PostgreSQL, o sqlite3. 
+
+- **Paso 2**: 
+
+En un proyecto Django, la configuración de la base de datos viene definida  
 
 Los _migrations_ (migraciones) son la manera de propagar los cambios que hacemos en los modelos (añadir un campo, borrar un modelo, etc) en el esquema de base de datos. Está diseñado para ser lo más automático posible.
 
