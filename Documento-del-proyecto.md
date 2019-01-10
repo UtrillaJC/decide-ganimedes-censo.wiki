@@ -11,12 +11,12 @@
 * [Romero Esparraga, David](https://github.com/davidromesp): 5
 * [Utrilla Martín, Juan Carlos](https://github.com/kain90/): 5
 
-Resumen:
+## Resumen
 
-Introducción del contexto
+### Introducción del contexto
 
-Descripción del sistema
+### Descripción del sistema
 
-Planificación del proyecto
+### Planificación del proyecto
 
-Entorno de desarrollo
+### Entorno de desarrollo
