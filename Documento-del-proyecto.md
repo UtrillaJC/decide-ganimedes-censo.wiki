@@ -180,6 +180,8 @@ En nuestro caso, mediante virtualenv hemos creado un entorno virtual e instalado
 
 ### Configurando la base de datos
 
+La base de datos utiliza en este proyecto es PostgreSQL. 
+
 Los _migrations_ (migraciones) son la manera de propagar los cambios que hacemos en los modelos (añadir un campo, borrar un modelo, etc) en el esquema de base de datos. Está diseñado para ser lo más automático posible.
 
 Debemos pensar en las migraciones como un sistema de control de versiones para el esquema de base de datos.
