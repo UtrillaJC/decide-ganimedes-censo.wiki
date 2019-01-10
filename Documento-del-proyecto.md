@@ -6,11 +6,17 @@
 
 ## Miembros del grupo
 
-* [Ortiz Calleja, Jesús](https://github.com/Iriabow): 
-* [Ramírez González, Marta](https://github.com/chainwarden16): 
-* [Romero Esparraga, David](https://github.com/davidromesp):
-* [Utrilla Martín, Juan Carlos](https://github.com/kain90/): 
+* [Ortiz Calleja, Jesús](https://github.com/Iriabow): 5
+* [Ramírez González, Marta](https://github.com/chainwarden16): 5
+* [Romero Esparraga, David](https://github.com/davidromesp): 5
+* [Utrilla Martín, Juan Carlos](https://github.com/kain90/): 5
 
-[FALTA DEFINIR IMPLICACIÓN]
+Resumen:
 
-## Enlaces de interés
+Introducción del contexto
+
+Descripción del sistema
+
+Planificación del proyecto
+
+Entorno de desarrollo
