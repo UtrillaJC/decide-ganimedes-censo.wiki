@@ -38,7 +38,7 @@ En Decide-Ganimedes-Censo hemos elegido dos entornos de desarrollo (IDE) dependi
 
 #### Instalación de PyCharm Professional 
 
-##### Descarga de la licencia
+##### Descarga de licencia de la Universidad de Sevilla
 
 - **Paso 1**: rellenamos los datos de [este formulario](https://www.jetbrains.com/shop/eform/students) utilizando el correo de la Universidad de Sevilla para obtener nuestra licencia. 
 
@@ -56,9 +56,20 @@ En Decide-Ganimedes-Censo hemos elegido dos entornos de desarrollo (IDE) dependi
 
    ![image](https://user-images.githubusercontent.com/9322398/50970482-c661b500-14e1-11e9-856d-74101dea470c.png)
 
-- **Paso 5**: nos aparecerá la licencia disponible y lista para descargar haciendo clic en **Download activation code**
+- **Paso 5**: nos aparecerá la licencia disponible y lista para descargar haciendo clic en **Download activation code**.
 
 ![image](https://user-images.githubusercontent.com/9322398/50970745-8fd86a00-14e2-11e9-96c6-bc1e099125a1.png)
+
+##### Añadiendo la licencia de a Pycharm Professional
+
+- **Paso 1**: copiamos el contenido de la licencia de PyCharm.
+
+    ![image](https://user-images.githubusercontent.com/9322398/50971248-d5e1fd80-14e3-11e9-800d-12b4d3d7dd31.png)
+
+- **Paso 2**: pegaremos la licencia abriendo el entorno de desarrollo en Help > Register > Activation code
+
+    ![image](https://user-images.githubusercontent.com/9322398/50971577-9c5dc200-14e4-11e9-9bb4-abff98f6ab56.png)
+
 
 
  ##### Instalación de PyCharm Professional 18.04 sobre Ubuntu 18.04 Bionic Beaver [x64]: 
@@ -73,6 +84,3 @@ En Decide-Ganimedes-Censo hemos elegido dos entornos de desarrollo (IDE) dependi
 
          sudo snap install pycharm-professional --classic
  
-- **Paso 2**: añadimos la licencia en PyCharm previamente descargada abriendo el entorno de desarrollo en Help > Register > Activation code
-
-    ![image](https://user-images.githubusercontent.com/9322398/50969185-edb68300-14dd-11e9-9c78-766760509914.png)
