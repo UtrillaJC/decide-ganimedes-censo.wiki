@@ -111,3 +111,10 @@ Para la instalación de virtualenv utilizamos el gestor de paquetes pip que suel
          pip install virtualenv
  
   **Importante**: no importa que la versión de python que utilicemos en pip en Ubuntu sea 2.7, ya que, cuando creemos un nuevo entorno virtual, podremos instalar la versión de Python que necesitemos. 
+
+- **Paso 2**: creamos el entorno virtual con un nombre determinado y la versión de Python que necesitemos. 
+
+        virtualenv nombreEntorno --python=python3.6
+        source ./bin/activate: inicia el entorno virtual de trabajo
+        deactivate: para el entorno virtual de trabajo
+ 
