@@ -88,23 +88,34 @@ La configuración de cada entorno de desarrollo depende del sistema operativo qu
 #### Instalación de PyCharm Professional sobre Manjaro 18.0.2 [x64]:
 
 
-#### Instalación de PyCharm Professional sobre Máquina virtual Lubuntu 18.04 Bionic Beaver [x64] de OSBoxes:
-
-
 #### Instalación de Pycharm Professional sobre Windows 10:
-
 
 ***
 
+### Clonando el repositorio de proyecto
+
+- **Paso 1**: copiamos la [URL del repositorio](https://github.com/decide-ganimedes-censo/decide-ganimedes-censo.git) haciendo clic sobre el botón _Clone or Download_.
+
+    ![image](https://user-images.githubusercontent.com/9322398/50982833-5a417a00-14fe-11e9-98a4-89222e4b0087.png)
+
+- **Paso 2**: desde la terminal de comandos y desde la ubicación de nuestro PC donde queremos clonar el proyecto ejecutaremos el siguiente comando.
+
+      git clone https://github.com/decide-ganimedes-censo/decide-ganimedes-censo.git
+
+    ![image](https://user-images.githubusercontent.com/9322398/50983402-b527a100-14ff-11e9-8557-2727e338bad9.png)
+
+***
 
 ### Configuración de las dependencias
 
 
-**Virtualenv** es una herramienta para usar entornos virtuales. Con ellos podemos mantener los paquetes de nuestros proyectos agrupados y separados de los paquetes de otros proyectos.
+**Virtualenv** es una herramienta para usar entornos virtuales. Con ellos podemos mantener los paquetes de nuestros proyectos agrupados y separados de los paquetes de otros proyectos. 
 
-Para la instalación de virtualenv utilizamos el gestor de paquetes pip que suele venir incluido con la instalación de Python. 
+<p align="center">
+  <img src="https://user-images.githubusercontent.com/9322398/50980696-a0480f00-14f9-11e9-91c1-ca90f0fa0780.png">
+</p>
 
-**Nota**: el repositorio principal que usa pip para encontrar paquetes de código abierto es Python Package Index (PyPI). 
+**Nota**: para su instalación utilizamos el gestor de paquetes pip que suele venir incluido con la instalación de Python. El repositorio principal que usa pip para encontrar paquetes de código abierto es Python Package Index (PyPI). 
 
 - **Paso 1**: instalamos virtualenv mediante el gestor de paquetes pip utilizando el comando: 
 
@@ -112,9 +123,59 @@ Para la instalación de virtualenv utilizamos el gestor de paquetes pip que suel
  
   **Importante**: no importa que la versión de python que utilicemos en pip en Ubuntu sea 2.7, ya que, cuando creemos un nuevo entorno virtual, podremos instalar la versión de Python que necesitemos. 
 
-- **Paso 2**: creamos el entorno virtual con un nombre determinado y la versión de Python que necesitemos. 
+- **Paso 2**: creamos el entorno virtual sobre la carpeta de proyecto **decide-ganimedes-censo** de nombre env y la versión de Python que necesitemos.
+        
+        virtualenv ./env --python=python3.6              # Crea un entorno virtual con python 3.6
+        source ./env/bin/activate                        # Inicia el entorno virtual de trabajo
 
-        virtualenv nombreEntorno --python=python3.6
-        source ./bin/activate: inicia el entorno virtual de trabajo
-        deactivate: para el entorno virtual de trabajo
- 
+- **Paso 3**: (dentro del entorno virtual) normalmente en los proyectos Python se crea un fichero de nombre requirements.txt en el que se incluyen todas las dependencias del proyecto con sus respectivas versiones si fuese necesario.
+
+        pip install -r requirements.txt 
+
+- **Paso 4**: (dentro del entorno virtual) si todo se ha realizado correctamente podemos verificar que las dependencias se han instalado ejecutando el siguiente comando:
+
+        pip list
+
+  Podremos verificar que el proyecto se ha lanzado desde http://localhost:8000/ y nos aparecerá un mensaje de que todo ha ido correctamente. 
+
+
+***
+
+### Abriendo el proyecto con PyCharm
+
+- **Paso 1**: abrimos PyCharm y seleccionamos la opción Open para abrir el directorio de proyecto: 
+<p align="center">
+  <img src="https://user-images.githubusercontent.com/9322398/50986321-d049df00-1506-11e9-80f6-c3325e4f0f9e.png"/>
+<p>
+
+- **Paso 2**: seleccionamos el directorio decide dentro del directorio de proyecto decide-ganimedes-censo. Al hacer clic sobre OK ya podremos trabajar con nuestro código en PyCharm.
+<p align="center">
+  <img src="https://user-images.githubusercontent.com/9322398/50986451-29b20e00-1507-11e9-8b7e-9992ca296aab.png"/>
+</p>
+
+
+***
+
+### Seleccionando el interprete de Python en PyCharm Professional 2018.3
+
+Pueden ocurrir dos cosas la primera vez que iniciamos un proyecto en Python: o bien no hay interprete de Python en el entorno de desarrollo o bien detecta automáticamente el intérprete de Python que hay instalado en el sistema operativo. 
+
+En nuestro caso, mediante virtualenv hemos creado un entorno virtual e instalado una serie de dependencias en él. Solamente nos falta indicar a PyCharm que trabaje con dicho entorno virtual. Para ello realizaremos los siguientes pasos:
+
+- **Paso 1**: con PyCharm abierto, hacemos clic en el menú File > Settings en el que se desplegará una pantalla y buscamos Project Interpreter:
+
+  ![image](https://user-images.githubusercontent.com/9322398/50987268-71d23000-1509-11e9-96dd-944c58927a52.png)
+
+  **Nota**: si nos fijamos en la imagen, PyCharm está trabajando con el interprete instalado en el sistema operativo.
+
+- **Paso 2**: hacemos clic en la rueda de Project Interpreter > Add y añadimos el entorno virtual recien creado y hacemos clic en OK.
+
+  ![image](https://user-images.githubusercontent.com/9322398/50987516-1f454380-150a-11e9-8ab7-a95b87787242.png)
+
+- **Paso 3**: si todo ha salido correctamente, aparecerán todas las dependencias instaladas en el interprete.
+
+  ![image](https://user-images.githubusercontent.com/9322398/50987604-616e8500-150a-11e9-8d20-78d359bd7f61.png)
+
+***
+
+### Configurando las migrations (CAMBIAR NOMBRE)
