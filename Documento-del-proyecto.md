@@ -11,7 +11,7 @@
 * [Romero Esparraga, David](https://github.com/davidromesp): 5
 * [Utrilla Martín, Juan Carlos](https://github.com/kain90/): 5
 
-## Resumen
+### Resumen
 
 ### Introducción del contexto
 
