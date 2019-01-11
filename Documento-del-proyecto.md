@@ -180,7 +180,21 @@ En nuestro caso, mediante virtualenv hemos creado un entorno virtual e instalado
 
 ### Configurando la base de datos
 
+Podemos escoger entre dos sistemas de gestión de base de datos (SGDB) para el entorno de desarrollo: PostgreSQL y SQLite3. 
+
+#### Configurando SQLite3
+
+El proyecto viene ya configurado para funcionar con SQLite3, por lo que no tendremos que configurar nada.
+
+#### Configurando PostgreSQL 
+
 Para configurar la base de datos correctamente realizaremos los siguientes pasos:
+
+- **Paso 1**: para su instalación en Ubuntu 18.04 Bionic Beaver [x64] ejecutamos el siguiente comando:
+      
+        sudo apt-get install postgresql -y
+
+
 
 - **Paso 1**: renombramos el fichero decide-ganimedes-censo/decide/**local_settings.example.py** a **local_settings.py**. En este caso, podemos optar por la base de datos utilizada en este proyecto, PostgreSQL, o sqlite3. 
 
