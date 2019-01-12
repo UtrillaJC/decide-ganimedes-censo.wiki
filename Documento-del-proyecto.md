@@ -69,8 +69,9 @@ La configuración de cada entorno de desarrollo depende del sistema operativo qu
 
 - **Paso 2**: pegaremos la licencia abriendo el entorno de desarrollo en Help > Register > Activation code
 
-    ![image](https://user-images.githubusercontent.com/9322398/50971577-9c5dc200-14e4-11e9-9bb4-abff98f6ab56.png)
-
+  <p align="center">
+  <img src="https://user-images.githubusercontent.com/9322398/50971577-9c5dc200-14e4-11e9-9bb4-abff98f6ab56.png">
+</p>
 
 
 #### Instalación de PyCharm Professional 18.04 sobre Ubuntu 18.04 Bionic Beaver [x64]: 
