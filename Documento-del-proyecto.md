@@ -363,3 +363,8 @@ Para ello, realizaremos los siguientes pasos:
 - **Paso 4**: si todo se ha realizado correctamente ya podemos lanzar el servidor normalmente o en modo de depuración.
 
   ![image](https://user-images.githubusercontent.com/9322398/51074920-45432300-1685-11e9-919f-5682068fde8e.png)
+
+
+## Mapa de herramientas
+
+![image](https://user-images.githubusercontent.com/9322398/51078467-923eed80-16b5-11e9-9b85-d22f9e268eb5.png)
