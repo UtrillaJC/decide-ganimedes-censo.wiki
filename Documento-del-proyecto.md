@@ -223,21 +223,41 @@ Para configurar la base de datos correctamente realizaremos los siguientes pasos
 
   Realizamos la primera migración para preparar la base de datos que utilicemos:
 
-       python manage.py migrate                   # Desde decide-ganimedes-censo/decide
+       python manage.py migrate           # Desde decide-ganimedes-censo/decide
 
-  Si todo ha salido bien, se habrán creado las tablas en la base de datos:
+  Si todo ha salido correctamente, se habrán creado las tablas en la base de datos:
 
   <p align="center">
   <img src="https://user-images.githubusercontent.com/9322398/51068396-97e8f480-161d-11e9-8869-0637cd659196.png">
 </p>
 
+#### Configurando SQLite3
+
+El proyecto viene ya configurado para funcionar con SQLite3, por lo que solo tenemos que aplicar los pasos 5 y 6 del apartado Configurando PostgreSQL.
+
+- **Paso 1**: los _migrations_ (migraciones) son la manera de propagar los cambios que hacemos en los modelos (añadir un campo, borrar un modelo, etc) en el esquema de base de datos. Está diseñado para ser lo más automático posible. Debemos pensar en las migraciones como un sistema de control de versiones para el esquema de base de datos. Para más información consulte los siguientes enlaces: [enlace 1](https://docs.djangoproject.com/es/2.1/topics/migrations/), [enlace 2](https://realpython.com/django-migrations-a-primer/).
+
+  Tan solo tendremos que realizar la primera migración para preparar la base de datos que utilicemos:
+
+       python manage.py migrate           # Desde decide-ganimedes-censo/decide
+
+
+  Si todo ha salido correctamente, se habrán creado una base de datos en el proyecto con el nombre db.sqlite3. 
+
+  ![image](https://user-images.githubusercontent.com/9322398/51068507-86085100-161f-11e9-8a02-3f62c73dac59.png)
+
+
+
+
 - **Paso 6**: por último, ya podremos ejecutar la aplicación decide-ganimedes-censo de la siguiente manera:
 
        python manage.py runserver                 # Desde decide-ganimedes-censo/decide
 
-  ![image](https://user-images.githubusercontent.com/9322398/51068220-40e22000-161b-11e9-95b2-a76e2e47e7ff.png)
 
 
-#### Configurando SQLite3
 
-El proyecto viene ya configurado para funcionar con SQLite3, por lo que solo tenemos que aplicar los pasos 5 y 6 del apartado Configurando PostgreSQL.
+  <p align="center">
+  <img src="https://user-images.githubusercontent.com/9322398/51068220-40e22000-161b-11e9-95b2-a76e2e47e7ff.png">
+</p>
+
+  
