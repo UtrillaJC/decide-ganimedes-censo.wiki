@@ -16,9 +16,9 @@ Leí la documentación oficial de Django para empezar a entrar en contacto con e
 
 Probé a meter una pequeña modificación en la vista para crear un censo, que consistía en mostrar un select desplegable con las IDs de los voting en lugar de un campo de inserción numérico. Mi idea era lograr mostrar el nombre de las votaciones, pero no logré conseguirlo.
 
-* Asistencia al M1. Tiempo estimado: 15 minutos. Tiempo real: 15 minutos aproximadamente.
+* Preparación del M1. Tiempo estimado: 1 hora. Tiempo real: 1 hora.
 
-El equipo asistió al M1 y mostró al profesor los avances hechos hasta el momento. Se nos dio feedback, donde se destaca que implementáramos todo lo que pudiéramos para tener el máximo feedback en el siguiente milestone como fuera posible.
+El equipo se reunió para preparar y responder el formulario del M1 y asegurarse de que estaba todo listo para el mismo.
 
 * Reparto de tareas y creación de primeros issues #1 #2 #3 #4. Tiempo estimado: 10 minutos. Tiempo real: 15 minutos.
 
@@ -44,9 +44,9 @@ Decidí hacer pruebas para familiarizarme con las templates y el framework Djang
 
 Se preparó un prototipo de la vista de listado de censos para el Milestone 2. Esta mostraba los censos por el ID de la votación, un botón para mostrar sus votantes (representados también por su ID dentro de la base de datos) y unos botones no funcionales para editar y borrar los censos.
 
-* Milestone 2. Tiempo estimado: 20 minutos. Tiempo real: 25 minutos.
+* Preparación del Milestone 2. Tiempo estimado: 30 minutos. Tiempo real: 35 minutos.
 
-El equipo recibió feedback acerca de posibles mejoras y cambios que debería hacer sobre el módulo. Se tomó nota de ello y se discutió posteriormente qué se podía y no se podía hacer.
+El equipo volvió a reunirse para tener listo cuanto pudiéramos de los requisitos del M2, así como anotar preguntas para hacerle al tutor sobre el último milestone.
 
  ### M3
 
