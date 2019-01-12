@@ -367,4 +367,10 @@ Para ello, realizaremos los siguientes pasos:
 
 ## Mapa de herramientas
 
+Todas las herramientas que se han utilizado a lo largo de desarrollo del proyecto en Decide-Ganimedes-Censo pueden visualizarse en este siguiente diagrama:
+
 ![image](https://user-images.githubusercontent.com/9322398/51078467-923eed80-16b5-11e9-9b85-d22f9e268eb5.png)
+
+Git es el sistema de control de versiones que utilizaremos para controlar el proyecto permitiéndonos conocer los cambios realizados en el desarrollo del proyecto, las personas que intervinieron, etc. 
+
+Github es un servicio de alojamiento de repositorios de software gestionados por el sistema de control de versiones Git y que permite 
