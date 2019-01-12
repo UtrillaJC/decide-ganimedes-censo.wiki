@@ -255,6 +255,14 @@ El proyecto viene ya configurado para funcionar con SQLite3, por lo que no tendr
 
 ***
 
-### Configurando el servidor 
+### Preparando la configuración de ejecución/depuración (Run/Debug)
+
+Si no estuviésemos usando PyCharm, podemos iniciar un servidor web de desarrollo ligero en la máquina local ejecutándose en la dirección IP 127.0.0.1 (localhost) y puerto 8000 simplemente utilizando el siguiente comando:
+
+       python manage.py runserver     # El fichero es decide-ganimedes-censo/decide/manage.py
+
+Afortunadamente, podemos configurar PyCharm para integrar el despliegue en local desde su interfaz gráfica, además de facilitarnos un entorno de depuración muy visual que se integra perfectamente en Django (permitiéndonos hasta depurar plantillas). 
+
+
 
 [POR TERMINAR]
