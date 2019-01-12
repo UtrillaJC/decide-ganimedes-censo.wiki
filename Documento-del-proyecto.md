@@ -115,8 +115,10 @@ La configuración de cada entorno de desarrollo depende del sistema operativo qu
   <img src="https://user-images.githubusercontent.com/9322398/50980696-a0480f00-14f9-11e9-91c1-ca90f0fa0780.png">
 </p>
 
-**Nota**: para su instalación utilizamos el gestor de paquetes pip que suele venir incluido con la instalación de Python. El repositorio principal que usa pip para encontrar paquetes de código abierto es Python Package Index (PyPI). 
+**Nota 1**: En Ubuntu 18.04 Bionic Beaver [x64] funciona con Python 2.7 por defecto.
 
+**Nota 2**: para la instalación de virtualenv utilizamos el gestor de paquetes pip que suele venir incluido con la instalación de Python. El repositorio principal que usa pip para encontrar paquetes de código abierto es 
+[Python Package Index (PyPI)](https://pypi.org/).
 - **Paso 1**: instalamos virtualenv mediante el gestor de paquetes pip utilizando el comando: 
 
          pip install virtualenv
@@ -182,26 +184,60 @@ En nuestro caso, mediante virtualenv hemos creado un entorno virtual e instalado
 
 Podemos escoger entre dos sistemas de gestión de base de datos (SGDB) para el entorno de desarrollo: PostgreSQL y SQLite3. 
 
-#### Configurando SQLite3
-
-El proyecto viene ya configurado para funcionar con SQLite3, por lo que no tendremos que configurar nada.
-
 #### Configurando PostgreSQL 
 
 Para configurar la base de datos correctamente realizaremos los siguientes pasos:
 
-- **Paso 1**: para su instalación en Ubuntu 18.04 Bionic Beaver [x64] ejecutamos el siguiente comando:
+- **Paso 1**: en Windows 10 podemos descargarlo desde [aquí](https://www.enterprisedb.com/downloads/postgres-postgresql-downloads). Si en Ubuntu 18.04 Bionic Beaver [x64] no está instalado ejecutamos el siguiente comando:
       
         sudo apt-get install postgresql -y
 
+- **Paso 2**: desde terminal accedemos a PostgreSQL para crear la base de datos:
+
+        sudo su - postgres                                   # Accedemos a PostgreSQL
+        psql -c "create user decide with password 'decide'"  # Creamos el usuario 'decide' y contraseña 'decide'
+        psql -c "create database decide owner decide"        # Creamos db 'decide' con el propietario 'decide'
+
+  **Nota**: para salir de la interfaz de PostgreSQL escribiremos `exit`. Para más información sobre cómo utilizar PostgreSQL consulte los siguientes enlaces: [enlace 1](https://apuntes-snicoper.readthedocs.io/es/latest/programacion/postgresql/comandos_consola_psql.html), [enlace 2](https://www.linuxito.com/programacion/337-como-listar-tablas-y-bases-de-datos-en-postgres).
+
+- **Paso 3**: renombramos el fichero decide-ganimedes-censo/decide/**local_settings.example.py** a **local_settings.py**. 
+
+<p align="center">
+  <img src="https://user-images.githubusercontent.com/9322398/51067974-b2b86a80-1617-11e9-820f-75218f9cd72d.png">
+</p>
+
+- **Paso 4**: eliminamos del fichero local_settings.py la constante INSTALLED_APPS y modificamos la constante DATABASES con los siguientes datos:
+
+        DATABASES = {
+            'default': {
+                'ENGINE': 'django.db.backends.postgresql',
+                'NAME': 'decide',
+                'USER': 'decide',
+                'HOST': 'localhost',
+                'PORT': '5432',
+                'PASSWORD': 'decide'
+            }
+        }
+
+- **Paso 5**: los _migrations_ (migraciones) son la manera de propagar los cambios que hacemos en los modelos (añadir un campo, borrar un modelo, etc) en el esquema de base de datos. Está diseñado para ser lo más automático posible. Debemos pensar en las migraciones como un sistema de control de versiones para el esquema de base de datos. Para más información consulte los siguientes enlaces: [enlace 1](https://docs.djangoproject.com/es/2.1/topics/migrations/), [enlace 2](https://realpython.com/django-migrations-a-primer/).
+
+  Realizamos la primera migración para preparar la base de datos que utilicemos:
+
+       python manage.py migrate                   # Desde decide-ganimedes-censo/decide
+
+  Si todo ha salido bien, se habrán creado las tablas en la base de datos:
+
+  <p align="center">
+  <img src="https://user-images.githubusercontent.com/9322398/51068396-97e8f480-161d-11e9-8869-0637cd659196.png">
+</p>
+
+- **Paso 6**: por último, ya podremos ejecutar la aplicación decide-ganimedes-censo de la siguiente manera:
+
+       python manage.py runserver                 # Desde decide-ganimedes-censo/decide
+
+  ![image](https://user-images.githubusercontent.com/9322398/51068220-40e22000-161b-11e9-95b2-a76e2e47e7ff.png)
 
 
-- **Paso 1**: renombramos el fichero decide-ganimedes-censo/decide/**local_settings.example.py** a **local_settings.py**. En este caso, podemos optar por la base de datos utilizada en este proyecto, PostgreSQL, o sqlite3. 
+#### Configurando SQLite3
 
-- **Paso 2**: 
-
-En un proyecto Django, la configuración de la base de datos viene definida  
-
-Los _migrations_ (migraciones) son la manera de propagar los cambios que hacemos en los modelos (añadir un campo, borrar un modelo, etc) en el esquema de base de datos. Está diseñado para ser lo más automático posible.
-
-Debemos pensar en las migraciones como un sistema de control de versiones para el esquema de base de datos.
+El proyecto viene ya configurado para funcionar con SQLite3, por lo que solo tenemos que aplicar los pasos 5 y 6 del apartado Configurando PostgreSQL.
