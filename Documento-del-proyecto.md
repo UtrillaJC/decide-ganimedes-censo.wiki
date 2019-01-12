@@ -140,9 +140,9 @@ Para ello, realizaremos los siguientes pasos
 
 - **Paso 3**: Realizar una actualización de los paquetes del manager e instalar Sublime Text.
 
-`sudo apt-get update
+`sudo apt-get update`
 
-sudo apt-get install sublime-text`
+`sudo apt-get install sublime-text`
 
 ***
 
