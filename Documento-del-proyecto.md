@@ -96,34 +96,48 @@ La configuración de cada entorno de desarrollo depende del sistema operativo qu
 
 #### Instalación de Pycharm Professional sobre Windows 10:
 Una vez descargado el archivo de instalación de Pycharm Professional de su página oficial, lo ejecutamos y seguimos los siguientes pasos:
-- **Paso 1**:  Hacemos click on next para continuar con la instalación:
 
-    ![captura1](https://user-images.githubusercontent.com/32366797/51077245-f0fb6b80-16a3-11e9-9e23-f65f6dc1931f.PNG)
+- **Paso 1**:  hacemos click en _Next_ para continuar con la instalación:
 
-- **Paso 2**:  En caso de tener pycharm ya instalado, nos aparecerá la siguiente ventana, por si queremos desinstalar la versión que tenemos ya instalada:
+  <p align="center">
+  <img src="https://user-images.githubusercontent.com/32366797/51077245-f0fb6b80-16a3-11e9-9e23-f65f6dc1931f.PNG">
+</p>
 
-    ![captura2](https://user-images.githubusercontent.com/32366797/51077248-01134b00-16a4-11e9-9e49-ade75e20c02d.PNG)
+- **Paso 2**:  en el caso de tener PyCharm ya instalado, nos aparecerá la siguiente ventana, por si queremos desinstalar la versión que tenemos ya instalada:
 
-- **Paso 3**:Elegimos la carpeta donde queremos instalar pycharm y hacemos click en next:
+  <p align="center">
+  <img src="https://user-images.githubusercontent.com/32366797/51077248-01134b00-16a4-11e9-9e49-ade75e20c02d.PNG">
+</p>
 
-    ![captura3](https://user-images.githubusercontent.com/32366797/51077249-01abe180-16a4-11e9-9c75-d75bea528ece.PNG)
+- **Paso 3**: elegimos la carpeta donde queremos instalar PyCharm y hacemos click en _Next_:
 
-- **Paso 4**: A continuación nos aparecerá una ventana de opciones de instalación, en la que podremos añadir enlaces directos, añadir PATHS...Pulsamos en next para continuar:
+  <p align="center">
+  <img src="https://user-images.githubusercontent.com/32366797/51077249-01abe180-16a4-11e9-9c75-d75bea528ece.PNG">
+</p>
 
-     ![captura4](https://user-images.githubusercontent.com/32366797/51077250-040e3b80-16a4-11e9-8d1e-97ec2541bd5b.PNG)
+- **Paso 4**: nos aparecerá una ventana de opciones de instalación, en la que podremos añadir enlaces directos, añadir PATHS, etc. Pulsamos en _Next_ para continuar:
 
-- **Paso 5**: Ahora escogemos la carpeta donde instalaremos JetBrains, donde pycharm irá dentro, y hacemos click en install:
+  <p align="center">
+  <img src="https://user-images.githubusercontent.com/32366797/51077250-040e3b80-16a4-11e9-8d1e-97ec2541bd5b.PNG">
+</p>
 
-    ![captura5](https://user-images.githubusercontent.com/32366797/51077251-053f6880-16a4-11e9-950c-739f9cdd7349.PNG)
+- **Paso 5**: Ahora escogemos la carpeta donde instalaremos JetBrains, donde PyCharm irá dentro, y hacemos click en _Install_:
 
-- **Paso 6**: Esperamos que la instalación se complete:
+  <p align="center">
+  <img src="https://user-images.githubusercontent.com/32366797/51077251-053f6880-16a4-11e9-950c-739f9cdd7349.PNG">
+</p>
 
-    ![captura6](https://user-images.githubusercontent.com/32366797/51077252-06709580-16a4-11e9-85f2-b21cc8b2ffef.PNG)
+- **Paso 6**: esperamos que la instalación se complete:
 
-- **Paso 7**: Ya tenemos Pycharm instalado, podemos ejecutar pycharm automáticamente dejando un tick en **run pycharm** y haciendo click en finish:
+  <p align="center">
+  <img src="https://user-images.githubusercontent.com/32366797/51077252-06709580-16a4-11e9-85f2-b21cc8b2ffef.PNG">
+</p>
 
-    ![captura7](https://user-images.githubusercontent.com/32366797/51077253-07a1c280-16a4-11e9-882d-81c4e9f857b3.PNG)
+- **Paso 7**: Ya tenemos Pycharm instalado, podemos ejecutar PyCharm automáticamente marcando _Run PyCharm_ y haciendo click en _Finish_:
 
+  <p align="center">
+  <img src="https://user-images.githubusercontent.com/32366797/51077253-07a1c280-16a4-11e9-882d-81c4e9f857b3.PNG">
+</p>
 
 
 ### Instalación de Sublime Text 3.1.1
@@ -132,17 +146,16 @@ Para ello, realizaremos los siguientes pasos
 
 - **Paso 1**: Una vez abierta la terminal, instalar la clave GPG de Sublime Text con el siguiente comando.
 
-`wget -qO - https://download.sublimetext.com/sublimehq-pub.gpg | sudo apt-key add -`
+         wget -qO - https://download.sublimetext.com/sublimehq-pub.gpg | sudo apt-key add -
 
 - **Paso 2**: Añadir el repositorio apt donde se localiza el paquete de Sublime Text.
 
-`echo "deb https://download.sublimetext.com/ apt/stable/" | sudo tee /etc/apt/sources.list.d/sublime-text.list`
+         echo "deb https://download.sublimetext.com/ apt/stable/" | sudo tee /etc/apt/sources.list.d/sublime-text.list
 
 - **Paso 3**: Realizar una actualización de los paquetes del manager e instalar Sublime Text.
 
-`sudo apt-get update`
-
-`sudo apt-get install sublime-text`
+         sudo apt-get update
+         sudo apt-get install sublime-text
 
 ***
 
