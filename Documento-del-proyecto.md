@@ -90,6 +90,16 @@ La configuración de cada entorno de desarrollo depende del sistema operativo qu
 
 #### Instalación de Pycharm Professional sobre Windows 10:
 
+### Instalación de Sublime Text 3.1.1
+
+Para ello, realizaremos los siguientes pasos
+
+- **Paso 1**: ...
+
+- **Paso 2**: ...
+
+  [ESTO DEBE AÑADIRLO MARTA]
+
 ***
 
 ### Clonando el repositorio de proyecto
