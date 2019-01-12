@@ -261,8 +261,28 @@ Si no estuviésemos usando PyCharm, podemos iniciar un servidor web de desarroll
 
        python manage.py runserver     # El fichero es decide-ganimedes-censo/decide/manage.py
 
-Afortunadamente, podemos configurar PyCharm para integrar el despliegue en local desde su interfaz gráfica, además de facilitarnos un entorno de depuración muy visual que se integra perfectamente en Django (permitiéndonos hasta depurar plantillas). 
+Afortunadamente, podemos configurar PyCharm para integrar el despliegue en local desde su interfaz gráfica, además de facilitarnos un entorno de depuración muy visual que se integra perfectamente en Django (permitiéndonos hasta depurar plantillas). Para más información consulte los siguientes enlaces: [enlace 1](https://blog.jetbrains.com/pycharm/2017/08/develop-django-under-the-debugger/), [enlace 2](https://docs.djangoproject.com/es/2.1/ref/django-admin/#runserver). 
 
+Para ello, realizaremos los siguientes pasos:
 
+- **Paso 1**: hacemos clic en _Add Configurations_.  
 
-[POR TERMINAR]
+  <p align="center">
+  <img src="https://user-images.githubusercontent.com/9322398/51074474-fe9efa00-167f-11e9-9b68-078cb40235ed.png">
+</p>
+
+- **Paso 2**: pulsamos el botón + > Django server
+
+  <p align="center">
+  <img src="https://user-images.githubusercontent.com/9322398/51074647-c39dc600-1681-11e9-9559-d86fe6c583f3.png">
+</p>
+
+- **Paso 3**: rellenamos el formulario con la configuración que nos interese. Por ejemplo, podremos incluso indicar que la URL de inicio sea http://localhost:8000/admin. Una vez finalizado, hacemos clic en  OK.
+
+  <p align="center">
+  <img src="https://user-images.githubusercontent.com/9322398/51074690-31e28880-1682-11e9-834a-d1d1986fc390.png">
+</p>
+
+- **Paso 4**: si todo se ha realizado correctamente ya podemos lanzar el servidor normalmente o en modo de depuración.
+
+  ![image](https://user-images.githubusercontent.com/9322398/51074920-45432300-1685-11e9-919f-5682068fde8e.png)
