@@ -60,7 +60,7 @@ Releí algunas secciones para revisar la implementación de botones, tablas y ot
 
 Tanto si eran problemas con las plantillas como con el código en sí, necesité buscar información acerca de los errores que me surgían, así como de algunos inconvenientes que presenta Materialize. Por ejemplo, busqué información acerca de como editar el formato por defecto que se muestra al usuario al seleccionar un día del mes usando Datepicker, o la distribución de las columnas que componen cada bloque div.
 
-* Implementación de la vista de listado de censos definitiva #4. Tiempo estimado: 6 horas. Tiempo real: 8 horas
+* Implementación de la vista de listado de censos definitiva #4. Tiempo estimado: 6 horas. Tiempo real: 7 horas
 
 Durante el desarrollo de la template, se hizo necesario crear pequeños fragmentos de código para darle soporte a la funcionalidad. Cuando terminé la primera versión, se hizo necesario el hacer cambios para hacer más comprensible la interfaz y los datos que se mostraban. Ejemplos de ello fueron: listar los censos por el nombre de su votación, mostrar el email del usuario como enlace a una vista con la lista de todos los censados a una votación, añadir una vista para exportar censos dentro de archivos csv y la funcionalidad necesaria para soportar la edición y borrado de censos. Puesto que hubo varias iteraciones, se tuvo que redistribuir la botonería de la página y editar el código tras esta.
 
@@ -72,7 +72,7 @@ Se necesitó escribir una función en views.py que permitiera editar un censo, p
 
 * Implementación de plantilla de la vista para importar censos #23. Tiempo estimado: 1 hora. Tiempo real: 1 hora.
 
-* Implementación la plantilla de la vista para crear censos con filtros simples #21. Tiempo estimado: 3 horas. Tiempo real: 4 horas.
+* Implementación la plantilla de la vista para crear censos con filtros simples #21. Tiempo estimado: 3 horas. Tiempo real: 3 horas.
 
 * Creación de la plantilla para la vista de exportar censos #22. Tiempo estimado: 1 hora. Tiempo real: 1 hora.
 
