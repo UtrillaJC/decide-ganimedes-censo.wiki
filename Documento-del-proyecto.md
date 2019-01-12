@@ -158,7 +158,7 @@ La configuración de cada entorno de desarrollo depende del sistema operativo qu
 
 ***
 
-### Seleccionando el interprete de Python en PyCharm Professional 2018.3
+### Seleccionando el interprete de Python en PyCharm 
 
 Pueden ocurrir dos cosas la primera vez que iniciamos un proyecto en Python: o bien no hay interprete de Python en el entorno de desarrollo o bien detecta automáticamente el intérprete de Python que hay instalado en el sistema operativo. 
 
@@ -172,11 +172,11 @@ En nuestro caso, mediante virtualenv hemos creado un entorno virtual e instalado
 
 - **Paso 2**: hacemos clic en la rueda de Project Interpreter > Add y añadimos el entorno virtual recien creado y hacemos clic en OK.
 
-  ![image](https://user-images.githubusercontent.com/9322398/50987516-1f454380-150a-11e9-8ab7-a95b87787242.png)
+  ![image](https://user-images.githubusercontent.com/9322398/51075256-6b6ac200-1689-11e9-8bc7-9956f88a4cef.png)
 
 - **Paso 3**: si todo ha salido correctamente, aparecerán todas las dependencias instaladas en el interprete.
 
-  ![image](https://user-images.githubusercontent.com/9322398/50987604-616e8500-150a-11e9-8d20-78d359bd7f61.png)
+  ![image](https://user-images.githubusercontent.com/9322398/51075284-be447980-1689-11e9-8231-6c11665d7846.png)
 
 ***
 
