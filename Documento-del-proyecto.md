@@ -242,11 +242,11 @@ El proyecto viene ya configurado para funcionar con SQLite3, por lo que solo ten
        python manage.py migrate           # Desde decide-ganimedes-censo/decide
 
 
-  Si todo ha salido correctamente, se habrán creado una base de datos en el proyecto con el nombre db.sqlite3. 
+  Si todo ha salido correctamente, se habrán creado una base de datos en el proyecto con el nombre `db.sqlite3`. 
 
-  ![image](https://user-images.githubusercontent.com/9322398/51068507-86085100-161f-11e9-8a02-3f62c73dac59.png)
-
-
+  <p align="center">
+  <img src="https://user-images.githubusercontent.com/9322398/51068507-86085100-161f-11e9-8a02-3f62c73dac59.png">
+</p>
 
 
 - **Paso 6**: por último, ya podremos ejecutar la aplicación decide-ganimedes-censo de la siguiente manera:
@@ -256,8 +256,7 @@ El proyecto viene ya configurado para funcionar con SQLite3, por lo que solo ten
 
 
 
-  <p align="center">
-  <img src="https://user-images.githubusercontent.com/9322398/51068220-40e22000-161b-11e9-95b2-a76e2e47e7ff.png">
-</p>
 
   
+
+
