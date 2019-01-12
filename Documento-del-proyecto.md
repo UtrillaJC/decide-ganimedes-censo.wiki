@@ -130,11 +130,19 @@ Una vez descargado el archivo de instalación de Pycharm Professional de su pág
 
 Para ello, realizaremos los siguientes pasos
 
-- **Paso 1**: ...
+- **Paso 1**: Instalar la clave GPG de Sublime Text.
 
-- **Paso 2**: ...
+`wget -qO - https://download.sublimetext.com/sublimehq-pub.gpg | sudo apt-key add -`
 
-  [ESTO DEBE AÑADIRLO MARTA]
+- **Paso 2**: Añadir el repositorio apt donde se localiza el paquete de Sublime Text.
+
+`echo "deb https://download.sublimetext.com/ apt/stable/" | sudo tee /etc/apt/sources.list.d/sublime-text.list`
+
+- **Paso 3**: Realizar una actualización de los paquetes del manager e instalar Sublime Text.
+
+`sudo apt-get update
+
+sudo apt-get install sublime-text`
 
 ***
 
