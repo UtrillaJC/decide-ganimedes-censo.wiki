@@ -98,13 +98,27 @@ La configuración de cada entorno de desarrollo depende del sistema operativo qu
 Una vez descargado el archivo de instalación de Pycharm Professional de su página oficial, lo ejecutamos y seguimos los siguientes pasos:
 - **Paso 1**:  Hacemos click on next para continuar con la instalación:
 ![captura1](https://user-images.githubusercontent.com/32366797/51077245-f0fb6b80-16a3-11e9-9e23-f65f6dc1931f.PNG)
+
 - **Paso 2**:  En caso de tener pycharm ya instalado, nos aparecerá la siguiente ventana, por si queremos desinstalar la versión que tenemos ya instalada:
+
 ![captura2](https://user-images.githubusercontent.com/32366797/51077248-01134b00-16a4-11e9-9e49-ade75e20c02d.PNG)
-- **Paso 2**:
+
+- **Paso 3**:Elegimos la carpeta donde queremos instalar pycharm y hacemos click en next:
+
 ![captura3](https://user-images.githubusercontent.com/32366797/51077249-01abe180-16a4-11e9-9c75-d75bea528ece.PNG)
+
+- **Paso 4**: A continuación nos aparecerá una ventana de opciones de instalación, en la que podremos añadir enlaces directos, añadir PATHS...Pulsamos en next para continuar:
+
 ![captura4](https://user-images.githubusercontent.com/32366797/51077250-040e3b80-16a4-11e9-8d1e-97ec2541bd5b.PNG)
+- **Paso 5**: Ahora escogemos la carpeta donde instalaremos JetBrains, donde pycharm irá dentro, y hacemos click en install:
 ![captura5](https://user-images.githubusercontent.com/32366797/51077251-053f6880-16a4-11e9-950c-739f9cdd7349.PNG)
+
+- **Paso 6**: Esperamos que la instalación se complete:
+
 ![captura6](https://user-images.githubusercontent.com/32366797/51077252-06709580-16a4-11e9-85f2-b21cc8b2ffef.PNG)
+
+- **Paso 7**: Ya tenemos Pycharm instalado, podemos ejecutar pycharm automáticamente dejando un tick en **run pycharm** y haciendo click en finish:
+
 ![captura7](https://user-images.githubusercontent.com/32366797/51077253-07a1c280-16a4-11e9-882d-81c4e9f857b3.PNG)
 
 
