@@ -92,7 +92,7 @@ La configuración de cada entorno de desarrollo depende del sistema operativo qu
 
 - **Paso 2**: ...
 
-  [ESTO DEBE AÑADIRLO JESUS ]
+  [ESTO DEBE AÑADIRLO JESUS]
 
 #### Instalación de Pycharm Professional sobre Windows 10:
 
