@@ -180,6 +180,16 @@ En nuestro caso, mediante virtualenv hemos creado un entorno virtual e instalado
 
 ***
 
+### Configuración del proyecto en Django 
+
+Debemos indicar a PyCharm los ficheros de configuración de Django para poder trabajar con él. Para ello, seguiremos los siguientes pasos:
+
+- **Paso 1**: Seleccionamos File > Settings, desplegándose una ventana. Y hacemos clic en Languages & Frameworks > Schemas & DTDs > Django. Configuramos el proyecto con los siguientes datos.
+
+  ![image](https://user-images.githubusercontent.com/9322398/51075094-57be5c00-1687-11e9-8512-675d7b651e9d.png)
+
+***
+
 ### Configurando la base de datos
 
 Podemos escoger entre dos sistemas de gestión de base de datos (SGDB) para el entorno de desarrollo: PostgreSQL y SQLite3. 
