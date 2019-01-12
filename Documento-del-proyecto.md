@@ -233,7 +233,7 @@ Para configurar la base de datos correctamente realizaremos los siguientes pasos
 
 #### Configurando SQLite3
 
-El proyecto viene ya configurado para funcionar con SQLite3, por lo que solo tenemos que aplicar los pasos 5 y 6 del apartado Configurando PostgreSQL.
+El proyecto viene ya configurado para funcionar con SQLite3, por lo que no tendremos que configurar nada.
 
 - **Paso 1**: los _migrations_ (migraciones) son la manera de propagar los cambios que hacemos en los modelos (añadir un campo, borrar un modelo, etc) en el esquema de base de datos. Está diseñado para ser lo más automático posible. Debemos pensar en las migraciones como un sistema de control de versiones para el esquema de base de datos. Para más información consulte los siguientes enlaces: [enlace 1](https://docs.djangoproject.com/es/2.1/topics/migrations/), [enlace 2](https://realpython.com/django-migrations-a-primer/).
 
