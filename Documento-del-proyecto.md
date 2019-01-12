@@ -130,7 +130,7 @@ Una vez descargado el archivo de instalación de Pycharm Professional de su pág
 
 Para ello, realizaremos los siguientes pasos
 
-- **Paso 1**: Instalar la clave GPG de Sublime Text.
+- **Paso 1**: Una vez abierta la terminal, instalar la clave GPG de Sublime Text con el siguiente comando.
 
 `wget -qO - https://download.sublimetext.com/sublimehq-pub.gpg | sudo apt-key add -`
 
