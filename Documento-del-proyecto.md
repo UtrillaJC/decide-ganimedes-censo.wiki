@@ -97,15 +97,16 @@ La configuración de cada entorno de desarrollo depende del sistema operativo qu
 #### Instalación de Pycharm Professional sobre Windows 10:
 Una vez descargado el archivo de instalación de Pycharm Professional de su página oficial, lo ejecutamos y seguimos los siguientes pasos:
 - **Paso 1**:  Hacemos click on next para continuar con la instalación:
-      ![captura1](https://user-images.githubusercontent.com/32366797/51077245-f0fb6b80-16a3-11e9-9e23-f65f6dc1931f.PNG)
+
+    ![captura1](https://user-images.githubusercontent.com/32366797/51077245-f0fb6b80-16a3-11e9-9e23-f65f6dc1931f.PNG)
 
 - **Paso 2**:  En caso de tener pycharm ya instalado, nos aparecerá la siguiente ventana, por si queremos desinstalar la versión que tenemos ya instalada:
 
-      ![captura2](https://user-images.githubusercontent.com/32366797/51077248-01134b00-16a4-11e9-9e49-ade75e20c02d.PNG)
+    ![captura2](https://user-images.githubusercontent.com/32366797/51077248-01134b00-16a4-11e9-9e49-ade75e20c02d.PNG)
 
 - **Paso 3**:Elegimos la carpeta donde queremos instalar pycharm y hacemos click en next:
 
-      ![captura3](https://user-images.githubusercontent.com/32366797/51077249-01abe180-16a4-11e9-9c75-d75bea528ece.PNG)
+    ![captura3](https://user-images.githubusercontent.com/32366797/51077249-01abe180-16a4-11e9-9c75-d75bea528ece.PNG)
 
 - **Paso 4**: A continuación nos aparecerá una ventana de opciones de instalación, en la que podremos añadir enlaces directos, añadir PATHS...Pulsamos en next para continuar:
 
