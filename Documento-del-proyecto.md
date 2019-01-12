@@ -87,8 +87,19 @@ La configuración de cada entorno de desarrollo depende del sistema operativo qu
  
 #### Instalación de PyCharm Professional sobre Manjaro 18.0.2 [x64]:
 
+- **Paso 1**: ...
+
+- **Paso 2**: ...
+
+  [ESTO DEBE AÑADIRLO MARTA]
 
 #### Instalación de Pycharm Professional sobre Windows 10:
+
+- **Paso 1**: ...
+
+- **Paso 2**: ...
+
+  [ESTO DEBE AÑADIRLO DAVID]
 
 ### Instalación de Sublime Text 3.1.1
 
