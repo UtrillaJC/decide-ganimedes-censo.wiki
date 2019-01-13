@@ -53,37 +53,51 @@ Aunque ya se ha definido en otras secciones, en el subsistema censo se han imple
   <p align="center">
   <img src="https://user-images.githubusercontent.com/9322398/51086760-ecd65900-174a-11e9-949c-5edd85e3e19c.png">
 </p>
-
+ <p align="center">
+  <b>Imagen 01</b>: 
+</p>
   <p align="center">
   <img width="70%" heigth="70%" src="https://user-images.githubusercontent.com/9322398/51086827-70904580-174b-11e9-83cb-7ccbb41a73dc.png">
 </p>
-
+ <p align="center">
+  <b>Imagen 02</b>:
+</p>
   <p align="center">
   <img width="70%" heigth="70%" src="https://user-images.githubusercontent.com/9322398/51086901-6b7fc600-174c-11e9-8562-902d93835060.png">
 </p>
-
+ <p align="center">
+  <b>Imagen 03</b>:
+</p>
 - **Importación y exportación de censos**: para poder gestionar mejor los censos de la aplicación, se ha implementado la importación y exportación de censos en un fichero CSV. Para ello, se han implementado una serie de funciones en `views.py` y una serie de plantillas en el directorio templates. Esta mejora ha sido implementada por [Juan Carlos Utrilla](https://github.com/UtrillaJC) y las vistas fueron rediseñadas por [Jesús Ortiz](https://github.com/Iriabow).
 
   <p align="center">
   <img src="https://user-images.githubusercontent.com/9322398/51086804-30c95e00-174b-11e9-8033-99572deec42d.png">
 </p>
-
+<p align="center">
+  <b>Imagen 04</b>:
+</p>
   <p align="center">
   <img width="70%" heigth="70%" src="https://user-images.githubusercontent.com/9322398/51086853-c1a03980-174b-11e9-8e6b-c4b3add10cdc.png">
 </p>
-
+<p align="center">
+  <b>Imagen 05</b>:
+</p>
 - **Script de gestión de Docker**: para mejorar la gestión de los contenedores de docker, se ha desarrollado el script `dockerManager.sh` basado en Bash Scripting que simplifica el proceso en gran medida. Esta mejora ha sido implementada por [Juan Carlos Utrilla](https://github.com/UtrillaJC) y testeada por [Jesús Ortiz](https://github.com/Iriabow). 
 
   <p align="center">
   <img src="https://user-images.githubusercontent.com/9322398/51086698-15118800-174a-11e9-8e87-306abfe8b447.png">
 </p>
-
+<p align="center">
+  <b>Imagen 06</b>:
+</p>
 - **Internacionalización del censo en varios idiomas: español, inglés y catalán**: esta mejora ha sido implementada por [Jesús Ortiz](https://github.com/Iriabow) en colaboración con el resto de subgrupos a partir de las [librerías de internacionalización de Django](https://docs.djangoproject.com/es/2.1/topics/i18n/translation/).
 
   <p align="center">
   <img src="https://user-images.githubusercontent.com/9322398/51087178-c830b000-174f-11e9-9dea-7511f2a52bc8.png">
 </p>
-
+<p align="center">
+  <b>Imagen 07</b>:
+</p>
 - **Mejorado frontend del censo**: para ello se ha utilizado el framework [materialize](https://materializecss.com/) acordado con el resto de grupos de Decide-Ganimedes. Esta mejora ha sido implementada por [Marta Ramírez](https://github.com/chainwarden16), [Jesús Ortiz](https://github.com/Iriabow) y [David Romero](https://github.com/davidromesp).
 
 - **Correcciones del Dockerfile principal**: han sido corregidas por [Juan Carlos Utrilla](https://github.com/UtrillaJC) y [Jesús Ortiz](https://github.com/Iriabow) con ayuda del script implementado.
@@ -266,35 +280,49 @@ La configuración de cada entorno de desarrollo depende del sistema operativo qu
 - **Paso 1**: rellenamos los datos de [este formulario](https://www.jetbrains.com/shop/eform/students) utilizando el correo de la Universidad de Sevilla para obtener nuestra licencia. 
 
    ![image](https://user-images.githubusercontent.com/9322398/50969949-438c2a80-14e0-11e9-9840-f33c7560cd12.png)
-
+<p align="center">
+  <b>Imagen 08</b>:
+</p>
 - **Paso 2**: confirmamos la petición envíada por JetBrains redirigiendo a un documento de subscripción.
-
+<p align="center">
+  <b>Imagen 09</b>:
+</p>
    ![image](https://user-images.githubusercontent.com/9322398/50970113-cc0acb00-14e0-11e9-8ebb-33940192c16d.png)
 
 - **Paso 3**: aceptamos el documento de subscripción
 
    ![image](https://user-images.githubusercontent.com/9322398/50970322-63701e00-14e1-11e9-930e-e908a0e37e54.png)
-
+<p align="center">
+  <b>Imagen 10</b>:
+</p>
 - **Paso 4**: si todo ha salido bien, nos aparecerá un mensaje de aprobación de la solicitud. Acto seguido nos logueamos en la cuenta de JetBrains.
 
    ![image](https://user-images.githubusercontent.com/9322398/50970482-c661b500-14e1-11e9-856d-74101dea470c.png)
-
+<p align="center">
+  <b>Imagen 11</b>:
+</p>
 - **Paso 5**: nos aparecerá la licencia disponible y lista para descargar haciendo clic en **Download activation code**.
 
 ![image](https://user-images.githubusercontent.com/9322398/50970745-8fd86a00-14e2-11e9-96c6-bc1e099125a1.png)
-
+<p align="center">
+  <b>Imagen 12</b>:
+</p>
 #### Añadiendo la licencia de a Pycharm Professional
 
 - **Paso 1**: copiamos el contenido de la licencia de PyCharm.
 
     ![image](https://user-images.githubusercontent.com/9322398/50971248-d5e1fd80-14e3-11e9-800d-12b4d3d7dd31.png)
-
+<p align="center">
+  <b>Imagen 13</b>:
+</p>
 - **Paso 2**: pegaremos la licencia abriendo el entorno de desarrollo en Help > Register > Activation code
 
   <p align="center">
   <img src="https://user-images.githubusercontent.com/9322398/50971577-9c5dc200-14e4-11e9-9bb4-abff98f6ab56.png">
 </p>
-
+<p align="center">
+  <b>Imagen 14</b>:
+</p>
 
 #### Instalación de PyCharm Professional 18.04 sobre Ubuntu 18.04 Bionic Beaver [x64]: 
 
@@ -303,7 +331,9 @@ La configuración de cada entorno de desarrollo depende del sistema operativo qu
   * Usando la tienda de Software de Ubuntu:
 
     ![image](https://user-images.githubusercontent.com/9322398/50967594-d32ddb00-14d8-11e9-833a-2b9fa96fa2e0.png)
-
+<p align="center">
+  <b>Imagen 15</b>:
+</p>
    * Mediante interfaz de comandos: 
 
          sudo snap install pycharm-professional --classic
@@ -324,43 +354,57 @@ Una vez descargado el archivo de instalación de Pycharm Professional de su pág
   <p align="center">
   <img src="https://user-images.githubusercontent.com/32366797/51077245-f0fb6b80-16a3-11e9-9e23-f65f6dc1931f.PNG">
 </p>
-
+<p align="center">
+  <b>Imagen 16</b>:
+</p>
 - **Paso 2**:  en el caso de tener PyCharm ya instalado, nos aparecerá la siguiente ventana, por si queremos desinstalar la versión que tenemos ya instalada:
 
   <p align="center">
   <img src="https://user-images.githubusercontent.com/32366797/51077248-01134b00-16a4-11e9-9e49-ade75e20c02d.PNG">
 </p>
-
+<p align="center">
+  <b>Imagen 17</b>:
+</p>
 - **Paso 3**: elegimos la carpeta donde queremos instalar PyCharm y hacemos click en _Next_:
 
   <p align="center">
   <img src="https://user-images.githubusercontent.com/32366797/51077249-01abe180-16a4-11e9-9c75-d75bea528ece.PNG">
 </p>
-
+<p align="center">
+  <b>Imagen 18</b>:
+</p>
 - **Paso 4**: nos aparecerá una ventana de opciones de instalación, en la que podremos añadir enlaces directos, añadir PATHS, etc. Pulsamos en _Next_ para continuar:
 
   <p align="center">
   <img src="https://user-images.githubusercontent.com/32366797/51077250-040e3b80-16a4-11e9-8d1e-97ec2541bd5b.PNG">
 </p>
-
+<p align="center">
+  <b>Imagen 19</b>:
+</p>
 - **Paso 5**: Ahora escogemos la carpeta donde instalaremos JetBrains, donde PyCharm irá dentro, y hacemos click en _Install_:
 
   <p align="center">
   <img src="https://user-images.githubusercontent.com/32366797/51077251-053f6880-16a4-11e9-950c-739f9cdd7349.PNG">
 </p>
-
+<p align="center">
+  <b>Imagen 20</b>:
+</p>
 - **Paso 6**: esperamos que la instalación se complete:
 
   <p align="center">
   <img src="https://user-images.githubusercontent.com/32366797/51077252-06709580-16a4-11e9-85f2-b21cc8b2ffef.PNG">
 </p>
-
+<p align="center">
+  <b>Imagen 21</b>:
+</p>
 - **Paso 7**: Ya tenemos Pycharm instalado, podemos ejecutar PyCharm automáticamente marcando _Run PyCharm_ y haciendo click en _Finish_:
 
   <p align="center">
   <img src="https://user-images.githubusercontent.com/32366797/51077253-07a1c280-16a4-11e9-882d-81c4e9f857b3.PNG">
 </p>
-
+<p align="center">
+  <b>Imagen 22</b>:
+</p>
 
 ### Instalación de Sublime Text 3.1.1
 
@@ -386,13 +430,17 @@ Para ello, realizaremos los siguientes pasos
 - **Paso 1**: copiamos la [URL del repositorio](https://github.com/decide-ganimedes-censo/decide-ganimedes-censo.git) haciendo clic sobre el botón _Clone or Download_.
 
     ![image](https://user-images.githubusercontent.com/9322398/50982833-5a417a00-14fe-11e9-98a4-89222e4b0087.png)
-
+<p align="center">
+  <b>Imagen 23</b>:
+</p>
 - **Paso 2**: desde la terminal de comandos y desde la ubicación de nuestro PC donde queremos clonar el proyecto ejecutaremos el siguiente comando.
 
       git clone https://github.com/decide-ganimedes-censo/decide-ganimedes-censo.git
 
     ![image](https://user-images.githubusercontent.com/9322398/50983402-b527a100-14ff-11e9-8557-2727e338bad9.png)
-
+<p align="center">
+  <b>Imagen 24</b>:
+</p>
 ***
 
 ### Configuración de las dependencias
@@ -403,7 +451,9 @@ Para ello, realizaremos los siguientes pasos
 <p align="center">
   <img src="https://user-images.githubusercontent.com/9322398/50980696-a0480f00-14f9-11e9-91c1-ca90f0fa0780.png">
 </p>
-
+<p align="center">
+  <b>Imagen 25</b>:
+</p>
 **Nota 1**: En Ubuntu 18.04 Bionic Beaver [x64] funciona con Python 2.7 por defecto.
 
 **Nota 2**: para la instalación de virtualenv utilizamos el gestor de paquetes pip que suele venir incluido con la instalación de Python. El repositorio principal que usa pip para encontrar paquetes de código abierto es 
@@ -438,12 +488,16 @@ Para ello, realizaremos los siguientes pasos
 <p align="center">
   <img src="https://user-images.githubusercontent.com/9322398/50986321-d049df00-1506-11e9-80f6-c3325e4f0f9e.png"/>
 <p>
-
+<p align="center">
+  <b>Imagen 27</b>:
+</p>
 - **Paso 2**: seleccionamos el directorio decide dentro del directorio de proyecto decide-ganimedes-censo. Al hacer clic sobre OK ya podremos trabajar con nuestro código en PyCharm.
 <p align="center">
   <img src="https://user-images.githubusercontent.com/9322398/50986451-29b20e00-1507-11e9-8b7e-9992ca296aab.png"/>
 </p>
-
+<p align="center">
+  <b>Imagen 28</b>:
+</p>
 
 ***
 
@@ -456,17 +510,23 @@ En nuestro caso, mediante virtualenv hemos creado un entorno virtual e instalado
 - **Paso 1**: con PyCharm abierto, hacemos clic en el menú File > Settings en el que se desplegará una pantalla y buscamos Project Interpreter:
 
   ![image](https://user-images.githubusercontent.com/9322398/50987268-71d23000-1509-11e9-96dd-944c58927a52.png)
-
+<p align="center">
+  <b>Imagen 29</b>:
+</p>
   **Nota**: si nos fijamos en la imagen, PyCharm está trabajando con el interprete instalado en el sistema operativo.
 
 - **Paso 2**: hacemos clic en la rueda de Project Interpreter > Add y añadimos el entorno virtual recien creado y hacemos clic en OK.
 
   ![image](https://user-images.githubusercontent.com/9322398/51075256-6b6ac200-1689-11e9-8bc7-9956f88a4cef.png)
-
+<p align="center">
+  <b>Imagen 30</b>:
+</p>
 - **Paso 3**: si todo ha salido correctamente, aparecerán todas las dependencias instaladas en el interprete.
 
   ![image](https://user-images.githubusercontent.com/9322398/51075284-be447980-1689-11e9-8231-6c11665d7846.png)
-
+<p align="center">
+  <b>Imagen 31</b>:
+</p>
 ***
 
 ### Configuración del proyecto en Django 
@@ -476,7 +536,9 @@ Debemos indicar a PyCharm los ficheros de configuración de Django para poder tr
 - **Paso 1**: Seleccionamos File > Settings, desplegándose una ventana. Y hacemos clic en Languages & Frameworks > Schemas & DTDs > Django. Configuramos el proyecto con los siguientes datos.
 
   ![image](https://user-images.githubusercontent.com/9322398/51075094-57be5c00-1687-11e9-8512-675d7b651e9d.png)
-
+<p align="center">
+  <b>Imagen 32</b>:
+</p>
 ***
 
 ### Configurando la base de datos
@@ -504,7 +566,9 @@ Para configurar la base de datos correctamente realizaremos los siguientes pasos
 <p align="center">
   <img src="https://user-images.githubusercontent.com/9322398/51067974-b2b86a80-1617-11e9-820f-75218f9cd72d.png">
 </p>
-
+<p align="center">
+  <b>Imagen 34</b>:
+</p>
 - **Paso 4**: eliminamos del fichero local_settings.py la constante INSTALLED_APPS y modificamos la constante DATABASES con los siguientes datos:
 
         DATABASES = {
@@ -529,7 +593,9 @@ Para configurar la base de datos correctamente realizaremos los siguientes pasos
   <p align="center">
   <img src="https://user-images.githubusercontent.com/9322398/51068396-97e8f480-161d-11e9-8869-0637cd659196.png">
 </p>
-
+<p align="center">
+  <b>Imagen 35</b>:
+</p>
 #### Configurando SQLite3
 
 El proyecto viene ya configurado para funcionar con SQLite3, por lo que no tendremos que configurar nada.
@@ -546,11 +612,15 @@ El proyecto viene ya configurado para funcionar con SQLite3, por lo que no tendr
   <p align="center">
   <img src="https://user-images.githubusercontent.com/9322398/51068507-86085100-161f-11e9-8a02-3f62c73dac59.png">
 </p>
-
+<p align="center">
+  <b>Imagen 36</b>:
+</p>
   <p align="center">
   <img src="https://user-images.githubusercontent.com/9322398/51068670-ca94ec00-1621-11e9-962e-cce9e7834418.png">
 </p>
-
+<p align="center">
+  <b>Imagen 37</b>:
+</p>
 ***
 
 ### Preparando la configuración de ejecución/depuración (Run/Debug)
@@ -568,23 +638,31 @@ Para ello, realizaremos los siguientes pasos:
   <p align="center">
   <img src="https://user-images.githubusercontent.com/9322398/51074474-fe9efa00-167f-11e9-9b68-078cb40235ed.png">
 </p>
-
+<p align="center">
+  <b>Imagen 38</b>:
+</p>
 - **Paso 2**: pulsamos el botón + > Django server
 
   <p align="center">
   <img src="https://user-images.githubusercontent.com/9322398/51074647-c39dc600-1681-11e9-9559-d86fe6c583f3.png">
 </p>
-
+<p align="center">
+  <b>Imagen 39</b>:
+</p>
 - **Paso 3**: rellenamos el formulario con la configuración que nos interese. Por ejemplo, podremos incluso indicar que la URL de inicio sea http://localhost:8000/admin. Una vez finalizado, hacemos clic en  OK.
 
   <p align="center">
   <img src="https://user-images.githubusercontent.com/9322398/51074690-31e28880-1682-11e9-834a-d1d1986fc390.png">
 </p>
-
+<p align="center">
+  <b>Imagen 40</b>:
+</p>
 - **Paso 4**: si todo se ha realizado correctamente ya podemos lanzar el servidor normalmente o en modo de depuración.
 
   ![image](https://user-images.githubusercontent.com/9322398/51074920-45432300-1685-11e9-919f-5682068fde8e.png)
-
+<p align="center">
+  <b>Imagen 41</b>:
+</p>
 
 ***
 
@@ -607,7 +685,9 @@ Para el despliegue de la aplicación podemos hacerlo de dos formas distintas:
   <p align="center">
   <img src="https://user-images.githubusercontent.com/9322398/51088906-e43f4c00-1765-11e9-8724-56c387ada549.png">
 </p>
-
+<p align="center">
+  <b>Imagen 42</b>:
+</p>
 #### Listando los contenedores 
 
 Para listar todos los contenedores desplegados utilizaremos los siguientes comandos:
@@ -621,7 +701,9 @@ Para listar todos los contenedores desplegados utilizaremos los siguientes coman
   <p align="center">
   <img src="https://user-images.githubusercontent.com/9322398/51089094-f9b57580-1767-11e9-800b-9cf9547dc6c4.png">
 </p>
-
+<p align="center">
+  <b>Imagen 43</b>:
+</p>
 Si observamos el resultado después de lanzar docker-compose, podemos deducir que despliega los siguientes contenedores:
 
 - **decide_nginx**:  contiene los fichero estáticos.
@@ -646,9 +728,14 @@ A continuación detallamos cada una de ellas:
 
   <p align="center">
   <img src="https://user-images.githubusercontent.com/19238184/51087858-e058fd00-1758-11e9-942e-8a7412bea6ca.png">
+<p align="center">
+  <b>Imagen 46</b>:
+</p>
   <img src="https://user-images.githubusercontent.com/19238184/51087863-e8b13800-1758-11e9-8e8a-6f1913c92884.png">
 </p>
-
+<p align="center">
+  <b>Imagen 47</b>:
+</p>
 En cuanto al título de cada issue, el grupo Decide-Ganimedes ha establecido que una issue debe ser breve y concisa, pudiendo llevar una descripción opcional que describa el problema con el suficiente detalle como para que alguien ajeno pueda abordarlo.
 
 Las etiquetas utilizadas vienen definidas en [decide-ganimedes](https://github.com/decide-ganimedes/decide-ganimedes/wiki/Documento-del-proyecto#etiquetas-prioridades-y-tipos). 
@@ -657,17 +744,27 @@ Si fuera necesario los miembros del equipo comentarán lo que crean necesario en
 
   <p align="center">
   <img src="https://user-images.githubusercontent.com/9322398/51088103-fae0a580-175b-11e9-8a80-0d5c12ec6995.png">
+<p align="center">
+  <b>Imagen 48</b>:
+</p>
   <img src="https://user-images.githubusercontent.com/19238184/51088193-f072db80-175c-11e9-9f48-6c93219fa48e.png">
 </p>
-
+<p align="center">
+  <b>Imagen 49</b>:
+</p>
 En caso de que una issue sea invalida se etiquetará como invalida, duplicada si estuviera duplicada, se cerrará y se sacará del tablero Kanban.
   <p align="center">
   <img src="https://user-images.githubusercontent.com/19238184/51087918-b6540a80-1759-11e9-98e6-e908ce7c80a5.png">
 </p>
+<p align="center">
+  <b>Imagen 50</b>:
+</p>
   <p align="center">
   <img src="https://user-images.githubusercontent.com/19238184/51087918-b6540a80-1759-11e9-98e6-e908ce7c80a5.png">
 </p>
-
+<p align="center">
+  <b>Imagen 51</b>:
+</p>
 El issue se cierra cuando una tarea se incluye en la columna _**En decide-ganimedes (master)**_, cerrándose de forma manual.
 
 Ciertas issues son escaladas al repositorio padre [decide-ganimedes](https://github.com/decide-ganimedes/decide-ganimedes), dichas issues son aquellas que afectan a otros módulos y además respecto a la issues que solo corresponden a censo se engloban varias issues menores en un issue mayor para escalarlas también en el padre para mantener informados a los otros módulos.
@@ -686,9 +783,11 @@ En un sistema de información pueden surgir errores muy variados: error en el c�
   <p align="center">
   <img src="https://user-images.githubusercontent.com/19238184/51089902-9b42c400-1774-11e9-9dd5-60df9e0a6cb8.png">
 </p>
-
+<p align="center">
+  <b>Imagen 52</b>:
+</p>
   <p align="center">
-  Imágen XX: log de error en Travis
+  Imagen 53: log de error en Travis
 </p>
 
   <p align="center">
@@ -696,7 +795,7 @@ En un sistema de información pueden surgir errores muy variados: error en el c�
 </p>
 
   <p align="center">
-  Imágen XX: log de error en Heroku
+  Imágen 54: log de error en Heroku
 </p>
 
 
@@ -749,7 +848,9 @@ Para facilitar la compresión de cómo se actualiza el código tanto el proyecto
   <p align="center">
   <img src="https://raw.githubusercontent.com/Iriabow/pepe/master/rick.jpg">
 </p>
-
+<p align="center">
+  <b>Imagen 56</b>:
+</p>
 Como podemos ver, no es nada recomendable hacer _Pull Request_ desde el proyecto padre a los hijos, pues no tienen sentido a nivel conceptual. Un _Pull Request_ se debe realizarse desde los hijos al padre y actualizando los forks hijos haciendo uso de git como aparece en el esquema. Esto se explica mejor en las [conclusiones](https://github.com/decide-ganimedes-censo/decide-ganimedes-censo/wiki/Documento-del-proyecto#conclusiones-y-trabajo-futuro) .
 
 ## Gestión de ramas
@@ -763,7 +864,9 @@ Respecto a la forma de traer los cambio de del proyecto común y subirlos se esp
 <p align="center">
   <img src="https://user-images.githubusercontent.com/19238184/51089566-97f90980-176f-11e9-938d-756add2770ad.png">
 </p>
-
+<p align="center">
+  <b>Imagen 57</b>:
+</p>
 Como se indica en el diagrama, cada rama tiene asociado un color. El origen de un commit viene marcado por un color, el flujo horizontal marca los merge, el color de las flechas también indica desde donde se están trayendo los cambios.
 
 ## Gestión de construcción e integración continua
@@ -775,7 +878,7 @@ La **gestión de construcción e integración continua** está parcialmente auto
 </p>
 
   <p align="center">
-  <b>Imagen XX</b>: Ejemplo de cómo se ejecuta Travis CI en cada rama del repositorio.
+  <b>Imagen 58</b>: Ejemplo de cómo se ejecuta Travis CI en cada rama del repositorio.
 </p>
 
 Una vez construido, ejecuta los test para comprobar que la integración de los cambios se ha realizado correctamente por los distintos usuarios, de esta forma conseguimos potenciar **la razón de ser del testing**: **comprobar de forma constante el correcto de funcionamiento de la aplicación cada vez que hay cambios**.
@@ -794,7 +897,7 @@ Si todo se ha realizado correctamente, se mostrará en verde y si algo sale mal 
 </p>
 
   <p align="center">
-  <b>Imagen XX</b>: Caso de éxito en Travis CI para una release.
+  <b>Imagen 59</b>: Caso de éxito en Travis CI para una release.
 </p>
 
   <p align="center">
@@ -802,7 +905,7 @@ Si todo se ha realizado correctamente, se mostrará en verde y si algo sale mal 
 </p>
 
   <p align="center">
-  <b>Imagen XX</b>: Error de Travis CI para una release.
+  <b>Imagen 60</b>: Error de Travis CI para una release.
 </p>
 
 ## Gestión de liberaciones, despliegue y entregas
@@ -812,19 +915,27 @@ Todo el proceso para realizar las liberaciones (a partir de ahora releases), est
 * Las releases.
 
 ![travisreleases](https://user-images.githubusercontent.com/19238184/51090490-0395a380-177d-11e9-9db0-34660b41b42f.png)
-
+<p align="center">
+  <b>Imagen 61</b>:
+</p>
 * El deploy:
 
 ![travisdeploy](https://user-images.githubusercontent.com/19238184/51090542-65560d80-177d-11e9-8a64-cc2ab856f663.png)
-
+<p align="center">
+  <b>Imagen 62</b>:
+</p>
 Y además compruebas previamente que se este en la rama adecuada y el deploy este activado:
 
 ![travischeck](https://user-images.githubusercontent.com/19238184/51090550-8159af00-177d-11e9-92b9-b9be711cea1f.png)
-
+<p align="center">
+  <b>Imagen 63</b>:
+</p>
 Eso se ha conseguido mediante las variables de entorno de Travis.
 
 ![settingvariables](https://user-images.githubusercontent.com/19238184/51090565-c8e03b00-177d-11e9-9cd9-cfd8bc0a839f.png)
-
+<p align="center">
+  <b>Imagen 64</b>:
+</p>
 A continuación de describen dichas variables:
 
 * DEPLOY_TRAVIS → Está variable puede tomar los valores 1 ó 0, 1 si queremos que despliegue en heroku 0 de lo contario.
@@ -850,26 +961,34 @@ Esta son nuestras releases: [https://github.com/decide-ganimedes-censo/decide-ga
 
 La [licencia final](https://github.com/decide-ganimedes-censo/decide-ganimedes-censo/blob/master/LICENSE) viene dada por la [licencia inicial](https://github.com/decide-ganimedes-censo/decide-ganimedes-censo/blob/master/LICENSE) del proyecto, una licencia GNU que obliga a mantener dicha licencia en proyecto derivados, así es también con otras librerías que hemos usado como materialize que tiene licencia MIT, son licencias permisivas y flexibles, por lo que en nuestro proyecto pasan a tener la licencia GNU.
 
-### Despligue
+### Despliegue
 
 El despliegue se ha realizado usando Heroku, puede verse aquí desplegada la aplicación:
 
 [https://decide-ganimedes-censo.herokuapp.com/](https://decide-ganimedes-censo.herokuapp.com/)
-
+<p align="center">
+  <b>Imagen 65</b>:
+</p>
 Para ello tras crear el proyecto además de poner el [Procfile](https://github.com/decide-ganimedes-censo/decide-ganimedes-censo/blob/master/Procfile) en nuestro directorio raiz del repositorio se debe configurar lo siguiente en heroku:
 
 * Método de despliegue.
 
 ![method](https://user-images.githubusercontent.com/19238184/51090933-e2848100-1783-11e9-8cdc-fa6136d29a06.png)
-
+<p align="center">
+  <b>Imagen 66</b>:
+</p>
 * Buildpacks.
 
 ![buildpacks](https://user-images.githubusercontent.com/19238184/51090964-18296a00-1784-11e9-961a-1624d24cfe27.png)
-
+<p align="center">
+  <b>Imagen 67</b>:
+</p>
 * Variable de Heroku.
 
 ![vars](https://user-images.githubusercontent.com/19238184/51090971-2d05fd80-1784-11e9-8a3a-5bc549f55994.png)
-
+<p align="center">
+  <b>Imagen 68</b>:
+</p>
 ### Entrega
 
 La entrega de nuestro proyecto está formada por dos partes por una lado las releases que pone a disposición el código de nuestra aplicación y por otro lado el despliegue de la aplicación en Heroku. Cabe aclarar que las releases permiten diferenciar entre las versiones de desarrollo inestables y las versiones que deben ser estables para poder ser entregadas.
@@ -881,7 +1000,9 @@ Todas las herramientas que se han utilizado a lo largo de desarrollo del proyect
   <p align="center">
   <img src="https://user-images.githubusercontent.com/9322398/51078467-923eed80-16b5-11e9-9b85-d22f9e268eb5.png">
 </p>
-
+<p align="center">
+  <b>Imagen 69</b>:
+</p>
 **Git** es el sistema de control de versiones que utilizaremos para controlar el proyecto permitiendo gestionar el ćodigo y los cambios realizados durante el desarrollo, las personas que intervinieron, etc. 
 
 **GitHub** es un servicio de alojamiento de repositorios de software gestionados por el sistema de control de versiones Git que hace posible compartir el código de una manera más fácil ofreciendo servicios adicionales tales como gestor de incidencias, sistema de Releases (mejorando los tags de Git), [tablero Kanban](https://github.com/decide-ganimedes-censo/decide-ganimedes-censo/projects/3), etc. 
@@ -891,11 +1012,15 @@ Además, gracias a que GitHub ofrece integración con otros servicios externos q
   <p align="center">
   <img width="60%" heigth="60%" src="https://user-images.githubusercontent.com/9322398/51079996-a691e300-16d3-11e9-982f-74fcbe75682e.png">
 </p>
-
+<p align="center">
+  <b>Imagen 70</b>:
+</p>
   <p align="center">
   <b>Fuente</b>: <a href=https://devopsti.wordpress.com/2014/09/26/integracion-continua-ci-entrega-continua-cd-y-despliegue-continuo-cd/"> Integración continua y despliegue continuo </a>
 </p>
-  
+  <p align="center">
+  <b>Imagen 71</b>:
+</p>
 **Travis CI** es un servicio de integración continua distribuido y alojado que se utiliza para crear y probar proyectos de software alojados en GitHub sin coste alguno. Ha sido utilizado para ejecutar los test unitarios, crear las releases del proyecto y "ordenar" a **Heroku** que comience el proceso de despliegue.  
 
 **Heroku** es una infraestructura de tipo [PaaS](https://en.wikipedia.org/wiki/Platform_as_a_service) que nos ofrece una plataforma de desarrollo con la que interactuamos. La idea básica es que los desarrolladores suban sus aplicaciones y que Heroku se encargue de la configuración de forma "automática". Se integra con GitHub a través de un _[webhook](https://developer.github.com/webhooks/)_ y se ejecuta cuando se produce un cambio en una rama especifica (en nuestro caso, la rama [release](https://github.com/decide-ganimedes-censo/decide-ganimedes-censo/tree/releases)).
@@ -931,7 +1056,9 @@ Un Pull Repuest no es más que una solicitud para que el propietario se baje tus
 A varios de nosotros nos ha ocurrido que por falta de experiencia con la herramienta Git que los commits no aparecían con los autores correctos, provocando que las líneas de código no se contabilizasen de forma adecuada.
 
 ![image](https://user-images.githubusercontent.com/9322398/50795887-ff2a4000-12cf-11e9-8ff7-3f2aa59f40d3.png)
-
+<p align="center">
+  <b>Imagen 72</b>:
+</p>
 #### **Configuración en un sistema Linux (probado en [Ubuntu 18.04 Bionic Beaver [x64]](http://releases.ubuntu.com/18.04/ubuntu-18.04.1-desktop-amd64.iso))**:
 
 Para poder utilizar Git necesitamos especificar el nombre y el correo del autor que ha realizado un cambio. Para ello podemos configurarlos de dos formas distintas:
@@ -969,14 +1096,18 @@ Hay que tener cuidado a la hora de trabajar con los formularios si necesitamos u
     ModelMutipleChoiceField en lugar de MultipleChoiceField.
 
 ![image](https://user-images.githubusercontent.com/9322398/50795464-9c847480-12ce-11e9-94a8-b838efbe7bf2.png)
-
+<p align="center">
+  <b>Imagen 73</b>:
+</p>
 
 ### Versiones de las imágenes utilizadas en docker-compose.yml
 
 Al hacer uso del script generado para realizar el despliegue de docker, se produce un error, el cual nos informa que la base de datos postgreSQL no tiene una versión válida. Pero estos errores no han sido por el script.
 
 ![image](https://user-images.githubusercontent.com/9322398/50798518-f12ced00-12d8-11e9-940d-117d023c824e.png)
-
+<p align="center">
+  <b>Imagen 74</b>:
+</p>
 
 En determinadas máquinas Linux (no en todas) aparecen errores en el despliegue debido a que el fichero `docker-compose.yml` se descarga determinadas versiones que causan conflictos con el resto de contenedores.
 
@@ -990,7 +1121,9 @@ Desconozco porque ocurre, ya que a mi me pasó y lo solucioné editando el `dock
  * **Opción 2**: opción 7 con el demonio de Docker ACTIVO en el script dockerManager.sh
 
 ![image](https://user-images.githubusercontent.com/9322398/50784727-cc238480-12ae-11e9-90f3-d17ef01c6cae.png)
-
+<p align="center">
+  <b>Imagen 75</b>:
+</p>
 #### Solución:
 
 Tendréis que indicar manualmente en el `docker-compose.yml` qué versión de imagen tenéis que descargarse para que deje de dar conflicto. Eso se ve fácilmente observando los logs que devuelven los contenedores.
@@ -998,5 +1131,7 @@ Tendréis que indicar manualmente en el `docker-compose.yml` qué versión de im
 Buscaremos una imágen en **Docker Hub** que solucione esta incidencia. En este caso, se soluciona escribiendo la versión de **[PostgreSQL 11.1-alpine](https://hub.docker.com/_/postgres)** de **[Docker Hub](https://hub.docker.com/)** en el fichero `docker-compose.yml`
 
 ![image](https://user-images.githubusercontent.com/9322398/50785278-69cb8380-12b0-11e9-985c-3d429d1a2a9b.png)
-
+<p align="center">
+  <b>Imagen 76</b>:
+</p>
 
