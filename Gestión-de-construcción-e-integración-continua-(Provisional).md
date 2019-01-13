@@ -2,7 +2,9 @@ La gestión de construcción e integración continua está parcialmente automati
 
 
 ![branch](https://user-images.githubusercontent.com/19238184/51089865-4e5eed80-1774-11e9-9513-9706441ca784.png)
-
+<p align="center>
+     **Imagen XX:** dsdasd
+</p>
 
 Una vez construido ejecuta los test para comprobar que la integración de los cambios se ha realizado correctamente por los distintos usuarios, de esta forma se potencia la razón de ser de los test que es comprobar de forma constante el correcto de funcionamiento de la aplicación cada vez que hay cambios.
 
