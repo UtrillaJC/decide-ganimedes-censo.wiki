@@ -563,7 +563,7 @@ Otra forma de despliegue en local es utilizando el entorno de desarrollo PyCharm
 
 ## Ejercicio de propuesta de cambio
 
-## Conclusiones de trabajo futuro
+## Conclusiones y trabajo futuro
 
 ## Rama de desarrollo en Git
 A la hora de utilizar Git, deberíamos haber creado una rama de desarrollo para fusionar los cambios de las ramas de cada miembro del grupo decide-ganimedes-censo y no combinarlo directamente con master. De esa forma, master estará siempre estable y en la rama de trabajo podremos combinar los cambios de funcionalidades parcialmente implementadas.
