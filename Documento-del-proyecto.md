@@ -476,20 +476,20 @@ Si fuera necesario los miembros del equipo comentarán lo que crean necesario en
 
   <p align="center">
   <img src="https://user-images.githubusercontent.com/9322398/51088103-fae0a580-175b-11e9-8a80-0d5c12ec6995.png">
-  <img src="https://user-images.githubusercontent.com/19238184/51087904-7d1b9a80-1759-11e9-809f-52d3d01e6195.png">
+  <img src="https://user-images.githubusercontent.com/19238184/51088193-f072db80-175c-11e9-9f48-6c93219fa48e.png">
 </p>
 
 En caso de que una issue sea invalida se etiquetará como invalida, duplicada si estuviera duplicada, se cerrará y se sacará del tablero Kanban.
 
-![invalido](https://user-images.githubusercontent.com/19238184/51087918-b6540a80-1759-11e9-98e6-e908ce7c80a5.png)
+  <p align="center">
+  <img src="https://user-images.githubusercontent.com/19238184/51087918-b6540a80-1759-11e9-98e6-e908ce7c80a5.png">
+</p>
 
-El issue se cierra cuando una tarea se incluye en la columna "En decide-ganimedes (master)", cerrándose de forma manual.
+El issue se cierra cuando una tarea se incluye en la columna _**En decide-ganimedes (master)**_, cerrándose de forma manual.
 
-¿Qué ocurre si surgen algún problema del tipo bug una vez cerrado un issue? Se crea un nuevo issue añadiendole la etiqueta de error correspondiente (bug). Para más información, 
-consultar el siguiente enlace:
-
-https://github.com/decide-ganimedes/decide-ganimedes/wiki/Documento-del-proyecto#etiquetas-prioridades-y-tipos	
-
+**Pregunta**: ¿Qué ocurre si surgen algún problema del tipo bug una vez cerrado un issue? 
+**Respuesta**: creamos un issue nuevo y añadimos la etiqueta de error _**bug**_. Para más información, 
+consultar el siguiente [enlace](https://github.com/decide-ganimedes/decide-ganimedes/wiki/Documento-del-proyecto#etiquetas-prioridades-y-tipos).
 
 ## Mapa de herramientas
 
