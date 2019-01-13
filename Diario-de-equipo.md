@@ -50,8 +50,18 @@
 
 * El equipo se reúne mediante Google Hangouts para trabajar en el proyecto. En concreto, se reúnen para ayudar a resolver unos problemas con las vistas de listado y creación de censo, pues no se conseguía crear ningún censo usando los filtros. Finalmente, se consiguió solventar el problema.
 
+# 6 de enero de 2018
+
+* En Ganímedes-Diseño se aprueba la edición de la página principal, para mostrar una portada con un par de fotos.
+
 # 7 de enero de 2018
 
 * Se decide que la issue #22 no es necesaria, y por tanto se invalida y cierra dicho issue. 
 
 * Se realiza una reunión mediante Google Hangouts para resolver un problema con la vista de listado de censos; en concreto, para visualizar el nombre de la votación y el email del votante del censo. El problema es resuelto y se suben los cambios al servidor.
+
+# 11 de enero de 2018
+
+**Reunión de Ganímedes**
+
+* Los miembros de Ganímedes se reúnen para hablar acerca de los puntos que hace falta terminar, y de algunos problemas que han surgido. Se necesita arreglar el selector de idioma, el poder votar en el repositorio desplegado de Heroku, quitar el botón de panel de administración del menú principal, poner el footer más pequeño, arreglar el captcha, terminar de maquetar el CSS de los módulos faltantes y activar las librerías de Heroku. Se reparte la tarea y el equipo se pone a trabajar en ello.
