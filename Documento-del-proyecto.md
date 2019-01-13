@@ -94,7 +94,7 @@ En este apartado indicaremos las tareas realizadas por cada miembro del grupo du
 
  ### M1
 
-** Tareas realizadas por Juan Carlos Utrilla: **
+**Tareas realizadas por Juan Carlos Utrilla:**
  * **Estudio del despliegue con Docker #16**, TE: 2h, TR: 2h
  * **Desarrollo de script de docker - versión 1.0 #16**, TE: 5h, TR: 9h
    **Descripción**: se ha tardado más de la cuenta debido a problemas de configuración con el equipo y aprendizaje del lenguaje de Scripting Bash.
@@ -129,7 +129,7 @@ El equipo se reunió para preparar y responder el formulario del M1 y asegurarse
 
 Cada miembro escogió una serie de mejoras basadas en la recomendaciones de mejora de Wadobo. Yo me quedé con el frontend de la aplicación.
 
-**Tareas realizadas por David Romero:
+**Tareas realizadas por David Romero:**
 
 * Familiarización y despligue de la aplicación con docker en Windows 10, TE: 4h, TR: 5h.
 **Descripción:** Instalación de docker for windows, aprendizaje de comandos y funcionamiento, corrección de errores y configuración del mismo.
@@ -141,7 +141,7 @@ Cada miembro escogió una serie de mejoras basadas en la recomendaciones de mejo
 
  ### M2
 
-** Tareas realizadas por Juan Carlos Utrilla:**
+**Tareas realizadas por Juan Carlos Utrilla:**
 
 * **Testing de base de datos en local**, TE:30m, TR:20m
    **Descripción**: por motivos de compatibilidad, en el entorno de desarrrollo voy a utililar sqlLite3.
@@ -150,7 +150,7 @@ Cada miembro escogió una serie de mejoras basadas en la recomendaciones de mejo
  * **Correcciones de la rama principal**, TE:1h, TR: 3h
    **Descripción**: debido a que el resto de grupo no usaban bien los Pull Request, tuvimos que reunirnos 3 grupos para solventar varios errores cometidos a la hora de subir los cambios.
 
-** Tareas realizadas por Marta Ramírez:**
+**Tareas realizadas por Marta Ramírez:**
 
 * Toma de decisión del framework a usar para mejorar el aspecto visual de la página. Tiempo estimado: 2 horas. Tiempo real: 3 horas.
 
@@ -190,7 +190,7 @@ El equipo volvió a reunirse para tener listo cuanto pudiéramos de los requisit
 **Descripción**: Lectura de la plantilla del Milestone 2 y respuesta de las cuestiones requeridas.
 ### M3
 
-** Tareas realizadas por Juan Carlos Utrilla:**
+**Tareas realizadas por Juan Carlos Utrilla:**
 
 * **Integración con los cambios de decide-ganimedes**, TE: 1h, TR: 1h
    **Descripción**: debido a los errores cometidos en la gestión de la rama principal, hemos integrado todos los cambios y corregido diversos problemas de integración.
@@ -205,7 +205,7 @@ El equipo volvió a reunirse para tener listo cuanto pudiéramos de los requisit
  * **Ayuda con el equipo de autenticación con Docker #26**, TE: 1h, TR: 1h
    **Descripción**: he colaborado para la resolución de un error del fichero docker-compose.yml.
 
-** Tareas realizadas por Marta Ramírez:**
+**Tareas realizadas por Marta Ramírez:**
 
 * Lectura de documentación de plantillas de Django en la página oficial y buscar información en Internet. Tiempo estimado: 1 hora. Tiempo real: 1 hora y media.
 
