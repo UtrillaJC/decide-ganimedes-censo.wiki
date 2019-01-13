@@ -889,11 +889,9 @@ En un sistema de información pueden surgir errores muy variados: error en el c�
   <p align="center">
   <img src="https://user-images.githubusercontent.com/19238184/51089902-9b42c400-1774-11e9-9dd5-60df9e0a6cb8.png">
 </p>
-<p align="center">
-  <b>Imagen 52</b>:
-</p>
+
   <p align="center">
-  Imagen 53: log de error en Travis
+  **Imagen 50:** log de error en Travis
 </p>
 
   <p align="center">
@@ -901,7 +899,7 @@ En un sistema de información pueden surgir errores muy variados: error en el c�
 </p>
 
   <p align="center">
-  Imágen 54: log de error en Heroku
+  **Imagen 51:** log de error en Heroku
 </p>
 
 
@@ -954,9 +952,11 @@ Para facilitar la compresión de cómo se actualiza el código tanto el proyecto
   <p align="center">
   <img src="https://raw.githubusercontent.com/Iriabow/pepe/master/rick.jpg">
 </p>
+
 <p align="center">
-  <b>Imagen 56</b>:
+  <b>Imagen 55</b>: Ejemplo de pull request.
 </p>
+
 Como podemos ver, no es nada recomendable hacer _Pull Request_ desde el proyecto padre a los hijos, pues no tienen sentido a nivel conceptual. Un _Pull Request_ se debe realizarse desde los hijos al padre y actualizando los forks hijos haciendo uso de git como aparece en el esquema. Esto se explica mejor en las [conclusiones](https://github.com/decide-ganimedes-censo/decide-ganimedes-censo/wiki/Documento-del-proyecto#conclusiones-y-trabajo-futuro) .
 
 ## Gestión de ramas
@@ -970,9 +970,11 @@ Respecto a la forma de traer los cambio de del proyecto común y subirlos se esp
 <p align="center">
   <img src="https://user-images.githubusercontent.com/19238184/51089566-97f90980-176f-11e9-938d-756add2770ad.png">
 </p>
+
 <p align="center">
-  <b>Imagen 57</b>:
+  <b>Imagen 56</b>: Ejemplo de gestión de ramas.
 </p>
+
 Como se indica en el diagrama, cada rama tiene asociado un color. El origen de un commit viene marcado por un color, el flujo horizontal marca los merge, el color de las flechas también indica desde donde se están trayendo los cambios.
 
 ## Gestión de construcción e integración continua
@@ -984,7 +986,7 @@ La **gestión de construcción e integración continua** está parcialmente auto
 </p>
 
   <p align="center">
-  <b>Imagen 58</b>: Ejemplo de cómo se ejecuta Travis CI en cada rama del repositorio.
+  <b>Imagen 57</b>: Ejemplo de cómo se ejecuta Travis CI en cada rama del repositorio.
 </p>
 
 Una vez construido, ejecuta los test para comprobar que la integración de los cambios se ha realizado correctamente por los distintos usuarios, de esta forma conseguimos potenciar **la razón de ser del testing**: **comprobar de forma constante el correcto de funcionamiento de la aplicación cada vez que hay cambios**.
@@ -1003,7 +1005,7 @@ Si todo se ha realizado correctamente, se mostrará en verde y si algo sale mal 
 </p>
 
   <p align="center">
-  <b>Imagen 59</b>: Caso de éxito en Travis CI para una release.
+  <b>Imagen 58</b>: Caso de éxito en Travis CI para una release.
 </p>
 
   <p align="center">
@@ -1011,7 +1013,7 @@ Si todo se ha realizado correctamente, se mostrará en verde y si algo sale mal 
 </p>
 
   <p align="center">
-  <b>Imagen 60</b>: Error de Travis CI para una release.
+  <b>Imagen 59</b>: Error de Travis CI para una release.
 </p>
 
 ## Gestión de liberaciones, despliegue y entregas
@@ -1022,26 +1024,33 @@ Todo el proceso para realizar las liberaciones (a partir de ahora releases), est
 
 ![travisreleases](https://user-images.githubusercontent.com/19238184/51090490-0395a380-177d-11e9-9db0-34660b41b42f.png)
 <p align="center">
-  <b>Imagen 61</b>:
+  <b>Imagen 60</b>: Releases.
 </p>
+
 * El deploy:
 
 ![travisdeploy](https://user-images.githubusercontent.com/19238184/51090542-65560d80-177d-11e9-8a64-cc2ab856f663.png)
+
 <p align="center">
-  <b>Imagen 62</b>:
+  <b>Imagen 61</b>: Deploys.
 </p>
+
 Y además compruebas previamente que se este en la rama adecuada y el deploy este activado:
 
 ![travischeck](https://user-images.githubusercontent.com/19238184/51090550-8159af00-177d-11e9-92b9-b9be711cea1f.png)
+
 <p align="center">
-  <b>Imagen 63</b>:
+  <b>Imagen 62</b>: Variables de entorno.
 </p>
+
 Eso se ha conseguido mediante las variables de entorno de Travis.
 
 ![settingvariables](https://user-images.githubusercontent.com/19238184/51090565-c8e03b00-177d-11e9-9cd9-cfd8bc0a839f.png)
+
 <p align="center">
-  <b>Imagen 64</b>:
+  <b>Imagen 63</b>: Variables de entorno.
 </p>
+
 A continuación de describen dichas variables:
 
 * DEPLOY_TRAVIS → Está variable puede tomar los valores 1 ó 0, 1 si queremos que despliegue en heroku 0 de lo contario.
