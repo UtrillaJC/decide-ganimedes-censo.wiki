@@ -35,7 +35,7 @@ Los pasos que hemos seguido para la su implementación son los siguientes:
   <b>Imagen XX</b>: Demostración del commit realizado 1
 </p>
 
-- **Paso 4**: nuestro coordinador [Jesus Ortíz](https://github.com/Iriabow), aunque podía haber sido otro miembro del equipo aparte del desarrollador, ha comprobado que los cambios realizado son 
+- **Paso 5**: nuestro coordinador [Jesus Ortíz](https://github.com/Iriabow), aunque podía haber sido otro miembro del equipo aparte del coordinador, ha comprobado que los cambios realizado son 
 correctos y ha movido el issue del tablero Kanban de **En revisión** a la columna **Pendiente de subir a master(censo)**. 
 
   <p align="center">
@@ -46,7 +46,7 @@ correctos y ha movido el issue del tablero Kanban de **En revisión** a la colum
   <b>Imagen XX</b>: cambiando el issue a Pendiente de subir a master(censo)
 </p>
 
-- **Paso 5**: una vez que los cambios se hayan volcado en la rama master, movemos el issue del tablero Kanban de **Pendiente de subir a master(censo)** a la columna **Pendiente de Pull Request**. En este momento, nuestro coordinador [Jesus Ortíz](https://github.com/Iriabow) habrá ejecutado el comando git pull con la rama master del fork principal Decide-Ganimedes-Censo para resolver todos los conflictos que puedan subir. Una vez los haya resuelto realizará una petición de Pull Request con el fork principal Decide-Ganimedes-Censo.
+- **Paso 6**: una vez que los cambios se hayan volcado en la rama master, movemos el issue del tablero Kanban de **Pendiente de subir a master(censo)** a la columna **Pendiente de Pull Request**. En este momento, nuestro coordinador [Jesus Ortíz](https://github.com/Iriabow) habrá ejecutado el comando git pull con la rama master del fork principal Decide-Ganimedes-Censo para resolver todos los conflictos que puedan subir. Una vez los haya resuelto realizará una petición de Pull Request con el fork principal Decide-Ganimedes-Censo.
 
   <p align="center">
   <img src="https://user-images.githubusercontent.com/9322398/51090898-5a05e080-1783-11e9-8363-81945722f128.png">
@@ -56,7 +56,7 @@ correctos y ha movido el issue del tablero Kanban de **En revisión** a la colum
   <b>Imagen XX</b>: cambiando el issue a Pendiente de Pull Request
 </p>
 
-- **Paso 6**: una vez que el Pull Request haya sido aceptado por algún coordinador del los otros submodulos, movemos la issue de **Pendiente de Pull Request** a **En decide-ganimedes(master)**
+- **Paso 7**: una vez que el Pull Request haya sido aceptado por algún coordinador del los otros submodulos, movemos la issue de **Pendiente de Pull Request** a **En decide-ganimedes(master)**
 
   <p align="center">
   <img src="https://user-images.githubusercontent.com/9322398/51090842-b4eb0800-1782-11e9-9d75-8ee67c8f62c0.png">
@@ -66,7 +66,7 @@ correctos y ha movido el issue del tablero Kanban de **En revisión** a la colum
   <b>Imagen XX</b>: cambiando el issue a En decide-ganimedes(master)
 </p>
 
-- **Paso 7**: para finalizar, ya podemos cerramos el issue y damos la mejora por implementada.
+- **Paso 8**: para finalizar, ya podemos cerramos el issue y damos la mejora por implementada.
 
   <p align="center">
   <img src="https://user-images.githubusercontent.com/9322398/51090983-5a52ab80-1784-11e9-88ac-796bd3afd919.png">
