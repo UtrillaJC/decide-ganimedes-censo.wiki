@@ -535,11 +535,11 @@ Una vez creada, si fuese necesario, comienza la comunicación con el equipo para
 Ahora bien, si un bug afecta a todo el sistema. El coordinador de Decide-Ganimedes-Censo extenderá una issue al repositorio padre haciendo referencia al repositorio hijo tal y como podemos ver en el siguiente ejemplo:
 
 - **Issue del repositorio hijo:** clic [aquí](https://github.com/decide-ganimedes/decide-ganimedes/issues/63).
-- **Issue del repositorio padre:** clic [aquí](https://github.com/decide-ganimedes-censo/decide-ganimedes-censo/issues/26)
+- **Issue del repositorio padre:** clic [aquí](https://github.com/decide-ganimedes-censo/decide-ganimedes-censo/issues/26).
 
-Bug en las issues (etiquetas) y logs de Travis, Heroku y Docker. Mensajes del debbuger de PyCharm y Django. 
+Para más información sobre cómo gestionar un issue, consulte el apartado [gestión de incidencias](https://github.com/decide-ganimedes-censo/decide-ganimedes-censo/wiki/Documento-del-proyecto#gesti%C3%B3n-de-incidencias).
 
-Referencia a enlace de un debug.
+PENDIENTE: Bug en las issues (etiquetas) y logs de Travis, Heroku y Docker. Mensajes del debbuger de PyCharm y Django. 
 
 ## Gestión del código fuente
 
