@@ -377,6 +377,6 @@ Todas las herramientas que se han utilizado a lo largo de desarrollo del proyect
 
 Además, gracias a que GitHub ofrece integración con otros servicios externos que complementan su funcionalidad, permite cubrir algunas de sus carencias. Por ejemplo, **GitHub no ofrece integración continua** pero gracias a herramientas como **Travis CI** y **Heroku** pueden realizarlo y automatiza el proceso de testing y despliegue de nuestra aplicación.
 
-**Docker** es un software de gestión de contenedores que permite construir (_build_) nuestra aplicación d
+**Docker** es un software de gestión de contenedores que construye (_build_) y despliega nuestro código en local. Aunque también puede ser utilizada en un entorno de despliegue (producción), no lo hemos utilizado de esta forma. Para ello, se han modificado el Dockerfile y modificada la ubicación de determinado para poder hacerlo de esta forma.
 
-Tener empaquetada nuestra aplicación y sus dependencias en una imágen para poder desplegarla donde queramos
+Otra forma de despliegue en local es utilizando el entorno de desarrollo PyCharm. Para más información, véase el apartado Entorno de Desarrollo. 
