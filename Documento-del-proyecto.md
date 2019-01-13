@@ -892,7 +892,7 @@ En un sistema de informaci√≥n pueden surgir errores muy variados: error en el c√
 </p>
 
   <p align="center">
-  **Imagen 50:** log de error en Travis
+  <b>Imagen 50:</b> log de error en Travis
 </p>
 
   <p align="center">
@@ -900,7 +900,7 @@ En un sistema de informaci√≥n pueden surgir errores muy variados: error en el c√
 </p>
 
   <p align="center">
-  **Imagen 51:** log de error en Heroku
+  <b>Imagen 51:</b> log de error en Heroku
 </p>
 
 
