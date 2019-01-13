@@ -375,7 +375,7 @@ Todas las herramientas que se han utilizado a lo largo de desarrollo del proyect
 
 **Git** es el sistema de control de versiones que utilizaremos para controlar el proyecto permitiendo gestionar el ćodigo y los cambios realizados durante el desarrollo, las personas que intervinieron, etc. 
 
-**GitHub** es un servicio de alojamiento de repositorios de software gestionados por el sistema de control de versiones Git que hace posible compartir el código de una manera más fácil ofreciendo servicios adicionales tales como gestor de incidencias, sistema de Releases (mejorando los tags de Git), etc. 
+**GitHub** es un servicio de alojamiento de repositorios de software gestionados por el sistema de control de versiones Git que hace posible compartir el código de una manera más fácil ofreciendo servicios adicionales tales como gestor de incidencias, sistema de Releases (mejorando los tags de Git), [tablero Kanban](https://github.com/decide-ganimedes-censo/decide-ganimedes-censo/projects/3), etc. 
 
 Además, gracias a que GitHub ofrece integración con otros servicios externos que complementan su funcionalidad, resuelve algunas de sus carencias. Por ejemplo, **GitHub no ofrece integración continua ni despliegue automático** pero gracias a herramientas como **Travis CI** y **Heroku** pueden realizarlo,  automatizando el proceso de testing y despliegue de nuestra aplicación respectivamente. 
 
