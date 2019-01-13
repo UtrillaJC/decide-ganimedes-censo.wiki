@@ -465,16 +465,19 @@ Para ello, realizaremos los siguientes pasos
     ![image](https://user-images.githubusercontent.com/9322398/50982833-5a417a00-14fe-11e9-98a4-89222e4b0087.png)
 
 <p align="center">
-  <b>Imagen 24</b>:
+  <b>Imagen 24</b>: Página principal de GitHub.
 </p>
+
 - **Paso 2**: desde la terminal de comandos y desde la ubicación de nuestro PC donde queremos clonar el proyecto ejecutaremos el siguiente comando.
 
       git clone https://github.com/decide-ganimedes-censo/decide-ganimedes-censo.git
 
-    ![image](https://user-images.githubusercontent.com/9322398/50983402-b527a100-14ff-11e9-8557-2727e338bad9.png)
+  ![image](https://user-images.githubusercontent.com/9322398/50983402-b527a100-14ff-11e9-8557-2727e338bad9.png)
+
 <p align="center">
-  <b>Imagen 24</b>:
+  <b>Imagen 25</b>:
 </p>
+
 ***
 
 ### Configuración de las dependencias
