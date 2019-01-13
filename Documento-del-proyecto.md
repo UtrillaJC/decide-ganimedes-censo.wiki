@@ -477,8 +477,9 @@ Para listar todos los contenedores desplegados utilizaremos los siguientes coman
 
 Si observamos el resultado después de lanzar docker-compose, podemos deducir que despliega los siguientes contenedores:
 
-- **decide**
-- **decide** 
+- **decide_nginx**:  contiene los fichero estáticos.
+- **decide_web**: contiene los datos de Django.
+- **decide_db** o **postgres**: contiene la base de datos. 
 
 **Nota**: para obtener más información sobre el funcionamiento del script `dockerManager.sh`, consulte el siguiente [enlace](https://github.com/decide-ganimedes-censo/decide-ganimedes-censo/blob/master/docker/README.md).  
 
