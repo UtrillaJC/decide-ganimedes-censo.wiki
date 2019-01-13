@@ -91,7 +91,7 @@ Aunque ya se ha definido en otras secciones, en el subsistema censo se han imple
 ## Planificación del proyecto
 En este apartado indicaremos las tareas realizadas por cada miembro del grupo durante el desarrollo del proyecto, en la que especificaremos para cada Milestone las tareas realizadas por cada uno. Cada tarea contendrá un título, un tiempo estimado(**TE**), el tiempo real dedicado(**TR**) y una breve descripción de la misma:
 
- ### M1
+ ### MILESTONE 1
 
 **Tareas realizadas por Juan Carlos Utrilla:**
  * **Estudio del despliegue con Docker #16**. TE: 2h, TR: 2h
@@ -126,7 +126,7 @@ En este apartado indicaremos las tareas realizadas por cada miembro del grupo du
 * **Preparación del Milestone 1.** TE: 3h, TR: 3h.
 **Descripción**: Preparar la plantilla del Milestone 1, decidiendo las tareas que realizaré, y reunión con el grupo de trabajo para la elaboración de la misma.
 
- ### M2
+ ### MILESTONE 2
 
 **Tareas realizadas por Juan Carlos Utrilla:**
 
@@ -168,7 +168,7 @@ En este apartado indicaremos las tareas realizadas por cada miembro del grupo du
 * **Preparación de la plantilla del Milestone 2**. TE: 2h, TR: 3h.
 **Descripción**: Lectura de la plantilla del Milestone 2 y respuesta de las cuestiones requeridas.
 
-### M3
+### MILESTONE 3
 
 **Tareas realizadas por Juan Carlos Utrilla:**
 
