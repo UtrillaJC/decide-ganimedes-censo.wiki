@@ -94,9 +94,10 @@ Aunque ya se ha definido en otras secciones, en el subsistema censo se han imple
 
 ## Entorno de desarrollo
 
-En Decide-Ganimedes-Censo hemos elegido dos entornos de desarrollo (IDE) dependiendo de la experiencia de cada miembro: 
+En Decide-Ganimedes-Censo hemos elegido dos entornos de desarrollo dependiendo de la experiencia de cada miembro: 
  - [PyCharm Professional  2018.3](https://www.jetbrains.com/pycharm/download/download-thanks.html) (con licencia de la Universidad de Sevilla).
  - [Sublime Text 3.1.1](https://www.sublimetext.com/3) (Unregistered version)
+ - [Docker 18.06.1-ce](https://www.docker.com/)
 
 La configuración de cada entorno de desarrollo depende del sistema operativo que se haya utilizado. La lista de sistemas operativos utilizados junto al entorno de desarrollo utilizado se detallan a continuación:
 
@@ -106,6 +107,7 @@ La configuración de cada entorno de desarrollo depende del sistema operativo qu
    | [Ramírez González, Marta](https://github.com/chainwarden16) | [Máquina virtual Lubuntu 18.04 Bionic Beaver [x64] de OSBoxes](https://sourceforge.net/projects/osboxes/files/v/vb/33-Lb--t/18.04.1/184164.7z/download) | [Sublime Text 3.1.1](https://www.sublimetext.com/3) |
    | [Romero Esparraga, David](https://github.com/davidromesp) | [Windows 10](https://software-download.microsoft.com/pr/Win10_1809Oct_Spanish_x64.iso?t=584f85d8-5dd8-46ff-9ce0-55ecdfcf1554&e=1547206623&h=8f861b3773ee936dde8e5605c01c51c1) | [PyCharm Professional  2018.3](https://www.jetbrains.com/pycharm/download/download-thanks.html) |
    | [Utrilla Martín, Juan Carlos](https://github.com/UtrillaJC) | [Ubuntu 18.04 Bionic Beaver [x64]](http://releases.ubuntu.com/18.04/ubuntu-18.04.1-desktop-amd64.iso) | [PyCharm Professional  2018.3](https://www.jetbrains.com/pycharm/download/download-thanks.html) |
+   | Todos | Contenedores de Docker | [Docker 18.06.1-ce](https://www.docker.com/) |
 
 
 ***
@@ -402,7 +404,6 @@ El proyecto viene ya configurado para funcionar con SQLite3, por lo que no tendr
   <img src="https://user-images.githubusercontent.com/9322398/51068670-ca94ec00-1621-11e9-962e-cce9e7834418.png">
 </p>
 
-
 ***
 
 ### Preparando la configuración de ejecución/depuración (Run/Debug)
@@ -437,6 +438,16 @@ Para ello, realizaremos los siguientes pasos:
 
   ![image](https://user-images.githubusercontent.com/9322398/51074920-45432300-1685-11e9-919f-5682068fde8e.png)
 
+
+***
+
+### Despliegue con Docker
+
+Debido a que al comienzo de la asignatura  tuvimos problemas a la hora de utilizar las distintas herramientas del entorno de desarrollo, optamos por utilizar la opción de Docker ya integrada con el proyecto.
+
+Para simplificar el despliegue de los contenedores de Docker utilizamos la herramienta [docker-compose](https://docs.docker.com/compose/). Esto junto a las modificaciones del Dockerfile y el script dockerManager.sh nos permite mejorar la automatización.
+
+[POR TERMINAR] 
 
 ## Mapa de herramientas
 
