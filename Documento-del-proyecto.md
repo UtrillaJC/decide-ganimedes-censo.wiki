@@ -475,7 +475,7 @@ Para ello, realizaremos los siguientes pasos
   ![image](https://user-images.githubusercontent.com/9322398/50983402-b527a100-14ff-11e9-8557-2727e338bad9.png)
 
 <p align="center">
-  <b>Imagen 25</b>:
+  <b>Imagen 25</b>: Descarga del repositorio finalizada.
 </p>
 
 ***
@@ -488,9 +488,11 @@ Para ello, realizaremos los siguientes pasos
 <p align="center">
   <img src="https://user-images.githubusercontent.com/9322398/50980696-a0480f00-14f9-11e9-91c1-ca90f0fa0780.png">
 </p>
+
 <p align="center">
-  <b>Imagen 25</b>:
+  <b>Imagen 26</b>: Idea mental virtualenv.
 </p>
+
 **Nota 1**: En Ubuntu 18.04 Bionic Beaver [x64] funciona con Python 2.7 por defecto.
 
 **Nota 2**: para la instalación de virtualenv utilizamos el gestor de paquetes pip que suele venir incluido con la instalación de Python. El repositorio principal que usa pip para encontrar paquetes de código abierto es 
@@ -525,15 +527,18 @@ Para ello, realizaremos los siguientes pasos
 <p align="center">
   <img src="https://user-images.githubusercontent.com/9322398/50986321-d049df00-1506-11e9-80f6-c3325e4f0f9e.png"/>
 </p>
+
 <p align="center">
-  <b>Imagen 27</b>:
+  <b>Imagen 27</b>: Selección del proyecto.
 </p>
+
 - **Paso 2**: seleccionamos el directorio decide dentro del directorio de proyecto decide-ganimedes-censo. Al hacer clic sobre OK ya podremos trabajar con nuestro código en PyCharm.
 <p align="center">
   <img src="https://user-images.githubusercontent.com/9322398/50986451-29b20e00-1507-11e9-8b7e-9992ca296aab.png"/>
 </p>
+
 <p align="center">
-  <b>Imagen 28</b>:
+  <b>Imagen 28</b>: Seleccionando el directorio.
 </p>
 
 ***
@@ -547,23 +552,29 @@ En nuestro caso, mediante virtualenv hemos creado un entorno virtual e instalado
 - **Paso 1**: con PyCharm abierto, hacemos clic en el menú File > Settings en el que se desplegará una pantalla y buscamos Project Interpreter:
 
   ![image](https://user-images.githubusercontent.com/9322398/50987268-71d23000-1509-11e9-96dd-944c58927a52.png)
+
 <p align="center">
-  <b>Imagen 29</b>:
+  <b>Imagen 29</b>: Intérprete actual.
 </p>
+
   **Nota**: si nos fijamos en la imagen, PyCharm está trabajando con el interprete instalado en el sistema operativo.
 
 - **Paso 2**: hacemos clic en la rueda de Project Interpreter > Add y añadimos el entorno virtual recien creado y hacemos clic en OK.
 
   ![image](https://user-images.githubusercontent.com/9322398/51075256-6b6ac200-1689-11e9-8bc7-9956f88a4cef.png)
 <p align="center">
-  <b>Imagen 30</b>:
+
+  <b>Imagen 30</b>: Seleccionando intérprete creado.
 </p>
+
 - **Paso 3**: si todo ha salido correctamente, aparecerán todas las dependencias instaladas en el interprete.
 
   ![image](https://user-images.githubusercontent.com/9322398/51075284-be447980-1689-11e9-8231-6c11665d7846.png)
 <p align="center">
-  <b>Imagen 31</b>:
+
+  <b>Imagen 31</b>: Finalización del proceso de selección de intérprete.
 </p>
+
 ***
 
 ### Configuración del proyecto en Django 
@@ -573,9 +584,11 @@ Debemos indicar a PyCharm los ficheros de configuración de Django para poder tr
 - **Paso 1**: Seleccionamos File > Settings, desplegándose una ventana. Y hacemos clic en Languages & Frameworks > Schemas & DTDs > Django. Configuramos el proyecto con los siguientes datos.
 
   ![image](https://user-images.githubusercontent.com/9322398/51075094-57be5c00-1687-11e9-8512-675d7b651e9d.png)
+
 <p align="center">
-  <b>Imagen 32</b>:
+  <b>Imagen 32</b>: Integrando Pycharm con Django.
 </p>
+
 ***
 
 ### Configurando la base de datos
@@ -603,9 +616,11 @@ Para configurar la base de datos correctamente realizaremos los siguientes pasos
 <p align="center">
   <img src="https://user-images.githubusercontent.com/9322398/51067974-b2b86a80-1617-11e9-820f-75218f9cd72d.png">
 </p>
+
 <p align="center">
-  <b>Imagen 34</b>:
+  <b>Imagen 34</b>: Renombrando el fichero a local_settings.py.
 </p>
+
 - **Paso 4**: eliminamos del fichero local_settings.py la constante INSTALLED_APPS y modificamos la constante DATABASES con los siguientes datos:
 
         DATABASES = {
@@ -630,9 +645,11 @@ Para configurar la base de datos correctamente realizaremos los siguientes pasos
   <p align="center">
   <img src="https://user-images.githubusercontent.com/9322398/51068396-97e8f480-161d-11e9-8869-0637cd659196.png">
 </p>
+
 <p align="center">
-  <b>Imagen 35</b>:
+  <b>Imagen 35</b>: Tablas de PostgreSQL creadas.
 </p>
+
 #### Configurando SQLite3
 
 El proyecto viene ya configurado para funcionar con SQLite3, por lo que no tendremos que configurar nada.
