@@ -475,7 +475,10 @@ Para listar todos los contenedores desplegados utilizaremos los siguientes coman
   <img src="https://user-images.githubusercontent.com/9322398/51089094-f9b57580-1767-11e9-800b-9cf9547dc6c4.png">
 </p>
 
-Si observamos la siguiente imagen, 
+Si observamos el resultado después de lanzar docker-compose, podemos deducir que despliega los siguientes contenedores:
+
+- **decide**
+- **decide** 
 
 **Nota**: para obtener más información sobre el funcionamiento del script `dockerManager.sh`, consulte el siguiente [enlace](https://github.com/decide-ganimedes-censo/decide-ganimedes-censo/blob/master/docker/README.md).  
 
