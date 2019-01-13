@@ -293,7 +293,7 @@ La configuración de cada entorno de desarrollo depende del sistema operativo qu
 - **Paso 2**: confirmamos la petición envíada por JetBrains redirigiendo a un documento de subscripción.
 
 <p align="center">
-  <b>Imagen 10</b>: 
+  <b>Imagen 10</b>: Email de respuesta.
 </p>
 
    ![image](https://user-images.githubusercontent.com/9322398/50970113-cc0acb00-14e0-11e9-8ebb-33940192c16d.png)
@@ -301,28 +301,34 @@ La configuración de cada entorno de desarrollo depende del sistema operativo qu
 - **Paso 3**: aceptamos el documento de subscripción
 
    ![image](https://user-images.githubusercontent.com/9322398/50970322-63701e00-14e1-11e9-930e-e908a0e37e54.png)
+
 <p align="center">
-  <b>Imagen 11</b>:
+  <b>Imagen 11</b>: Aceptando el formulario de subscripción.
 </p>
+
 - **Paso 4**: si todo ha salido bien, nos aparecerá un mensaje de aprobación de la solicitud. Acto seguido nos logueamos en la cuenta de JetBrains.
 
    ![image](https://user-images.githubusercontent.com/9322398/50970482-c661b500-14e1-11e9-856d-74101dea470c.png)
+
 <p align="center">
-  <b>Imagen 11</b>:
+  <b>Imagen 12</b>: Petición aprobada y login en el sistema.
 </p>
+
 - **Paso 5**: nos aparecerá la licencia disponible y lista para descargar haciendo clic en **Download activation code**.
 
 ![image](https://user-images.githubusercontent.com/9322398/50970745-8fd86a00-14e2-11e9-96c6-bc1e099125a1.png)
+
 <p align="center">
-  <b>Imagen 12</b>:
+  <b>Imagen 13</b>: Descargando la licencia.
 </p>
+
 #### Añadiendo la licencia de a Pycharm Professional
 
 - **Paso 1**: copiamos el contenido de la licencia de PyCharm.
 
     ![image](https://user-images.githubusercontent.com/9322398/50971248-d5e1fd80-14e3-11e9-800d-12b4d3d7dd31.png)
 <p align="center">
-  <b>Imagen 13</b>:
+  <b>Imagen 14</b>:
 </p>
 - **Paso 2**: pegaremos la licencia abriendo el entorno de desarrollo en Help > Register > Activation code
 
@@ -330,7 +336,7 @@ La configuración de cada entorno de desarrollo depende del sistema operativo qu
   <img src="https://user-images.githubusercontent.com/9322398/50971577-9c5dc200-14e4-11e9-9bb4-abff98f6ab56.png">
 </p>
 <p align="center">
-  <b>Imagen 14</b>:
+  <b>Imagen 15</b>:
 </p>
 
 #### Instalación de PyCharm Professional 18.04 sobre Ubuntu 18.04 Bionic Beaver [x64]: 
