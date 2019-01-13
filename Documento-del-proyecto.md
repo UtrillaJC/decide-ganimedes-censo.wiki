@@ -76,30 +76,33 @@ Aunque ya se ha definido en otras secciones, en el subsistema censo se han imple
   <img src="https://user-images.githubusercontent.com/9322398/51086804-30c95e00-174b-11e9-8033-99572deec42d.png">
 </p>
 <p align="center">
-  <b>Imagen 04</b>:
+  <b>Imagen 05</b>: Botones de importación y exportación.
 </p>
   <p align="center">
   <img width="70%" heigth="70%" src="https://user-images.githubusercontent.com/9322398/51086853-c1a03980-174b-11e9-8e6b-c4b3add10cdc.png">
 </p>
 <p align="center">
-  <b>Imagen 05</b>:
+  <b>Imagen 06</b>: Formulario de importación de censos.
 </p>
+
 - **Script de gestión de Docker**: para mejorar la gestión de los contenedores de docker, se ha desarrollado el script `dockerManager.sh` basado en Bash Scripting que simplifica el proceso en gran medida. Esta mejora ha sido implementada por [Juan Carlos Utrilla](https://github.com/UtrillaJC) y testeada por [Jesús Ortiz](https://github.com/Iriabow). 
 
   <p align="center">
   <img src="https://user-images.githubusercontent.com/9322398/51086698-15118800-174a-11e9-8e87-306abfe8b447.png">
 </p>
 <p align="center">
-  <b>Imagen 06</b>:
+  <b>Imagen 07</b>: Ejemplo de script de dockerManager.sh.
 </p>
+
 - **Internacionalización del censo en varios idiomas: español, inglés y catalán**: esta mejora ha sido implementada por [Jesús Ortiz](https://github.com/Iriabow) en colaboración con el resto de subgrupos a partir de las [librerías de internacionalización de Django](https://docs.djangoproject.com/es/2.1/topics/i18n/translation/).
 
   <p align="center">
   <img src="https://user-images.githubusercontent.com/9322398/51087178-c830b000-174f-11e9-9dea-7511f2a52bc8.png">
 </p>
 <p align="center">
-  <b>Imagen 07</b>:
+  <b>Imagen 08</b>: Opciones de idiomas.
 </p>
+
 - **Mejorado frontend del censo**: para ello se ha utilizado el framework [materialize](https://materializecss.com/) acordado con el resto de grupos de Decide-Ganimedes. Esta mejora ha sido implementada por [Marta Ramírez](https://github.com/chainwarden16), [Jesús Ortiz](https://github.com/Iriabow) y [David Romero](https://github.com/davidromesp).
 
 - **Correcciones del Dockerfile principal**: han sido corregidas por [Juan Carlos Utrilla](https://github.com/UtrillaJC) y [Jesús Ortiz](https://github.com/Iriabow) con ayuda del script implementado.
