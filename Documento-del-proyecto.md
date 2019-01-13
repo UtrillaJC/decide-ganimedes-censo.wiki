@@ -89,7 +89,8 @@ Aunque ya se ha definido en otras secciones, en el subsistema censo se han imple
 - **Correcciones del Dockerfile principal**: han sido corregidas por [Juan Carlos Utrilla](https://github.com/UtrillaJC) y [Jesús Ortiz](https://github.com/Iriabow) con ayuda del script implementado.
 
 ## Planificación del proyecto
-En este apartado indicaremos las tareas realizadas por cada miembro del grupo durante el desarrollo del proyecto, en la que especificaremos para cada Milestone las tareas realizadas por cada uno. Cada tarea contendrá un título, un tiempo estimado(**TE**), el tiempo real dedicado(**TR**) y una breve descripción de la misma:
+
+En este apartado indicaremos las tareas realizadas por cada miembro del grupo durante el desarrollo del proyecto, en la que especificaremos para cada Milestone las tareas realizadas por cada uno. Cada tarea contendrá un título, el tiempo estimado(**TE**), el tiempo real dedicado(**TR**) y una breve descripción de la misma:
 
  ### MILESTONE 1
 
