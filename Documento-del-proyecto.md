@@ -564,15 +564,6 @@ Ahora bien, si un bug afecta a todo el sistema. El coordinador de Decide-Ganimed
 
 Para más información sobre cómo gestionar un issue, consulte el apartado [gestión de incidencias](https://github.com/decide-ganimedes-censo/decide-ganimedes-censo/wiki/Documento-del-proyecto#gesti%C3%B3n-de-incidencias).
 
-#### Depuración del código 
-
-
-
-
-
-Para más informació 
-
-PENDIENTE: Bug en las issues (etiquetas) y logs de Travis, Heroku y Docker. Mensajes del debbuger de PyCharm y Django. 
 
 ## Gestión del código fuente
 
