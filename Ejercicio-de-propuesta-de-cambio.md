@@ -37,6 +37,15 @@ correctos y ha movido el issue del tablero Kanban de **En revisión** a la colum
   <b>Imagen XX</b>: cambiando el issue a Pendiente de subir a master(censo)
 </p>
 
-- **Paso 4**:
+- **Paso 4**: una vez que los cambios se hayan volcado en la rama master, movemos el issue del tablero Kanban de **Pendiente de subir a master(censo)** a la columna **Pendiente de Pull Request**. En este momento, nuestro coordinador [Jesus Ortíz](https://github.com/Iriabow) habrá realizado una petición de Pull Request con el fork principal Decide-Ganimedes-Censo.
 
-- **Paso 5**:
+  <p align="center">
+  <img src="https://user-images.githubusercontent.com/9322398/51090842-b4eb0800-1782-11e9-9d75-8ee67c8f62c0.png
+">
+</p>
+
+  <p align="center">
+  <b>Imagen XX</b>: cambiando el issue a Pendiente de subir a master(censo) a la columna **Pendiente de Pull Request**
+</p>
+
+- **Paso 5**: 
