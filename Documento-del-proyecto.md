@@ -666,15 +666,19 @@ El proyecto viene ya configurado para funcionar con SQLite3, por lo que no tendr
   <p align="center">
   <img src="https://user-images.githubusercontent.com/9322398/51068507-86085100-161f-11e9-8a02-3f62c73dac59.png">
 </p>
+
 <p align="center">
-  <b>Imagen 36</b>:
+  <b>Imagen 36</b>: Base de datos sqLite.
 </p>
+
   <p align="center">
   <img src="https://user-images.githubusercontent.com/9322398/51068670-ca94ec00-1621-11e9-962e-cce9e7834418.png">
 </p>
+
 <p align="center">
-  <b>Imagen 37</b>:
+  <b>Imagen 37</b>: Fichero settings.py
 </p>
+
 ***
 
 ### Preparando la configuración de ejecución/depuración (Run/Debug)
@@ -692,30 +696,37 @@ Para ello, realizaremos los siguientes pasos:
   <p align="center">
   <img src="https://user-images.githubusercontent.com/9322398/51074474-fe9efa00-167f-11e9-9b68-078cb40235ed.png">
 </p>
+
 <p align="center">
-  <b>Imagen 38</b>:
+  <b>Imagen 38</b>: Añadiendo configuración.
 </p>
+
 - **Paso 2**: pulsamos el botón + > Django server
 
   <p align="center">
   <img src="https://user-images.githubusercontent.com/9322398/51074647-c39dc600-1681-11e9-9559-d86fe6c583f3.png">
 </p>
+
 <p align="center">
-  <b>Imagen 39</b>:
+  <b>Imagen 39</b>: Seleccionando Django server.
 </p>
+
 - **Paso 3**: rellenamos el formulario con la configuración que nos interese. Por ejemplo, podremos incluso indicar que la URL de inicio sea http://localhost:8000/admin. Una vez finalizado, hacemos clic en  OK.
 
   <p align="center">
   <img src="https://user-images.githubusercontent.com/9322398/51074690-31e28880-1682-11e9-834a-d1d1986fc390.png">
 </p>
+
 <p align="center">
-  <b>Imagen 40</b>:
+  <b>Imagen 40</b>: Configurando Django server.
 </p>
+
 - **Paso 4**: si todo se ha realizado correctamente ya podemos lanzar el servidor normalmente o en modo de depuración.
 
   ![image](https://user-images.githubusercontent.com/9322398/51074920-45432300-1685-11e9-919f-5682068fde8e.png)
+
 <p align="center">
-  <b>Imagen 41</b>:
+  <b>Imagen 41</b>: Ejemplo de funcionamiento.
 </p>
 
 ***
@@ -739,9 +750,11 @@ Para el despliegue de la aplicación podemos hacerlo de dos formas distintas:
   <p align="center">
   <img src="https://user-images.githubusercontent.com/9322398/51088906-e43f4c00-1765-11e9-8724-56c387ada549.png">
 </p>
+
 <p align="center">
-  <b>Imagen 42</b>:
+  <b>Imagen 42</b>: Encendiendo docker-compose.
 </p>
+
 #### Listando los contenedores 
 
 Para listar todos los contenedores desplegados utilizaremos los siguientes comandos:
@@ -755,9 +768,11 @@ Para listar todos los contenedores desplegados utilizaremos los siguientes coman
   <p align="center">
   <img src="https://user-images.githubusercontent.com/9322398/51089094-f9b57580-1767-11e9-800b-9cf9547dc6c4.png">
 </p>
+
 <p align="center">
-  <b>Imagen 43</b>:
+  <b>Imagen 43</b>: Listando docker-compose.
 </p>
+
 Si observamos el resultado después de lanzar docker-compose, podemos deducir que despliega los siguientes contenedores:
 
 - **decide_nginx**:  contiene los fichero estáticos.
@@ -771,6 +786,10 @@ Si observamos el resultado después de lanzar docker-compose, podemos deducir qu
 Hemos gestionado las incidencias a través de las issues de Github. Por regla general, cada issue se debe asociar a una tarea concreta (bug, funcionalidad, etc) y se incluye en un [tablero Kanban](https://github.com/decide-ganimedes-censo/decide-ganimedes-censo/projects/3), que controla el estado en el que se encuentra cada una. Cada estado se define en una columna del tablero Kanban. 
 ![issues](https://user-images.githubusercontent.com/19238184/51087848-c8817900-1758-11e9-82ce-82bb26c45b52.png)
 
+<p align="center">
+  <b>Imagen 44</b>: Listado de issues.
+</p>
+
 A continuación detallamos cada una de ellas:
 
 * **Pendientes de hacer**: se incluyen aquellas tareas (issues) que todavía no han comenzado.
@@ -782,14 +801,18 @@ A continuación detallamos cada una de ellas:
 
   <p align="center">
   <img src="https://user-images.githubusercontent.com/19238184/51087858-e058fd00-1758-11e9-942e-8a7412bea6ca.png">
+
 <p align="center">
-  <b>Imagen 46</b>:
+  <b>Imagen 45</b>: Tablero Kanban 1.
 </p>
+
   <img src="https://user-images.githubusercontent.com/19238184/51087863-e8b13800-1758-11e9-8e8a-6f1913c92884.png">
 </p>
+
 <p align="center">
-  <b>Imagen 47</b>:
+  <b>Imagen 46</b>: Tablero Kanban 2.
 </p>
+
 En cuanto al título de cada issue, el grupo Decide-Ganimedes ha establecido que una issue debe ser breve y concisa, pudiendo llevar una descripción opcional que describa el problema con el suficiente detalle como para que alguien ajeno pueda abordarlo.
 
 Las etiquetas utilizadas vienen definidas en [decide-ganimedes](https://github.com/decide-ganimedes/decide-ganimedes/wiki/Documento-del-proyecto#etiquetas-prioridades-y-tipos). 
@@ -798,27 +821,27 @@ Si fuera necesario los miembros del equipo comentarán lo que crean necesario en
 
   <p align="center">
   <img src="https://user-images.githubusercontent.com/9322398/51088103-fae0a580-175b-11e9-8a80-0d5c12ec6995.png">
+
 <p align="center">
-  <b>Imagen 48</b>:
+  <b>Imagen 47</b>: Ejemplo de respuesta 1.
 </p>
+
   <img src="https://user-images.githubusercontent.com/19238184/51088193-f072db80-175c-11e9-9f48-6c93219fa48e.png">
 </p>
+
 <p align="center">
-  <b>Imagen 49</b>:
+  <b>Imagen 48</b>: Ejemplo de respuesta 2.
 </p>
+
 En caso de que una issue sea invalida se etiquetará como invalida, duplicada si estuviera duplicada, se cerrará y se sacará del tablero Kanban.
   <p align="center">
   <img src="https://user-images.githubusercontent.com/19238184/51087918-b6540a80-1759-11e9-98e6-e908ce7c80a5.png">
 </p>
+
 <p align="center">
-  <b>Imagen 50</b>:
+  <b>Imagen 49</b>: Invalidación y duplicación.
 </p>
-  <p align="center">
-  <img src="https://user-images.githubusercontent.com/19238184/51087918-b6540a80-1759-11e9-98e6-e908ce7c80a5.png">
-</p>
-<p align="center">
-  <b>Imagen 51</b>:
-</p>
+
 El issue se cierra cuando una tarea se incluye en la columna _**En decide-ganimedes (master)**_, cerrándose de forma manual.
 
 Ciertas issues son escaladas al repositorio padre [decide-ganimedes](https://github.com/decide-ganimedes/decide-ganimedes), dichas issues son aquellas que afectan a otros módulos y además respecto a la issues que solo corresponden a censo se engloban varias issues menores en un issue mayor para escalarlas también en el padre para mantener informados a los otros módulos.
