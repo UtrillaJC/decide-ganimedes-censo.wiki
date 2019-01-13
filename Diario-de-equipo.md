@@ -100,4 +100,4 @@
 
 **Reunión de Ganímedes**
 
-* Cierre del proyecto oficial. Valoración del trabajo y los tiempos imputados en cada tarea. El problema con el repo padre y el pull request ha hecho que nos excedamos en tiempo.
+* Cierre y entrega del proyecto oficial. Valoración del trabajo y los tiempos imputados en cada tarea. El problema con el repo padre y el pull request ha hecho que nos excedamos en tiempo.
