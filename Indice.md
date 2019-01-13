@@ -17,3 +17,14 @@
 
 * [MILESTONE 3](https://github.com/decide-ganimedes-censo/decide-ganimedes-censo/wiki/Documento-del-proyecto#milestone-3)
 
+[Entorno de desarrollo](https://github.com/decide-ganimedes-censo/decide-ganimedes-censo/wiki/Documento-del-proyecto#entorno-de-desarrollo)
+
+[Gestión de incidencias](https://github.com/decide-ganimedes-censo/decide-ganimedes-censo/wiki/Documento-del-proyecto#gesti%C3%B3n-de-incidencias)
+
+[Gestión de depuración](https://github.com/decide-ganimedes-censo/decide-ganimedes-censo/wiki/Documento-del-proyecto#gesti%C3%B3n-de-depuraci%C3%B3n)
+
+[Gestión de ramas](https://github.com/decide-ganimedes-censo/decide-ganimedes-censo/wiki/Documento-del-proyecto#gesti%C3%B3n-de-ramas)
+
+[Gestión de liberaciones, despliegue y entregas](https://github.com/decide-ganimedes-censo/decide-ganimedes-censo/wiki/Documento-del-proyecto#gesti%C3%B3n-de-liberaciones-despliegue-y-entregas)
+
+[Mapa de herramientas](https://github.com/decide-ganimedes-censo/decide-ganimedes-censo/wiki/Documento-del-proyecto#mapa-de-herramientas)
