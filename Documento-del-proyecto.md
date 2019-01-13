@@ -30,7 +30,7 @@ La aplicación de Decide-Ganimedes es una aplicación basada en el framework de 
 </p>
 
 <p align="center">
-  <b>Imagen 01:</b>: Esquema general de la aplicación
+  <b>Imagen 01</b>: Esquema general de la aplicación
 </p>
 
 A continuación describimos la función que realiza cada submodulo:
@@ -285,20 +285,24 @@ La configuración de cada entorno de desarrollo depende del sistema operativo qu
 - **Paso 1**: rellenamos los datos de [este formulario](https://www.jetbrains.com/shop/eform/students) utilizando el correo de la Universidad de Sevilla para obtener nuestra licencia. 
 
    ![image](https://user-images.githubusercontent.com/9322398/50969949-438c2a80-14e0-11e9-9840-f33c7560cd12.png)
+
 <p align="center">
-  <b>Imagen 08</b>:
+  <b>Imagen 09</b>: Formulario de registro.
 </p>
+
 - **Paso 2**: confirmamos la petición envíada por JetBrains redirigiendo a un documento de subscripción.
+
 <p align="center">
-  <b>Imagen 09</b>:
+  <b>Imagen 10</b>: 
 </p>
+
    ![image](https://user-images.githubusercontent.com/9322398/50970113-cc0acb00-14e0-11e9-8ebb-33940192c16d.png)
 
 - **Paso 3**: aceptamos el documento de subscripción
 
    ![image](https://user-images.githubusercontent.com/9322398/50970322-63701e00-14e1-11e9-930e-e908a0e37e54.png)
 <p align="center">
-  <b>Imagen 10</b>:
+  <b>Imagen 11</b>:
 </p>
 - **Paso 4**: si todo ha salido bien, nos aparecerá un mensaje de aprobación de la solicitud. Acto seguido nos logueamos en la cuenta de JetBrains.
 
