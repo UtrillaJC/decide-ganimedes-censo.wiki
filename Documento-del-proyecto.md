@@ -30,7 +30,7 @@ La aplicación de Decide-Ganimedes es una aplicación basada en el framework de 
 </p>
 
 <p align="center">
-  <b>Fuente:</b> <a href="https://1984.lsi.us.es/wiki-egc/images/egc/6/6e/00-Decide1718.pdf">Esquema general de la aplicación</a>
+  <b>Imagen 01:</b>: Esquema general de la aplicación
 </p>
 
 A continuación describimos la función que realiza cada submodulo:
@@ -54,20 +54,22 @@ Aunque ya se ha definido en otras secciones, en el subsistema censo se han imple
   <img src="https://user-images.githubusercontent.com/9322398/51086760-ecd65900-174a-11e9-949c-5edd85e3e19c.png">
 </p>
  <p align="center">
-  <b>Imagen 01</b>: 
+  <b>Imagen 02</b>: Botones de los filtros implementados.
 </p>
   <p align="center">
   <img width="70%" heigth="70%" src="https://user-images.githubusercontent.com/9322398/51086827-70904580-174b-11e9-83cb-7ccbb41a73dc.png">
 </p>
+
  <p align="center">
-  <b>Imagen 02</b>:
+  <b>Imagen 03</b>: Filtros personalizados.
 </p>
   <p align="center">
   <img width="70%" heigth="70%" src="https://user-images.githubusercontent.com/9322398/51086901-6b7fc600-174c-11e9-8562-902d93835060.png">
 </p>
  <p align="center">
-  <b>Imagen 03</b>:
+  <b>Imagen 04</b>: Filtros unitarios.
 </p>
+
 - **Importación y exportación de censos**: para poder gestionar mejor los censos de la aplicación, se ha implementado la importación y exportación de censos en un fichero CSV. Para ello, se han implementado una serie de funciones en `views.py` y una serie de plantillas en el directorio templates. Esta mejora ha sido implementada por [Juan Carlos Utrilla](https://github.com/UtrillaJC) y las vistas fueron rediseñadas por [Jesús Ortiz](https://github.com/Iriabow).
 
   <p align="center">
@@ -487,7 +489,7 @@ Para ello, realizaremos los siguientes pasos
 - **Paso 1**: abrimos PyCharm y seleccionamos la opción Open para abrir el directorio de proyecto: 
 <p align="center">
   <img src="https://user-images.githubusercontent.com/9322398/50986321-d049df00-1506-11e9-80f6-c3325e4f0f9e.png"/>
-<p>
+</p>
 <p align="center">
   <b>Imagen 27</b>:
 </p>
