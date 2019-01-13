@@ -18,6 +18,10 @@ git commit -m "Funcionalidad x #nuemroIssue"
 git push
 ~~~
 
+Para bajar los cambios de github a local:
+~~~
+git pull
+~~~
 
 En los pull-request, se seguiran las instrucciones de la wiki principal a través del siguiente enlace:
 
@@ -27,3 +31,6 @@ Para facilitar la compresión de cómo se actualiza el código tanto el proyecto
 
 
 ![Schema](https://raw.githubusercontent.com/Iriabow/pepe/master/rick.jpg)
+
+
+No es nada recomendable hacer pull requests desde el proyecto padre a los hijos, pues no tienen sentido a nivel conceptual. La pull request se debe reserva para hacerla desde los hijos al padre y actualizar los forks hijos haciendo uso de git como aparece en el esquema.
