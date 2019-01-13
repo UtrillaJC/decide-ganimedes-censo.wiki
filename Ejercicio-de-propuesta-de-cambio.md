@@ -14,10 +14,19 @@ Los pasos que hemos seguido para la su implementación son los siguientes:
   <b>Imagen XX</b>: cambiando el issue a En proceso
 </p>
 
+- **Paso 3**: antes de continuar, probamos que los cambios realizados se han implementado correctamente ejecutando la aplicación desde alguno de los IDE explicados en el apartado [Entorno de desarrollo](https://github.com/decide-ganimedes-censo/decide-ganimedes-censo/wiki/Documento-del-proyecto#entorno-de-desarrollo).
 
+  <p align="center">
+  <img src="https://user-images.githubusercontent.com/9322398/51091084-ce418380-1785-11e9-8261-32dd723ef060.png">
+</p>
 
-- **Paso 3**: se creó la template `add_custom_census.html`, añadimos la url correspondiente en `urls.py` y la vista `views.py` para el modulo de census. [Ver commit](https://github.com/decide-ganimedes-censo/decide-ganimedes-censo/commit/7872b0fd2337609fff5bc70d209d41f92ece33cf). 
+  <p align="center">
+  <b>Imagen XX</b>: comprobando que los cambios se han implementado correctamente.
+</p>
 
+- **Paso 4**: se creó la template `add_custom_census.html`, añadimos la url correspondiente en `urls.py` y la vista `views.py` para el modulo de census. [Ver commit](https://github.com/decide-ganimedes-censo/decide-ganimedes-censo/commit/7872b0fd2337609fff5bc70d209d41f92ece33cf).
+
+  Tal y como tenemos configurado GitHub con Travis CI en Decide-Ganimedes-Censo, los test se ejecutarán al realizar un commit. Si todo ha salido correctamente, podemos continuar. En caso contrario, tendremos que ver que es lo que ha fallado. 
   <p align="center">
   <img src="https://user-images.githubusercontent.com/9322398/51090697-1b225b80-1780-11e9-953b-7443550b9f19.png">
 </p>
@@ -27,7 +36,7 @@ Los pasos que hemos seguido para la su implementación son los siguientes:
 </p>
 
 - **Paso 4**: nuestro coordinador [Jesus Ortíz](https://github.com/Iriabow), aunque podía haber sido otro miembro del equipo aparte del desarrollador, ha comprobado que los cambios realizado son 
-correctos y ha movido el issue del tablero Kanban de **En revisión** a la columna **Pendiente de subir a master(censo)**.
+correctos y ha movido el issue del tablero Kanban de **En revisión** a la columna **Pendiente de subir a master(censo)**. 
 
   <p align="center">
   <img src="https://user-images.githubusercontent.com/9322398/51090774-9df7e600-1781-11e9-83d8-2a30450255ed.png">
