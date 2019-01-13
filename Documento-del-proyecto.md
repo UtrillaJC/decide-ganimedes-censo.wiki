@@ -388,10 +388,11 @@ La configuración de cada entorno de desarrollo depende del sistema operativo qu
          sudo snap install pycharm-professional --classic
  
 #### Instalación de PyCharm Professional sobre Manjaro 18.0.2 [x64]:
+ Ejecutamos los siguientes comandos:
 
-- **Paso 1**: ...
+      flatpak install flathub com.jetbrains.PyCharm-Community 
 
-- **Paso 2**: ...
+      flatpak run com.jetbrains.PyCharm-Community
 
   [ESTO DEBE AÑADIRLO JESUS]
 
