@@ -16,7 +16,7 @@ Los pasos que hemos seguido para la su implementación son los siguientes:
 
 
 
-- **Paso 3**: se creó la template add_custom_census.html, añadimos la url correspondiente en urls.py y la vista views.py para el modulo de census. [Ver commit](https://github.com/decide-ganimedes-censo/decide-ganimedes-censo/commit/7872b0fd2337609fff5bc70d209d41f92ece33cf). 
+- **Paso 3**: se creó la template `add_custom_census.html`, añadimos la url correspondiente en `urls.py` y la vista `views.py` para el modulo de census. [Ver commit](https://github.com/decide-ganimedes-censo/decide-ganimedes-censo/commit/7872b0fd2337609fff5bc70d209d41f92ece33cf). 
 
   <p align="center">
   <img src="https://user-images.githubusercontent.com/9322398/51090697-1b225b80-1780-11e9-953b-7443550b9f19.png">
@@ -26,7 +26,7 @@ Los pasos que hemos seguido para la su implementación son los siguientes:
   <b>Imagen XX</b>: Demostración del commit realizado 1
 </p>
 
-- **Paso 3**: nuestro coordinador [Jesus Ortíz](https://github.com/Iriabow), aunque podía haber sido otro miembro del equipo aparte del desarrollador, ha comprobado que los cambios realizado son 
+- **Paso 4**: nuestro coordinador [Jesus Ortíz](https://github.com/Iriabow), aunque podía haber sido otro miembro del equipo aparte del desarrollador, ha comprobado que los cambios realizado son 
 correctos y ha movido el issue del tablero Kanban de **En revisión** a la columna **Pendiente de subir a master(censo)**.
 
   <p align="center">
@@ -37,15 +37,23 @@ correctos y ha movido el issue del tablero Kanban de **En revisión** a la colum
   <b>Imagen XX</b>: cambiando el issue a Pendiente de subir a master(censo)
 </p>
 
-- **Paso 4**: una vez que los cambios se hayan volcado en la rama master, movemos el issue del tablero Kanban de **Pendiente de subir a master(censo)** a la columna **Pendiente de Pull Request**. En este momento, nuestro coordinador [Jesus Ortíz](https://github.com/Iriabow) habrá realizado una petición de Pull Request con el fork principal Decide-Ganimedes-Censo.
+- **Paso 5**: una vez que los cambios se hayan volcado en la rama master, movemos el issue del tablero Kanban de **Pendiente de subir a master(censo)** a la columna **Pendiente de Pull Request**. En este momento, nuestro coordinador [Jesus Ortíz](https://github.com/Iriabow) habrá realizado una petición de Pull Request con el fork principal Decide-Ganimedes-Censo.
 
   <p align="center">
-  <img src="https://user-images.githubusercontent.com/9322398/51090842-b4eb0800-1782-11e9-9d75-8ee67c8f62c0.png
-">
+  <img src="https://user-images.githubusercontent.com/9322398/51090898-5a05e080-1783-11e9-8363-81945722f128.png">
 </p>
 
   <p align="center">
-  <b>Imagen XX</b>: cambiando el issue a Pendiente de subir a master(censo) a la columna **Pendiente de Pull Request**
+  <b>Imagen XX</b>: cambiando el issue a Pendiente de subir a master(censo) a la columna Pendiente de Pull Request
 </p>
 
-- **Paso 5**: 
+- **Paso 6**: una vez que el Pull Request haya sido aceptado por algún coordinador del los otros submodulos, movemos la issue de **Pendiente de Pull Request** a **En decide-ganimedes(master)**
+
+  <p align="center">
+  <img src="https://user-images.githubusercontent.com/9322398/51090842-b4eb0800-1782-11e9-9d75-8ee67c8f62c0.png">
+</p>
+
+  <p align="center">
+  <b>Imagen XX</b>: cambiando el issue a Pendiente de subir a master(censo) a la columna Pendiente de Pull Request
+</p>
+
