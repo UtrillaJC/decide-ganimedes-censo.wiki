@@ -8,6 +8,10 @@
 
 * El grupo se reunió de nuevo para poner en marcha la aplicación en Docker, probar a desplegarlo con dicha aplicación y resolver los problemas que surgiesen. Después de dicha reunión, todos fueron capaces de desplegar el proyecto en Docker satisfctoriamente.
 
+# 6 de octubre de 2018
+
+* Los coordinadores de los módulos se reunieron para discutir acerca de varios aspectos del proyecto Decide-Ganímedes.
+
 # 26 de octubre de 2018
 
 * El grupo se inscribió en el portal de opera como Decide-Ganímedes-Censo, con los cuatro integrantes actuales. También se añaden miembros del equipo de Censo al grupo Decide-Ganímedes al grupo de Telegram.
