@@ -1,4 +1,4 @@
-Hemos gestionado las incidencias a través de los issues de Github. Por regla general, cada issue se debe asociar a una tarea concreta (bug, funcionalidad, etc) y se incluye en un tablero Kanban, que controla el estado en el que se encuentra cada una. Cada estado se define una columna del tablero Kanban. A continuación detallamos cada una de ellas:
+Hemos gestionado las incidencias a través de las issues de Github. Por regla general, cada issue se debe asociar a una tarea concreta (bug, funcionalidad, etc) y se incluye en un tablero Kanban, que controla el estado en el que se encuentra cada una. Cada estado se define una columna del tablero Kanban. A continuación detallamos cada una de ellas:
 
 * Pendientes de hacer: se incluyen aquellas tareas (issues) que todavía no han comenzado.
 * En proceso: se incluyen aquellas tareas que están en desarrollo.
@@ -11,9 +11,13 @@ En cuanto a el título de cada issue, el grupo decide-ganimedes ha establecido q
 
 Las etiquetas utilizadas vienen definidas en [decide-ganimedes](https://github.com/decide-ganimedes/decide-ganimedes/wiki/Documento-del-proyecto#etiquetas-prioridades-y-tipos). 
 
-El issue se cierra cuando una tarea se incluye en la columna "En decide-ganimedes (master)", cerrándose de forma manual y haciendo una referencia al commit que lo cierra.
+Además si fuera necesario los miebros del equipo comentarán lo que crean necesario en la issue, siendo explicativos y concisos, evitando repeticiones y comentarios irrelevantes.
 
-¿Qué ocurre si surgen algún problema del tipo bug una vez cerrado un issue? Se crea un nuevo issue añadiendole la etiqueta de error correspondiente. Para más información, 
+En caso de que una issue sea invalida se etiquetará como invalida, duplicada si estuviera duplicada, se cerrará y se sacará del tablero kanban.
+
+El issue se cierra cuando una tarea se incluye en la columna "En decide-ganimedes (master)", cerrándose de forma manual.
+
+¿Qué ocurre si surgen algún problema del tipo bug una vez cerrado un issue? Se crea un nuevo issue añadiendole la etiqueta de error correspondiente (bug). Para más información, 
 consultar el siguiente enlace:
 
 https://github.com/decide-ganimedes/decide-ganimedes/wiki/Documento-del-proyecto#etiquetas-prioridades-y-tipos	
