@@ -13,6 +13,8 @@
 
 ## Resumen
 
+El equipo de Decide-Ganimedes-Censo ha desarrollado todo su trabajo sobre el subsistema Censo de Decidue-Ganimedes. Se han realizado varias mejoras: Importación y Exportación del Censo a CSV, varios tipos de filtros (por edad, por sexo, por edad, por todos los usuarios existentes) incluido un filtro personalizado y un script que simplifica la gestión de los contenedores de Docker.
+
 ## Introducción del contexto
 
 ## Descripción del sistema
