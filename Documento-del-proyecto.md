@@ -511,7 +511,7 @@ De forma general este proceso se realizará a través de Git. A continuación de
 - **Paso 2**: añadimos los cambios al _Staging area_ y subimos los cambios.
 
       git add .
-      git commit -m "Funcionalidad x #nuemroIssue"
+      git commit -m "Funcionalidad x #numeroIssue"
 
 - **Paso 3**: para finalizar, subimos los cambios a GitHub.
 
