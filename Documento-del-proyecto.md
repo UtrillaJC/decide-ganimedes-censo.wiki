@@ -443,11 +443,41 @@ Para ello, realizaremos los siguientes pasos:
 
 ### Despliegue con Docker
 
-Debido a que al comienzo de la asignatura  tuvimos problemas a la hora de utilizar las distintas herramientas del entorno de desarrollo, optamos por utilizar la opción de Docker ya integrada con el proyecto.
+Debido a que al comienzo de la asignatura tuvimos problemas a la hora de utilizar las distintas herramientas del entorno de desarrollo, decidimos utilizar la opción de Docker ya integrada con el proyecto.
 
-Para simplificar el despliegue de los contenedores de Docker utilizamos la herramienta [docker-compose](https://docs.docker.com/compose/). Esto junto a las modificaciones del Dockerfile y el script dockerManager.sh nos permite mejorar la automatización.
+Para simplificar el despliegue de los contenedores de Docker utilizamos la herramienta [docker-compose](https://docs.docker.com/compose/). Esto junto con las modificaciones del Dockerfile y el script dockerManager.sh nos ha permitido mejorar su gestión y automatización. 
 
-[POR TERMINAR] 
+#### Desplegando la aplicación
+
+Para el despliegue de la aplicación podemos hacerlo de dos formas distintas:
+
+- **Opción 1**: ejecutando el siguiente comando en el directorio **decide-ganimedes-censo/docker**:
+
+       docker-compose up -d      # En Linux debemos ejecutarlo como superusuario
+
+- **Opción 2**: utilizando el script `dockerManager.sh` y el demonio de Docker ACTIVO, seleccionamos la opción 3 (Encender contenedores con docker-compose). Si las imágenes no han sido compiladas previamente, docker-compose las compilará. 
+
+  <p align="center">
+  <img src="https://user-images.githubusercontent.com/9322398/51088906-e43f4c00-1765-11e9-8724-56c387ada549.png">
+</p>
+
+#### Listando los contenedores 
+
+Para listar todos los contenedores desplegados utilizaremos los siguientes comandos:
+
+- **Opción 1**: ejecutando el siguiente comando en el directorio decide-ganimedes-censo/docker:
+
+       docker container list --all
+
+- **Opción 2**: utilizando el script `dockerManager.sh` y el demonio de Docker ACTIVO, seleccionamos la opción 1 (Listar imágenes, contenedores, volúmenes y redes). Además de los contenedores mostrará las imágenes, los volúmenes y las redes.
+
+  <p align="center">
+  <img src="https://user-images.githubusercontent.com/9322398/51089094-f9b57580-1767-11e9-800b-9cf9547dc6c4.png">
+</p>
+
+Si observamos la siguiente imagen, 
+
+**Nota**: para obtener más información sobre el funcionamiento del script `dockerManager.sh`, consulte el siguiente [enlace](https://github.com/decide-ganimedes-censo/decide-ganimedes-censo/blob/master/docker/README.md).  
 
 ## Gestión de incidencias
 
@@ -517,7 +547,7 @@ De forma general este proceso se realizará a través de Git. A continuación de
 
       git push
 
-### Bajar los cambios de GitHub al repositorio remoto
+### Bajar los cambios de GitHub al repositorio local
 
 Tan solo tendremos que utilizar el comando `git pull`.
 
