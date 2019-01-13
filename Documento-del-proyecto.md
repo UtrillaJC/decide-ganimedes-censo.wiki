@@ -480,7 +480,9 @@ Si fuera necesario los miembros del equipo comentarán lo que crean necesario en
 </p>
 
 En caso de que una issue sea invalida se etiquetará como invalida, duplicada si estuviera duplicada, se cerrará y se sacará del tablero Kanban.
-
+  <p align="center">
+  <img src="https://user-images.githubusercontent.com/19238184/51087918-b6540a80-1759-11e9-98e6-e908ce7c80a5.png">
+</p>
   <p align="center">
   <img src="https://user-images.githubusercontent.com/19238184/51087918-b6540a80-1759-11e9-98e6-e908ce7c80a5.png">
 </p>
@@ -497,39 +499,39 @@ consultar el siguiente [enlace](https://github.com/decide-ganimedes/decide-ganim
 
 En los commits, los títulos serán breves y explicativos; deben incluir la referencia a la issue que corresponda y, si necesitamos información, un comentario opcional.
 
-De forma general este proceso se realizará a través de git ejecutando los siguientes comandos para subir los cambios a github:
- 
-* 1 Comprobar en que rama nos encotramos y cambiar de rama si fuera necesario.
-~~~
-git branch
-git checkout rama
-~~~
-* 2 Añadir los cambios al stagin area y comitear.
-~~~
-git add .
-git commit -m "Funcionalidad x #nuemroIssue"
-~~~
-* 3 Y por último se suben los cambios a github.
-~~~
-git push
-~~~
+De forma general este proceso se realizará a través de Git. A continuación describimos los procedimentos más utilizados
 
-Para bajar los cambios de github a local:
-~~~
-git pull
-~~~
+### Subiendo los cambios al repositorio de GitHub
 
-En los pull-request, se seguiran las instrucciones de la wiki principal a través del siguiente enlace:
+- **Paso 1**: comprobamos en cual rama nos encontramos y, si fuese necesario, cambiamos de rama.
 
-https://github.com/decide-ganimedes/decide-ganimedes/wiki/Documento-del-proyecto#plantilla-para-la-realizaci%C3%B3n-de-pull-requests--1-2-3
+      git branch
+      git checkout rama
+
+- **Paso 2**: añadimos los cambios al _Staging area_ y subimos los cambios.
+
+      git add .
+      git commit -m "Funcionalidad x #nuemroIssue"
+
+- **Paso 3**: para finalizar, subimos los cambios a GitHub.
+
+      git push
+
+### Bajar los cambios de GitHub al repositorio remoto:
+
+Tan solo tendremos que utilizar el comando `git pull`.
+
+### Gestión de los Pull Request:
+
+Para realizar un _Pull Request_ seguiremos las instrucciones de la Wiki Principal a través del siguiente [enlace](https://github.com/decide-ganimedes/decide-ganimedes/wiki/Documento-del-proyecto#plantilla-para-la-realizaci%C3%B3n-de-pull-requests--1-2-3).
 
 Para facilitar la compresión de cómo se actualiza el código tanto el proyecto principal (decide-ganimedes) como en cada subsistema, facilitamos el siguiente esquema:
 
+  <p align="center">
+  <img src="https://raw.githubusercontent.com/Iriabow/pepe/master/rick.jpg">
+</p>
 
-![Schema](https://raw.githubusercontent.com/Iriabow/pepe/master/rick.jpg)
-
-
-No es nada recomendable hacer pull requests desde el proyecto padre a los hijos, pues no tienen sentido a nivel conceptual. La pull request se debe reserva para hacerla desde los hijos al padre y actualizar los forks hijos haciendo uso de git como aparece en el esquema. Esto se explica mejor en las [Conclusiones](https://github.com/decide-ganimedes-censo/decide-ganimedes-censo/wiki/Documento-del-proyecto#conclusiones-y-trabajo-futuro) .
+No es nada recomendable hacer _Pull Request_ desde el proyecto padre a los hijos, pues no tienen sentido a nivel conceptual. Un _Pull Request_ se debe realizarse desde los hijos al padre y actualizando los forks hijos haciendo uso de git como aparece en el esquema. Esto se explica mejor en las [Conclusiones](https://github.com/decide-ganimedes-censo/decide-ganimedes-censo/wiki/Documento-del-proyecto#conclusiones-y-trabajo-futuro) .
 
 ## Mapa de herramientas
 
