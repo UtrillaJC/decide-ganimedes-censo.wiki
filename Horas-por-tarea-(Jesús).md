@@ -19,7 +19,7 @@ Donde TE es el tiempo estimado, y TR el tiempo que se ha tardado realmente.
  ### M2
 * **Configuración de Heroku**, TE: 2h, TR: 7h Descripción: con mi compañero Utrilla, hemos intentado automatizar el despliegue en Heroku, pero no lo hemos conseguido por fallos en el localsettings.py.
 * **Hacer publico el acceso a la API de censo #5, #7**, TE:3h, TR: 7h. Descripción: además de lo descrito en la issue esto incluye familiarizarse con las librerías usadas para la API REST.
-* **Continuar el aprendizaje de django**, TE: 4h, TR: 6h. Descripción: me reuní con mi compañero David para estudiar el framework, en ese proceso el consigui desarrollar addAllRegistered.
+* **Continuar el aprendizaje de django**, TE: 4h, TR: 6h. Descripción: me reuní con mi compañero David para estudiar el framework, en ese proceso el consiguió desarrollar la funcionalidad addAllRegistered.
 * **Resolución de conflictos y gestión del proyecto**, TE: 1h, TR: 4h.
 * **Preparación de la plantilla del Milestone 2**, TE: 2h, TR: 3h. Descripción: Lectura de la plantilla del Milestone 2 y respuesta de las cuestiones requeridas.
 
