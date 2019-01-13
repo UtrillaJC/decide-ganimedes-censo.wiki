@@ -1,4 +1,4 @@
-* **Milestone 0**
+# **Milestone 0**
 
 # 2 de octubre de 2018
 
@@ -12,7 +12,7 @@
 
 * El grupo se inscribió en el portal de opera como Decide-Ganímedes-Censo, con los cuatro integrantes actuales. También se añaden miembros del equipo de Censo al grupo Decide-Ganímedes al grupo de Telegram.
 
-* **Milestone 1**
+# **Milestone 1**
 
 # 22 de Noviembre de 2018
 
@@ -40,7 +40,7 @@
 
 * El equipo se reúne para rellenar el formulario del milestone 1 y comprobar que todo está preparado. También aprovecha para empezar a hablar acerca de qué mejoras se van a realizar en el proyecto, y se decide que David y Jesús se van a encargar de los filtros para crear censos, Marta se hará cargo del frontend de la aplicación y Juan Carlos se ocupará de las funciones de importar y exportar censos mediante archivos csv.
 
-* **Milestone 2**
+# **Milestone 2**
 
 # 27 de Noviembre de 2018
 
@@ -58,7 +58,7 @@
 
 * El equipo se reúne para rellenar el formulario del milestone 2 y comprobar que todo está preparado. Se revisa las preguntas, que los avances hechos funcionen correctamente y se apunta preguntas para hacerle al profesor acerca de los puntos que quedan por hacer, tales como Heroku y feedback acerca de posibles mejoras que añadir al proyecto.
 
-* **Milestone 3**
+# **Milestone 3**
 
 # 20 de diciembre de 2018
 
