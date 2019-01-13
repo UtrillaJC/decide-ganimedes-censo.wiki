@@ -43,7 +43,7 @@ A continuación describimos la función que realiza cada submodulo:
 
 Aunque ya se ha definido en otras secciones, en el subsistema censo se han implementado las siguientes mejoras:
 
-- **Filtros avanzados**: para simplificar la elaboración del censo para una votación, se han implementado múltiples filtros que realizan esta tarea por nosotros. Algunos de estos filtros son por edad, por sexo y un filtrado personalizado que permite utilizar varios de estos filtros. Esta mejora ha sido implementada por [Jesús Ortiz](https://github.com/Iriabow), [Juan Carlos Utrilla](https://github.com/UtrillaJC) y [David Romero](https://github.com/davidromesp)
+- **Filtros avanzados**: para simplificar la elaboración del censo para una votación, se han implementado múltiples filtros que realizan esta tarea por nosotros. Algunos de estos filtros son por edad, por sexo y un filtrado personalizado que permite utilizar varios de estos filtros. Esta mejora ha sido implementada por [Jesús Ortiz](https://github.com/Iriabow), [Juan Carlos Utrilla](https://github.com/UtrillaJC) y [David Romero](https://github.com/davidromesp). 
 
   <p align="center">
   <img src="https://user-images.githubusercontent.com/9322398/51086760-ecd65900-174a-11e9-949c-5edd85e3e19c.png">
@@ -75,7 +75,11 @@ Aunque ya se ha definido en otras secciones, en el subsistema censo se han imple
 
 - **Internacionalización del censo en varios idiomas: español, inglés y catalán**: esta mejora ha sido implementada por [Jesús Ortiz](https://github.com/Iriabow) en colaboración con el resto de subgrupos.
 
-- **Mejorado frontend del censo utilizando materialize**: esta mejora ha sido implementada por [Marta Ramírez](https://github.com/chainwarden16).
+  <p align="center">
+  <img src="https://user-images.githubusercontent.com/9322398/51087178-c830b000-174f-11e9-9dea-7511f2a52bc8.png">
+</p>
+
+- **Mejorado frontend del censo utilizando materialize**: esta mejora ha sido implementada por [Marta Ramírez](https://github.com/chainwarden16), [Jesús Ortiz](https://github.com/Iriabow) y [David Romero](https://github.com/davidromesp).
 
 - **Correcciones del Dockerfile principal**: han sido corregidas por [Juan Carlos Utrilla](https://github.com/UtrillaJC) y [Jesús Ortiz](https://github.com/Iriabow) con ayuda del script implementado.
 
