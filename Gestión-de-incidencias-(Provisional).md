@@ -18,9 +18,13 @@ Las etiquetas utilizadas vienen definidas en [decide-ganimedes](https://github.c
 
 Si fuera necesario los miebros del equipo comentarán lo que crean necesario en la issue, siendo explicativos y concisos, evitando repeticiones y comentarios irrelevantes.
 
+![comentarios](https://user-images.githubusercontent.com/19238184/51087904-7d1b9a80-1759-11e9-809f-52d3d01e6195.png)
+
 En caso de que una issue sea invalida se etiquetará como invalida, duplicada si estuviera duplicada, se cerrará y se sacará del tablero kanban.
 
 El issue se cierra cuando una tarea se incluye en la columna "En decide-ganimedes (master)", cerrándose de forma manual.
+
+![invalido](https://user-images.githubusercontent.com/19238184/51087918-b6540a80-1759-11e9-98e6-e908ce7c80a5.png)
 
 ¿Qué ocurre si surgen algún problema del tipo bug una vez cerrado un issue? Se crea un nuevo issue añadiendole la etiqueta de error correspondiente (bug). Para más información, 
 consultar el siguiente enlace:
