@@ -91,174 +91,152 @@ Aunque ya se ha definido en otras secciones, en el subsistema censo se han imple
 ## Planificación del proyecto
 En este apartado indicaremos las tareas realizadas por cada miembro del grupo durante el desarrollo del proyecto, en la que especificaremos para cada Milestone las tareas realizadas por cada uno. Cada tarea contendrá un título, un tiempo estimado(**TE**), el tiempo real dedicado(**TR**) y una breve descripción de la misma:
 
-
  ### M1
 
 **Tareas realizadas por Juan Carlos Utrilla:**
- * **Estudio del despliegue con Docker #16**, TE: 2h, TR: 2h
- * **Desarrollo de script de docker - versión 1.0 #16**, TE: 5h, TR: 9h
+ * **Estudio del despliegue con Docker #16**. TE: 2h, TR: 2h
+ * **Desarrollo de script de docker - versión 1.0 #16**. TE: 5h, TR: 9h
    **Descripción**: se ha tardado más de la cuenta debido a problemas de configuración con el equipo y aprendizaje del lenguaje de Scripting Bash.
- * **Despliegue de Docker en local #16**, TE: 2h, TR: 2h 
+ * **Despliegue de Docker en local #16**. TE: 2h, TR: 2h 
    **Descripción**: con mi compañero Jesús, hemos configurado docker para que el despliegue se haga desde local. 
- * **Tutoría con Antonio Resinas #16**, TE: 45m, TR: 45m
+ * **Tutoría con Antonio Resinas #16**.TE: 45m, TR: 45m
    **Descripción**: me ha servido para mejorar la comprensión del funcionamiento de Docker.
 
 **Tareas realizadas por Marta Ramírez:**
 
-* Configuración de Django en mi máquina virtual. Tiempo estimado: 30 minutos. Tiempo real: 30 minutos. 
+* **Configuración de Django en mi máquina virtual.** TE: 30 minutos. TR: 30 minutos. 
 
-Instalé todos los componentes y ejecuté los comandos indicados en el README del proyecto. Se instaló cada componente satisfactoriamente, aunque mi versión de la máquina virtual no me permitía instalar el mismo IDE que mis compañeros, así que opté por usar el editor de texto SublimeText.
+* **Despliegue del proyecto.** TE: 5 minutos. TR: 2 horas.
 
-* Despliegue del proyecto. Tiempo estimado: 5 mintuos. Tiempo real: 2 horas.
+* **Lectura de tutoriales de Django.** TE: 1 hora. TR: 1 hora.
 
-Tuve algunos problemas a la hora de arrancar el servidor, puesto que necesité editar las URLs y algunos archivos. Posteriormente, cuando logré arrancarlo, no podía acceder al panel de administración a pesar de haber creado varios superusuarios. Tras investigar las causas en Internet y probar varias opciones, descubrí que el problema era el método para la construcción del superusuario en sí. Se dan dos opciones para hacerlo, pero el único que me permitió crear un superusuario válido era mediante ./manage.py createsuperuser. Con esto, logré loguearme.
+* **Primer contacto con la aplicación.** TE: 1 hora. TR: 2 horas.
 
-* Lectura de tutoriales de Django. Tiempo estimado: 1 hora. Tiempo real: 1 hora.
+* **Preparación del M1.** TE: 1 hora. TR: 1 hora.
 
-Leí la documentación oficial de Django para empezar a entrar en contacto con el Framework, aunque me costó entender el funcionamiento del mismo.
-
-* Primer contacto con la aplicación. Tiempo estimado: 1 hora. Tiempo real: 2 horas.
-
-Probé a meter una pequeña modificación en la vista para crear un censo, que consistía en mostrar un select desplegable con las IDs de los voting en lugar de un campo de inserción numérico. Mi idea era lograr mostrar el nombre de las votaciones, pero no logré conseguirlo.
-
-* Preparación del M1. Tiempo estimado: 1 hora. Tiempo real: 1 hora.
-
-El equipo se reunió para preparar y responder el formulario del M1 y asegurarse de que estaba todo listo para el mismo.
-
-* Reparto de tareas y creación de primeros issues #1 #2 #3 #4. Tiempo estimado: 10 minutos. Tiempo real: 15 minutos.
-
-Cada miembro escogió una serie de mejoras basadas en la recomendaciones de mejora de Wadobo. Yo me quedé con el frontend de la aplicación.
+* **Reparto de tareas y creación de primeros issues #1 #2 #3 #4.** TE: 10 minutos. TR: 15 minutos.
 
 **Tareas realizadas por David Romero:**
 
-* Familiarización y despligue de la aplicación con docker en Windows 10, TE: 4h, TR: 5h.
+* **Familiarización y despligue de la aplicación con docker en Windows 10.** TE: 4h, TR: 5h.
 **Descripción:** Instalación de docker for windows, aprendizaje de comandos y funcionamiento, corrección de errores y configuración del mismo.
 
-* Familiarización con los comandos de git, clonación del proyecto decide, TE: 2h, TR: 3h.
+* **Familiarización con los comandos de git, clonación del proyecto decide**. TE: 2h, TR: 3h.
 
-* Preparación del Milestone 1, TE: 3h, TR: 3h.
+* **Preparación del Milestone 1.** TE: 3h, TR: 3h.
 **Descripción**: Preparar la plantilla del Milestone 1, decidiendo las tareas que realizaré, y reunión con el grupo de trabajo para la elaboración de la misma.
 
  ### M2
 
 **Tareas realizadas por Juan Carlos Utrilla:**
 
-* **Testing de base de datos en local**, TE:30m, TR:20m
+* **Testing de base de datos en local**. TE:30m, TR:20m
    **Descripción**: por motivos de compatibilidad, en el entorno de desarrrollo voy a utililar sqlLite3.
- * **Configuración de Heroku**, TE: 2h, TR: 7h
+
+ * **Configuración de Heroku**. TE: 2h, TR: 7h
    **Descripción**: con mi compañero Jesús, hemos intentado automatizar el despliegue en Heroku, pero no lo hemos conseguido por fallos en el localsettings.py.
- * **Correcciones de la rama principal**, TE:1h, TR: 3h
+
+ * **Correcciones de la rama principal**. TE:1h, TR: 3h
    **Descripción**: debido a que el resto de grupo no usaban bien los Pull Request, tuvimos que reunirnos 3 grupos para solventar varios errores cometidos a la hora de subir los cambios.
 
 **Tareas realizadas por Marta Ramírez:**
 
-* Toma de decisión del framework a usar para mejorar el aspecto visual de la página. Tiempo estimado: 2 horas. Tiempo real: 3 horas.
+* **Toma de decisión del framework a usar para mejorar el aspecto visual de la página**. TE: 2 horas. TR: 3 horas.
 
-Para trabajar todos los módulos con algunos aspectos en común, se tomó a un miembro de cada módulo de Decide-Ganímedes y se debatió qué framework usar, el tipo de fuente y los colores que usaría la página. Se optó por Materializecss, un framework responsive que podía integrarse fácilmente con Django.
+* **Lectura de documentación oficial de Django**. TE: 2 horas. TR: 2 horas.
 
-* Lectura de documentación oficial de Django. Tiempo estimado: 2 horas. Tiempo real: 2 horas.
+* **Lectura de la documentación de Materialize**. TE: 1 hora. TR: 1 hora y media.
 
-Leí acerca del funcionamiento de las templates y cómo poder aplicarlas. No obstante, me costaba entenderlo al principio hasta que un compañero de equipo me hizo más claro el funcionamiento del sistema.
+* **Implementación de una template de prueba**. TE: 1 hora. TR: 6 horas.
 
-* Lectura de la documentación de Materialize. Tiempo estimado: 1 hora. Tiempo real: 1 hora y media.
+* **Primera versión de la template de listado de censos #4**. TE: 1 hora. TR: 1 hora.
 
-* Implementación de una template de prueba. Tiempo estimado: 1 hora. Tiempo real: 6 horas.
-
-Decidí hacer pruebas para familiarizarme con las templates y el framework Django. Tardé mucho en conseguir los resultados que deseaba por comprender del todo cómo funcionaba el framework, pero con el tiempo aprendí a llamar a una template y adaptar Materialize a la plantilla.
-
-* Primera versión de la template de listado de censos #4. Tiempo estimado: 1 hora. Tiempo real: 1 hora.
-
-Se preparó un prototipo de la vista de listado de censos para el Milestone 2. Esta mostraba los censos por el ID de la votación, un botón para mostrar sus votantes (representados también por su ID dentro de la base de datos) y unos botones no funcionales para editar y borrar los censos.
-
-* Preparación del Milestone 2. Tiempo estimado: 30 minutos. Tiempo real: 35 minutos.
-
-El equipo volvió a reunirse para tener listo cuanto pudiéramos de los requisitos del M2, así como anotar preguntas para hacerle al tutor sobre el último milestone.
+* **Preparación del Milestone 2**. TE: 30 minutos. TR: 35 minutos.
 
 **Tareas realizadas por David Romero**:
 
-* Despliegue de la aplicación en local,instalación de Pycharm professional, TE: 5h, TR: 5h.
+* **Despliegue de la aplicación en local,instalación de Pycharm professional**. TE: 5h, TR: 5h.
 **Descripción**: Para realizar cambios a nivel local, he creado un entorno de desarrollo en Pycharm, con base de datos sqlite3, que me permitirá desplegar la aplicación sin tener que desplegar con Docker, agilizando el testing de las funcionalidades futuras. 
 
-* Familiarización con la aplicación web y con Django, TE: 5h, TR: 7h.
+* **Familiarización con la aplicación web y con Django**. TE: 5h, TR: 7h.
 **Descripción**: Antes de realizar cambios, era importante entender cómo funciona la aplicación, y cómo funciona Django, ya que el modelo que utiliza es distinto a otros vistos en otras asignaturas.
 
-* Implementación de la funcionalidad addAllRegistered, TE: 4h, TR:8h.
+* **Implementación de la funcionalidad addAllRegistered**. TE: 4h, TR:8h.
 **Descripción**: Con esta nueva funcionalidad, se podrá añadir a todos los usuarios registrados al censo de una votación pulsando un sólo botón. &nbsp;
 **Incidencia de estimación de tiempo**: Al ser la primera funcionalidad que implementábamos, me llevó bastante tiempo el entendimiento y creación de esta función que se encuentra en views.py, y hay que referenciarlo a una url. Se incluye además el testeado en la web de dicha funcionalidad.
 
-* Preparación de la plantilla del Milestone 2, TE: 2h, TR: 3h.
+* **Preparación de la plantilla del Milestone 2**. TE: 2h, TR: 3h.
 **Descripción**: Lectura de la plantilla del Milestone 2 y respuesta de las cuestiones requeridas.
+
 ### M3
 
 **Tareas realizadas por Juan Carlos Utrilla:**
 
-* **Integración con los cambios de decide-ganimedes**, TE: 1h, TR: 1h
+* **Integración con los cambios de decide-ganimedes**. TE: 1h, TR: 1h
    **Descripción**: debido a los errores cometidos en la gestión de la rama principal, hemos integrado todos los cambios y corregido diversos problemas de integración.
- * **Revisión de la interfaz de usuario de la rama Marta #18 #21 #22 #23 #25**, TE: 2h, TR: 2.50h
+
+ * **Revisión de la interfaz de usuario de la rama Marta #18 #21 #22 #23 #25**. TE: 2h, TR: 2.50h
    **Descripción**: revisión de toda la rama de Marta, redactados en los varios issues.
- * **Corrección de plantillas de la rama Marta**, TE: 1h, TR: 1h
+
+ * **Corrección de plantillas de la rama Marta**. TE: 1h, TR: 1h
    **Descripción**: debido a las últimas correcciones que indiqué a mis compañeros, he colaborado con Marta en la corrección del listado de censos para que sea más intuitivo.
- * **Implementación de Importar censo #1**, TE: 1h, TR: 1.5h
- * **Implementación de Exportar censo #2**, TE: 2h, TR: 2h
- * **Implementación de addCustomCensus #14**, TE: 4h, TR: 6h 
+
+ * **Implementación de Importar censo #1**. TE: 1h, TR: 1.5h
+
+ * **Implementación de Exportar censo #2**. TE: 2h, TR: 2h
+
+ * **Implementación de addCustomCensus #14**. TE: 4h, TR: 6h 
    **Descripción**: se ha tardado más de la cuenta debido a la falta de experiencia en Django.
- * **Ayuda con el equipo de autenticación con Docker #26**, TE: 1h, TR: 1h
+
+ * **Ayuda con el equipo de autenticación con Docker #26**. TE: 1h, TR: 1h
    **Descripción**: he colaborado para la resolución de un error del fichero docker-compose.yml.
 
 **Tareas realizadas por Marta Ramírez:**
 
-* Lectura de documentación de plantillas de Django en la página oficial y buscar información en Internet. Tiempo estimado: 1 hora. Tiempo real: 1 hora y media.
+* **Lectura de documentación de plantillas de Django en la página oficial y buscar información en Internet.** TE: 1 hora. TR: 1 hora y media.
 
-* Lectura de la documentación de Materialize. Tiempo estimado: 30 minutos. Tiempo real: 30 minutos.
+* **Lectura de la documentación de Materialize**. TE: 30 minutos. TR: 30 minutos.
 
-Releí algunas secciones para revisar la implementación de botones, tablas y otros elementos básicos que usaría posteriormente para las vistas.
+* **Búsqueda de soluciones a problemas que me surgieron durante el desarrollo**. TE: 4 horas. TR: 4 horas.
 
-* Búsqueda de soluciones a problemas que me surgieron durante el desarrollo. Tiempo estimado: 4 horas. Tiempo real: 4 horas.
+* **Implementación de la vista de listado de censos definitiva #4**. TE: 6 horas. TR: 7 horas
 
-Tanto si eran problemas con las plantillas como con el código en sí, necesité buscar información acerca de los errores que me surgían, así como de algunos inconvenientes que presenta Materialize. Por ejemplo, busqué información acerca de como editar el formato por defecto que se muestra al usuario al seleccionar un día del mes usando Datepicker, o la distribución de las columnas que componen cada bloque div.
+* **Implementación de vista de edición de censos #4**. TE: 3 horas. TR: 3 horas.
 
-* Implementación de la vista de listado de censos definitiva #4. Tiempo estimado: 6 horas. Tiempo real: 7 horas
+* **Implementación plantilla de la vista de borrado de censos #4**. TE: 3 horas. TR: 3 horas.
 
-Durante el desarrollo de la template, se hizo necesario crear pequeños fragmentos de código para darle soporte a la funcionalidad. Cuando terminé la primera versión, se hizo necesario el hacer cambios para hacer más comprensible la interfaz y los datos que se mostraban. Ejemplos de ello fueron: listar los censos por el nombre de su votación, mostrar el email del usuario como enlace a una vista con la lista de todos los censados a una votación, añadir una vista para exportar censos dentro de archivos csv y la funcionalidad necesaria para soportar la edición y borrado de censos. Puesto que hubo varias iteraciones, se tuvo que redistribuir la botonería de la página y editar el código tras esta.
+* **Implementación de plantilla de la vista para importar censos #23**. TE: 1 hora. TR: 1 hora.
 
-* Implementación de vista de edición de censos #4. Tiempo estimado: 3 horas. Tiempo real: 3 horas.
+* **Implementación la plantilla de la vista para crear censos con filtros simples #21**. TE: 3 horas. TR: 3 horas.
 
-Se necesitó escribir una función en views.py que permitiera editar un censo, pero que en lugar de mostrar los IDs de los votantes y los IDs de las votaciones, se crearan dos desplegables con los nombres de dichos elementos, dando así un identificador mucho más claro para los usuarios.
+* **Creación de la plantilla para la vista de exportar censos #22**. TE: 1 hora. TR: 1 hora.
 
-* Implemnetación plantilla de la vista de borrado de censos #4. Tiempo estimado: 3 horas. Tiempo real: 3 horas.
+* **Diseño de plantilla para la vista de creación de censos con filtros personalizados**. TE: 3 horas. TR: 3 horas.
 
-* Implementación de plantilla de la vista para importar censos #23. Tiempo estimado: 1 hora. Tiempo real: 1 hora.
+* **Diseño de plantilla para la vista de visualización de votantes de un censo #18**. TE: 3 horas. TR: 4 horas.
 
-* Implementación la plantilla de la vista para crear censos con filtros simples #21. Tiempo estimado: 3 horas. Tiempo real: 3 horas.
+* **Ajuste de CSS de las distintas vistas #4**. TE: 2 horas. TR: 2 horas y media.
 
-* Creación de la plantilla para la vista de exportar censos #22. Tiempo estimado: 1 hora. Tiempo real: 1 hora.
-
-Al final esta vista se eliminó, pues no se veía la necesidad de usar una vista para un botón cuya única función era dejar descargar un archivo con los censos guardados en la base de datos.
-
-* Diseño de plantilla para la vista de creación de censos con filtros personalizados. Tiempo estimado: 3 horas. Tiempo real: 3 horas.
-
-* Diseño de plantilla para la vista de visualización de votantes de un censo #18. Tiempo estimado: 3 horas. Tiempo real: 4 horas.
-
-* Ajuste de CSS de las distintas vistas #4. Tiempo estimado: 2 horas. Tiempo real: 2 horas y media.
-
-Los elementos de la página usaban el framework Materialize, pero estaban descentrados, o se veían demasiado grandes. Es por ello que necesité reajustar el aspecto visual de la página y recolocar todos los elementos y sus tamaños.
-
-* Testing de la aplicación. Tiempo estimado: 1 hora. Tiempo real: 1 hora.
-
-Probé a crear censos mediante filtros, tanto con los simples como con los personalizados; a editarlos y borrarlos, así como a visualizar los votantes de algunos censos que había cambiado; y exportar e importar censos mediante archivos csv.
+* **Testing de la aplicación**. TE: 1 hora. TR: 1 hora.
 
 **Tareas realizadas por David Romero**:
-* Errores personalizados en la funcionalidad addAllRegistered #6 #10, #9. TE:3h, TR: 5h.
+
+* **Errores personalizados en la funcionalidad addAllRegistered #6 #10, #9**. TE:3h, TR: 5h.
 **Descripción**: Entendimiento del funcionamiento de los mensajes de error y visualización correcta en la aplicación.
-* Implementación de la funcionalidad addAllInCity #11, #10, #9 TE: 3h, TR: 3h.
+
+* **Implementación de la funcionalidad addAllInCity #11, #10, #9**. TE: 3h, TR: 3h.
 **Descripción**: Esta funcionalidad permitirá añadir a todos los usuarios de una misma ciudad al censo de una votación de forma automática. Incluye el testing del mismo en la aplicación, uso de restricciones y mensajes personalizados.
-* Implementación de la funcionalidad addAllBySex #12, #10, 9# TE: 3h, TR: 3h.
+
+* **Implementación de la funcionalidad addAllBySex #12, #10, #9**. TE: 3h, TR: 3h.
 **Descripción:** Esta funcionalidad permitirá añadir a todos los usuarios de un mismo sexo al censo de una votación de forma automática. Incluye el testing del mismo en la aplicación. Incluye el testing del mismo en la aplicación, uso de restricciones y mensajes personalizados.
-* Realización de los tests de JUnit de las funcionalidades anteriores #13, TE: 8h, TR: 12h.
+
+* **Realización de los tests de JUnit de las funcionalidades anteriores #13**. TE: 8h, TR: 12h.
 **Descripción:** La familiarización y entendimiento de los mismos me ha llevado una buena parte del tiempo dedicado. En el archivo test.py, se han añadido 1 test positivo y dos negativos para las funcionalidades addAllRegistered, addAllInCity.
-* Subida de los cambios a git y solución de conflictos, TE: 1h, TR:3h.
+
+* **Subida de los cambios a git y solución de conflictos**. TE: 1h, TR:3h.
 **Descripción**: Una vez subido los cambios y solucionados los conflictos en mi rama, los subí a nuestra rama master. Por motivos ajenos a nuestro grupo, tuve que revertir mis cambios a una versión anterior y volver a subir los cambios.
-* Gestión de Github, TE:4h, TR: 4h, gestión de incidencias, gestión del tablero Kanban, elaboración de tareas realizadas.
+
+* **Gestión de Github**. TE:4h, TR: 4h, gestión de incidencias, gestión del tablero Kanban, elaboración de tareas realizadas.
 
 ## Entorno de desarrollo
 
