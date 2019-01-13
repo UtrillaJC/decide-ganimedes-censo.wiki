@@ -455,15 +455,17 @@ Hemos gestionado las incidencias a través de las issues de Github. Por regla ge
 
 A continuación detallamos cada una de ellas:
 
-* Pendientes de hacer: se incluyen aquellas tareas (issues) que todavía no han comenzado.
-* En proceso: se incluyen aquellas tareas que están en desarrollo.
-* En revisión: se incluyen aquellas tareas en las que su implementación está en proceso de verificación. 
-* Pendiente de subir a master (censo): tareas que están pendiente de subir a la rama principal de censo (master).  
-* Pendiente Pull-Request: tareas que están preparadas para ser subidas al repositorio principal (decide-ganimedes).
-* En decide-ganimedes (master): tareas que están subidas al fork principal (decide-ganimedes).  
+* **Pendientes de hacer**: se incluyen aquellas tareas (issues) que todavía no han comenzado.
+* **En proceso**: se incluyen aquellas tareas que están en desarrollo.
+* **En revisión**: se incluyen aquellas tareas en las que su implementación está en proceso de verificación. 
+* **Pendiente de subir a master (censo)**: tareas que están pendiente de subir a la rama principal de censo (master).  
+* **Pendiente Pull-Request**: tareas que están preparadas para ser subidas al repositorio principal (decide-ganimedes).
+* **En decide-ganimedes (master)**: tareas que están subidas al fork principal (decide-ganimedes).
+  
 ![kanban1](https://user-images.githubusercontent.com/19238184/51087858-e058fd00-1758-11e9-942e-8a7412bea6ca.png)
 
 ![kanban2](https://user-images.githubusercontent.com/19238184/51087863-e8b13800-1758-11e9-8e8a-6f1913c92884.png)
+
 En cuanto a el título de cada issue, el grupo decide-ganimedes ha establecido que deben ser breve y conciso, teniendo que llevar una descripción que describa el problema con el suficiente detalle como para que alguien ajeno pueda abordarlo.
 
 Las etiquetas utilizadas vienen definidas en [decide-ganimedes](https://github.com/decide-ganimedes/decide-ganimedes/wiki/Documento-del-proyecto#etiquetas-prioridades-y-tipos). 
