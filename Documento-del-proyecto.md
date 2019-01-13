@@ -369,13 +369,27 @@ Para ello, realizaremos los siguientes pasos:
 
 Todas las herramientas que se han utilizado a lo largo de desarrollo del proyecto en Decide-Ganimedes-Censo pueden visualizarse en este siguiente diagrama:
 
-![image](https://user-images.githubusercontent.com/9322398/51078467-923eed80-16b5-11e9-9b85-d22f9e268eb5.png)
+  <p align="center">
+  <img src="https://user-images.githubusercontent.com/9322398/51078467-923eed80-16b5-11e9-9b85-d22f9e268eb5.png">
+</p>
 
 **Git** es el sistema de control de versiones que utilizaremos para controlar el proyecto permitiendo gestionar el ćodigo y los cambios realizados durante el desarrollo, las personas que intervinieron, etc. 
 
 **GitHub** es un servicio de alojamiento de repositorios de software gestionados por el sistema de control de versiones Git que hace posible compartir el código de una manera más fácil ofreciendo servicios adicionales tales como gestor de incidencias, sistema de Releases (mejorando los tags de Git), etc. 
 
-Además, gracias a que GitHub ofrece integración con otros servicios externos que complementan su funcionalidad, permite cubrir algunas de sus carencias. Por ejemplo, **GitHub no ofrece integración continua** pero gracias a herramientas como **Travis CI** y **Heroku** pueden realizarlo y automatiza el proceso de testing y despliegue de nuestra aplicación.
+Además, gracias a que GitHub ofrece integración con otros servicios externos que complementan su funcionalidad, resuelve algunas de sus carencias. Por ejemplo, **GitHub no ofrece integración continua ni despliegue automático** pero gracias a herramientas como **Travis CI** y **Heroku** pueden realizarlo,  automatizando el proceso de testing y despliegue de nuestra aplicación respectivamente. 
+
+  <p align="center">
+  <img width="60%" heigth="60%" src="https://user-images.githubusercontent.com/9322398/51079996-a691e300-16d3-11e9-982f-74fcbe75682e.png">
+</p>
+
+  <p align="center">
+  <b>Fuente</b>: <a href=https://devopsti.wordpress.com/2014/09/26/integracion-continua-ci-entrega-continua-cd-y-despliegue-continuo-cd/"> Integración continua y despliegue continuo </a>
+</p>
+  
+**Travis CI** es un servicio de integración continua distribuido y alojado que se utiliza para crear y probar proyectos de software alojados en GitHub sin coste alguno. Ha sido utilizado para ejecutar los test unitarios, crear las releases del proyecto y "ordenar" a **Heroku** que comience el proceso de despliegue.  
+
+**Heroku** .
 
 **Docker** es un software de gestión de contenedores que construye (_build_) y despliega nuestro código en local. Aunque por defecto el código se descarga desde Github (a través de una URL en el Dockerfile) no lo hemos utilizado de esta forma. En su lugar, utilizamos el código almacenado en local y para ello se ha modificado el Dockerfile y la ubicación de determinados ficheros. Las modificaciones ya están integradas en el código. 
 
