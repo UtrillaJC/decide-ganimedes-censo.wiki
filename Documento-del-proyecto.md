@@ -39,11 +39,11 @@ A continuación describimos la función que realiza cada submodulo:
  - **PostProc**: en este módulo, una vez que se tienen los votos, se aplican una serie de reglas que generan un resultado coherente. Las reglas que se apliquen pueden ser muy variadas (simple, ley de paridad, ley de d'Hondt,...).
  - **Visualización**: se encarga principalmente del frontend de la aplicación en donde mostramos los resultados obtenidos mediante gráficas o tablas).
 
-### Mejoras implementados
+### Mejoras implementadas
 
 Aunque ya se ha definido en otras secciones, en el subsistema censo se han implementado las siguientes mejoras:
 
-- **Filtros avanzados:**: para simplificar la elaboración del censo para una votación, se han implementado múltiples filtros que realizan esta tarea por nosotros. Algunos de estos filtros son por edad, por sexo y un filtrado personalizado que permite utilizar varios de estos filtros.
+- **Filtros avanzados**: para simplificar la elaboración del censo para una votación, se han implementado múltiples filtros que realizan esta tarea por nosotros. Algunos de estos filtros son por edad, por sexo y un filtrado personalizado que permite utilizar varios de estos filtros. Esta mejora ha sido implementada por [Jesús Ortiz](https://github.com/Iriabow), [Juan Carlos Utrilla](https://github.com/UtrillaJC) y [David Romero](https://github.com/davidromesp)
 
   <p align="center">
   <img src="https://user-images.githubusercontent.com/9322398/51086760-ecd65900-174a-11e9-949c-5edd85e3e19c.png">
@@ -57,7 +57,7 @@ Aunque ya se ha definido en otras secciones, en el subsistema censo se han imple
   <img width="70%" heigth="70%" src="https://user-images.githubusercontent.com/9322398/51086901-6b7fc600-174c-11e9-8562-902d93835060.png">
 </p>
 
-- **Importación y exportación de censos**: para poder gestionar mejor los censos de la aplicación, se ha implementado la importación y exportación de censos en un fichero CSV. 
+- **Importación y exportación de censos**: para poder gestionar mejor los censos de la aplicación, se ha implementado la importación y exportación de censos en un fichero CSV. Esta mejora ha sido implementada por [Juan Carlos Utrilla](https://github.com/UtrillaJC) y las vistas fueron rediseñadas por [Jesús Ortiz](https://github.com/Iriabow).
 
   <p align="center">
   <img src="https://user-images.githubusercontent.com/9322398/51086804-30c95e00-174b-11e9-8033-99572deec42d.png">
@@ -67,7 +67,7 @@ Aunque ya se ha definido en otras secciones, en el subsistema censo se han imple
   <img width="70%" heigth="70%" src="https://user-images.githubusercontent.com/9322398/51086853-c1a03980-174b-11e9-8e6b-c4b3add10cdc.png">
 </p>
 
-- **Script de gestión de Docker**: para mejorar la gestión de los contenedores de docker, se ha desarrollado el script `dockerManager.sh` que simplifica el proceso en gran medida:
+- **Script de gestión de Docker**: para mejorar la gestión de los contenedores de docker, se ha desarrollado el script `dockerManager.sh` que simplifica el proceso en gran medida. Esta mejora ha sido implementada por [Juan Carlos Utrilla](https://github.com/UtrillaJC) y testeada por [Jesús Ortiz](https://github.com/Iriabow).
 
   <p align="center">
   <img src="https://user-images.githubusercontent.com/9322398/51086698-15118800-174a-11e9-8e87-306abfe8b447.png">
@@ -75,11 +75,13 @@ Aunque ya se ha definido en otras secciones, en el subsistema censo se han imple
 
 - **Internacionalización del censo en varios idiomas: español, inglés y catalán**
 
-- **Mejorado frontend del censo utilizando materialize**
+- **Mejorado frontend del censo utilizando materialize**: esta mejora ha sido implementada por [Marta Ramírez](https://github.com/chainwarden16).
 
-- **Correcciones del Dockerfile principal**
+- **Correcciones del Dockerfile principal**: han sido corregidas por [Juan Carlos Utrilla](https://github.com/UtrillaJC) y [Jesús Ortiz](https://github.com/Iriabow) con ayuda del script implementado.
 
 ## Planificación del proyecto
+
+
 
 ## Entorno de desarrollo
 
