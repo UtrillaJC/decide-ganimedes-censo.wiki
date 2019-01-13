@@ -1,4 +1,4 @@
-# ¡Bienvenidos a la wiki de decide-gamimedes-censo!
+# ¡Bienvenidos a la wiki de decide-ganimedes-censo!
 
 ### Consejos/observaciones a la hora de trabajar con este fork:
 
