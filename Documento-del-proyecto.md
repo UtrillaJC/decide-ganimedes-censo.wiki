@@ -23,7 +23,7 @@ Algunos de los cambios propuestos han consistido en simplificar el procedimiento
 
 ## Descripción del sistema
 
-La aplicación de Decide-Ganimedes es una aplicación basada en el framework de [Django](https://www.djangoproject.com/) que ha sido desarrollado para la realización de votaciones. Se subdivide en múltiples módulos interconectados entre sí a través de una API. En el siguiente pueden visulizar todos los submodulos que participan:
+La aplicación de Decide-Ganimedes es una aplicación basada en el framework de [Django](https://www.djangoproject.com/) que ha sido desarrollado para la realización de votaciones. Se subdivide en múltiples módulos interconectados entre sí a través de una API. En el siguiente pueden visualizar todos los submódulos que participan:
 
 <p align="center">
   <img width="60%" heigth="60%" src="https://user-images.githubusercontent.com/9322398/51086094-60279d00-1742-11e9-8d23-c1d42f092876.png">
@@ -41,13 +41,14 @@ A continuación describimos la función que realiza cada submodulo:
  - **Cabina**: controla donde entrará el votante para emitir su voto.
  - **Mixnet**: encargada de la parte criptográfica. Consiste en una red de ordenadores (1 a n) que comparten una clave en la que sólo se podrán descifrar los votos una vez todos se pongan de acuerdo.
  - **PostProc**: en este módulo, una vez que se tienen los votos, se aplican una serie de reglas que generan un resultado coherente. Las reglas que se apliquen pueden ser muy variadas (simple, ley de paridad, ley de d'Hondt,...).
- - **Visualización**: se encarga principalmente del frontend de la aplicación en donde mostramos los resultados obtenidos mediante gráficas o tablas).
+ - **Visualización**: se encarga principalmente del frontend de la aplicación en donde mostramos los resultados obtenidos mediante gráficas o tablas). 
+ - **Store**: se encarga del almacenamiento de los datos en la base de datos.
 
 ### Mejoras implementadas
 
 Aunque ya se ha definido en otras secciones, en el subsistema censo se han implementado las siguientes mejoras:
 
-- **Filtros avanzados**: para simplificar la elaboración del censo para una votación, se han implementado múltiples filtros que realizan esta tarea por nosotros. Algunos de estos filtros son por edad, por sexo y un filtrado personalizado que permite utilizar varios de estos filtros. Esta mejora ha sido implementada por [Jesús Ortiz](https://github.com/Iriabow), [Juan Carlos Utrilla](https://github.com/UtrillaJC) y [David Romero](https://github.com/davidromesp). 
+- **Filtros avanzados**: para simplificar la elaboración del censo para una votación, se han implementado múltiples filtros que realizan esta tarea por nosotros. Algunos de estos filtros son por edad, por sexo y un filtrado personalizado que permite utilizar varios de estos filtros. Para ello, se han implementado una serie de funciones en `views.py` y una serie de plantillas en el directorio templates a partir de las mejoras realizadas por el módulo de autenticación en el usuario (añadiendo y eliminando nuevos atributos).  Esta mejora ha sido implementada por [Jesús Ortiz](https://github.com/Iriabow), [Juan Carlos Utrilla](https://github.com/UtrillaJC) y [David Romero](https://github.com/davidromesp). 
 
   <p align="center">
   <img src="https://user-images.githubusercontent.com/9322398/51086760-ecd65900-174a-11e9-949c-5edd85e3e19c.png">
@@ -61,7 +62,7 @@ Aunque ya se ha definido en otras secciones, en el subsistema censo se han imple
   <img width="70%" heigth="70%" src="https://user-images.githubusercontent.com/9322398/51086901-6b7fc600-174c-11e9-8562-902d93835060.png">
 </p>
 
-- **Importación y exportación de censos**: para poder gestionar mejor los censos de la aplicación, se ha implementado la importación y exportación de censos en un fichero CSV. Esta mejora ha sido implementada por [Juan Carlos Utrilla](https://github.com/UtrillaJC) y las vistas fueron rediseñadas por [Jesús Ortiz](https://github.com/Iriabow).
+- **Importación y exportación de censos**: para poder gestionar mejor los censos de la aplicación, se ha implementado la importación y exportación de censos en un fichero CSV. Para ello, se han implementado una serie de funciones en `views.py` y una serie de plantillas en el directorio templates. Esta mejora ha sido implementada por [Juan Carlos Utrilla](https://github.com/UtrillaJC) y las vistas fueron rediseñadas por [Jesús Ortiz](https://github.com/Iriabow).
 
   <p align="center">
   <img src="https://user-images.githubusercontent.com/9322398/51086804-30c95e00-174b-11e9-8033-99572deec42d.png">
@@ -71,7 +72,7 @@ Aunque ya se ha definido en otras secciones, en el subsistema censo se han imple
   <img width="70%" heigth="70%" src="https://user-images.githubusercontent.com/9322398/51086853-c1a03980-174b-11e9-8e6b-c4b3add10cdc.png">
 </p>
 
-- **Script de gestión de Docker**: para mejorar la gestión de los contenedores de docker, se ha desarrollado el script `dockerManager.sh` que simplifica el proceso en gran medida. Esta mejora ha sido implementada por [Juan Carlos Utrilla](https://github.com/UtrillaJC) y testeada por [Jesús Ortiz](https://github.com/Iriabow). 
+- **Script de gestión de Docker**: para mejorar la gestión de los contenedores de docker, se ha desarrollado el script `dockerManager.sh` basado en Bash Scripting que simplifica el proceso en gran medida. Esta mejora ha sido implementada por [Juan Carlos Utrilla](https://github.com/UtrillaJC) y testeada por [Jesús Ortiz](https://github.com/Iriabow). 
 
   <p align="center">
   <img src="https://user-images.githubusercontent.com/9322398/51086698-15118800-174a-11e9-8e87-306abfe8b447.png">
