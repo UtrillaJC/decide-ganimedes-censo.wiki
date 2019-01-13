@@ -67,7 +67,7 @@ Aunque ya se ha definido en otras secciones, en el subsistema censo se han imple
   <img width="70%" heigth="70%" src="https://user-images.githubusercontent.com/9322398/51086853-c1a03980-174b-11e9-8e6b-c4b3add10cdc.png">
 </p>
 
-- **Script de gestión de Docker**: para mejorar la gestión de los contenedores de docker, se ha desarrollado el script `dockerManager.sh` que simplifica el proceso en gran medida. Esta mejora ha sido implementada por [Juan Carlos Utrilla](https://github.com/UtrillaJC) y testeada por [Jesús Ortiz](https://github.com/Iriabow).
+- **Script de gestión de Docker**: para mejorar la gestión de los contenedores de docker, se ha desarrollado el script `dockerManager.sh` que simplifica el proceso en gran medida. Esta mejora ha sido implementada por [Juan Carlos Utrilla](https://github.com/UtrillaJC) y testeada por [Jesús Ortiz](https://github.com/Iriabow). 
 
   <p align="center">
   <img src="https://user-images.githubusercontent.com/9322398/51086698-15118800-174a-11e9-8e87-306abfe8b447.png">
