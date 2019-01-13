@@ -30,14 +30,13 @@ La aplicación de Decide-Ganimedes es una aplicación basada en el framework de 
 
 A continuación describimos la función que realiza cada submodulo:
 
- - **Autenticación**: controla toda la autenticación del sistema y sus votantes. 
+ - **Auth**: controla toda la autenticación del sistema y sus votantes. 
  - **Votación**: gestiona cada una de las votaciones que se van a realizar en el sistema y su estado (iniciada, finalizada, ...) y recuenta los resultados.
- - **Census**: controla quien vota y quien ha votado mientras una votación esté abierta.
+ - **Censo**: controla quien vota y quien ha votado mientras una votación esté abierta.
  - **Cabina**: controla donde entrará el votante para emitir su voto.
  - **Mixnet**: encargada de la parte criptográfica. Consiste en una red de ordenadores (1 a n) que comparten una clave en la que sólo se podrán descifrar los votos una vez todos se pongan de acuerdo.
  - **PostProc**: en este módulo, una vez que se tienen los votos, se aplican una serie de reglas que generan un resultado coherente. Las reglas que se apliquen pueden ser muy variadas (simple, ley de paridad, ley de d'Hondt,...).
  - **Visualización**: se encarga principalmente del frontend de la aplicación en donde mostramos los resultados obtenidos mediante gráficas o tablas).
- - **Store**: 
 
 ## Planificación del proyecto
 
