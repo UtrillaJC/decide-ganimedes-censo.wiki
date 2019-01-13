@@ -20,9 +20,38 @@
 
 # 26 de noviembre de 2018
 
-* El equipo se reúne para rellenar el formulario del milestone y comprobar que todo está preparado. También aprovecha para empezar a hablar acerca de qué mejoras se van a realizar en el proyecto, y se decide que David y Jesús se van a encargar de los filtros para crear censos, Marta se hará cargo del frontend de la aplicación y Juan Carlos se ocupará de las funciones de importar y exportar censos mediante archivos csv.
+* El equipo se reúne para rellenar el formulario del milestone 1 y comprobar que todo está preparado. También aprovecha para empezar a hablar acerca de qué mejoras se van a realizar en el proyecto, y se decide que David y Jesús se van a encargar de los filtros para crear censos, Marta se hará cargo del frontend de la aplicación y Juan Carlos se ocupará de las funciones de importar y exportar censos mediante archivos csv.
 
+# 27 de Noviembre de 2018
+
+* Se decide crear un grupo de diseño para poner en común el framework de maquetación de CSS y la internacionalización de la aplicación. Cada subgrupo tendrá un integrante en dichos equipos. Jesús se unió al equipo de internacionalización y Marta al de deseño.
+
+# 4 de diciembre de 2018
+
+* En el grupo de Ganímedes-Diseño se decide usar el framework Materialize para maquetar el CSS.
+
+# 6 de diciembre de 2018
+
+* En el grupo de Ganímedes-Diseño se define la fuente, colores, tamaño de fuente y se publica un base.html que se debe incluir en cada vista que se haga.
 
 # 12 de diciembre de 2018
 
 * El equipo se reúne para rellenar el formulario del milestone 2 y comprobar que todo está preparado. Se revisa las preguntas, que los avances hechos funcionen correctamente y se apunta preguntas para hacerle al profesor acerca de los puntos que quedan por hacer, tales como Heroku y feedback acerca de posibles mejoras que añadir al proyecto.
+
+# 24 de diciembre de 2018
+
+* El equipo usa la aplicación Google Hangouts para trabajar en el proyecto, subir commits y resolver conflictos provocados por un error causado por un módulo de Decide-Ganímedes.
+
+# 2 de enero de 2018
+
+* En Ganímedes-Diseño se aprueba la idea de colocar un footer en la aplicación.
+
+# 5 de enero de 2018
+
+* El equipo se reúne mediante Google Hangouts para trabajar en el proyecto. En concreto, se reúnen para ayudar a resolver unos problemas con las vistas de listado y creación de censo, pues no se conseguía crear ningún censo usando los filtros. Finalmente, se consiguió solventar el problema.
+
+# 7 de enero de 2018
+
+* Se decide que la issue #22 no es necesaria, y por tanto se invalida y cierra dicho issue. 
+
+* Se realiza una reunión mediante Google Hangouts para resolver un problema con la vista de listado de censos; en concreto, para visualizar el nombre de la votación y el email del votante del censo. El problema es resuelto y se suben los cambios al servidor.
