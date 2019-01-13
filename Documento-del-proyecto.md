@@ -84,7 +84,7 @@ Aunque ya se ha definido en otras secciones, en el subsistema censo se han imple
   <img src="https://user-images.githubusercontent.com/9322398/51087178-c830b000-174f-11e9-9dea-7511f2a52bc8.png">
 </p>
 
-- **Mejorado frontend del censo utilizando materialize**: esta mejora ha sido implementada por [Marta Ramírez](https://github.com/chainwarden16), [Jesús Ortiz](https://github.com/Iriabow) y [David Romero](https://github.com/davidromesp).
+- **Mejorado frontend del censo**: para ello se ha utilizado el framework [materialize](https://materializecss.com/) acordado con el resto de grupos de Decide-Ganimedes. Esta mejora ha sido implementada por [Marta Ramírez](https://github.com/chainwarden16), [Jesús Ortiz](https://github.com/Iriabow) y [David Romero](https://github.com/davidromesp).
 
 - **Correcciones del Dockerfile principal**: han sido corregidas por [Juan Carlos Utrilla](https://github.com/UtrillaJC) y [Jesús Ortiz](https://github.com/Iriabow) con ayuda del script implementado.
 
