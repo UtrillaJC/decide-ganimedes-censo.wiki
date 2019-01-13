@@ -523,6 +523,8 @@ En caso de que una issue sea invalida se etiquetará como invalida, duplicada si
 
 El issue se cierra cuando una tarea se incluye en la columna _**En decide-ganimedes (master)**_, cerrándose de forma manual.
 
+Ciertas issues son escaladas al repositorio padre [decide-ganimedes](https://github.com/decide-ganimedes/decide-ganimedes), dichas issues son aquellas que afectan a otros módulos y además respecto a la issues que solo corresponden a censo se engloban varias issues menores en un issue mayor para escalarlas también en el padre para mantener informados a los otros módulos.
+
 **Pregunta**: ¿Qué ocurre si surgen algún problema del tipo bug una vez cerrado un issue? 
 **Respuesta**: creamos un issue nuevo y añadimos la etiqueta de error _**bug**_. Para más información, consultar el siguiente [enlace](https://github.com/decide-ganimedes/decide-ganimedes/wiki/Documento-del-proyecto#etiquetas-prioridades-y-tipos).
 
