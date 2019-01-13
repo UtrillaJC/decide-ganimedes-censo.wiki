@@ -1,1 +1,42 @@
-Comenzamos...
+En este ejercicio describiremos el procedimiento a seguir de un cambio en Decide-Ganimedes-Censo. Para ello, hemos seleccionado el issue Importación de censo mediante archivos csv (issue [#1](https://github.com/decide-ganimedes-censo/decide-ganimedes-censo/issues/1)). 
+
+Los pasos que hemos seguido para la su implementación son los siguientes:
+
+- **Paso 1**: una vez se haya acordado con los miembros de equipo la implementación del cambio, procedemos a crear un issue, se le asigna la tarea a quién vaya a desarrollarlo, añadimos las etiquetas que correspondan, se añade a un milestone concreto y al tablero Kanban en la columna **Pendientes de hacer**.
+
+- **Paso 2**: cuando se comience a desarrollar el issue por la persona que lo tenga asignado, movemos el issue del tablero Kanban de la columna **Pendientes de hacer** a la columna **En proceso**.
+
+  <p align="center">
+  <img src="https://user-images.githubusercontent.com/9322398/51090732-d1864080-1780-11e9-9974-77742b735706.png">
+</p>
+
+  <p align="center">
+  <b>Imagen XX</b>: cambiando el issue a En proceso
+</p>
+
+
+
+- **Paso 3**: se creó la template add_custom_census.html, añadimos la url correspondiente en urls.py y la vista views.py para el modulo de census. [Ver commit](https://github.com/decide-ganimedes-censo/decide-ganimedes-censo/commit/7872b0fd2337609fff5bc70d209d41f92ece33cf). 
+
+  <p align="center">
+  <img src="https://user-images.githubusercontent.com/9322398/51090697-1b225b80-1780-11e9-953b-7443550b9f19.png">
+</p>
+
+  <p align="center">
+  <b>Imagen XX</b>: Demostración del commit realizado 1
+</p>
+
+- **Paso 3**: nuestro coordinador [Jesus Ortíz](https://github.com/Iriabow), aunque podía haber sido otro miembro del equipo aparte del desarrollador, ha comprobado que los cambios realizado son 
+correctos y ha movido el issue del tablero Kanban de **En revisión** a la columna **Pendiente de subir a master(censo)**.
+
+  <p align="center">
+  <img src="https://user-images.githubusercontent.com/9322398/51090774-9df7e600-1781-11e9-83d8-2a30450255ed.png">
+</p>
+
+  <p align="center">
+  <b>Imagen XX</b>: cambiando el issue a Pendiente de subir a master(censo)
+</p>
+
+- **Paso 4**:
+
+- **Paso 5**:
