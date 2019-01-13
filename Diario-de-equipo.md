@@ -8,7 +8,7 @@
 
 # 26 de octubre de 2018
 
-* El grupo se inscribió en el portal de opera como Decide-Ganímedes-Censo, con los cuatro integrantes actuales.
+* El grupo se inscribió en el portal de opera como Decide-Ganímedes-Censo, con los cuatro integrantes actuales. También se añaden miembros del equipo de Censo al grupo Decide-Ganímedes al grupo de Telegram.
 
 # 22 de Noviembre de 2018
 
@@ -55,6 +55,10 @@
 # 20 de diciembre de 2018
 
 * Un módulo no hizo un pull request de la manera correcta, lo que conllevó el fallo de todos los tests y de la aplicación en general. El proyecto no funciona y la única opción viable es hacer un retroceso en el módulo de autenticación e ir a tutoría a preguntar por posibles soluciones. 
+
+# 22 de diciembre de 2018
+
+* Los coordinadores se reúnen para hablar acerca de las posibles respuestas presentes en los votings. Se decide que las votaciones soporten varias preguntas.
 
 # 24 de diciembre de 2018
 
