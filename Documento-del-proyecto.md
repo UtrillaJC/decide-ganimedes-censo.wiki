@@ -12,7 +12,7 @@
 * [Romero Esparraga, David](https://github.com/davidromesp): 5
 * [Utrilla Martín, Juan Carlos](https://github.com/UtrillaJC): 5
 
-## INDICE
+## Índice
 
 [Resumen](https://github.com/decide-ganimedes-censo/decide-ganimedes-censo/wiki/Documento-del-proyecto#resumen)
 
