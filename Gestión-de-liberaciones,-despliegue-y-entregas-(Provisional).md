@@ -18,13 +18,16 @@ Eso se ha conseguido mediante las variables de entorno de Travis.
 
 A continuación de describen dichas variables:
 
-## DEPLOY_TRAVIS ------> 1 para activar releases           #
-## USER_TRAVIS --------> usuario de github                 #
- EMAIL_TRAVIS -------> email de github                   #
- MILESTONE_TRAVIS ---> número de milestone               #
- NOMBRE_ZIP ---------> decide                            #
- RAMA_TRAVIS --------> master                            #
- TOKEN_TRAVIS -------> token personal sin encriptar      #
+* DEPLOY_TRAVIS → Está variable puede tomar los valores 1 ó 0, 1 si queremos que despliegue en heroku 0 de lo contario.
+           
+* USER_TRAVIS → Se refiere al usuario de Github de aquel que está configurando la automatización del repositorio.
+* EMAIL_TRAVIS → Se refiere al correo de Github de aquel que está configurando la automatización del repositorio.                  
+* MILESTONE_TRAVIS → El número del milestone, es la única parte que hay que ir actualizando manualmente conforme se avanza en los milestones             
+* NOMBRE_ZIP → Nombre del zip que se generará en la release, en nuestro caso decide-ganimedes-censo.                            
+* RAMA_TRAVIS → Rama a la que se hace seguimiento para realizar las releases y el despliegue en heroku cada vez que recibe un commit. 
+* TOKEN_TRAVIS → Token personal de Github de aquel que está configurando la automatización del repositorio.
+
+  
 
 
 
