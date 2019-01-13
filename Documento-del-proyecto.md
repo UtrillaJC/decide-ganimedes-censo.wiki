@@ -524,10 +524,22 @@ En caso de que una issue sea invalida se etiquetará como invalida, duplicada si
 El issue se cierra cuando una tarea se incluye en la columna _**En decide-ganimedes (master)**_, cerrándose de forma manual.
 
 **Pregunta**: ¿Qué ocurre si surgen algún problema del tipo bug una vez cerrado un issue? 
-**Respuesta**: creamos un issue nuevo y añadimos la etiqueta de error _**bug**_. Para más información, 
-consultar el siguiente [enlace](https://github.com/decide-ganimedes/decide-ganimedes/wiki/Documento-del-proyecto#etiquetas-prioridades-y-tipos).
+**Respuesta**: creamos un issue nuevo y añadimos la etiqueta de error _**bug**_. Para más información, consultar el siguiente [enlace](https://github.com/decide-ganimedes/decide-ganimedes/wiki/Documento-del-proyecto#etiquetas-prioridades-y-tipos).
 
 ## Gestión de depuración
+
+En un sistema de información pueden surgir errores muy variados. En cualquier caso, el comienzo de gestión de un error consiste en crear una issue en GitHub al que le asignamos la etiqueta _Bug_ para informar al resto del subsistema.
+
+Una vez creada, si fuese necesario, comienza la comunicación con el equipo para su resolución, en el que se realizan preguntas de la forma más detallada posible (añadiendo imágenes, enlaces, ...). 
+
+Ahora bien, si un bug afecta a todo el sistema. El coordinador de Decide-Ganimedes-Censo extenderá una issue al repositorio padre haciendo referencia al repositorio hijo tal y como podemos ver en el siguiente ejemplo:
+
+- **Issue del repositorio hijo:** clic [aquí](https://github.com/decide-ganimedes/decide-ganimedes/issues/63).
+- **Issue del repositorio padre:** clic [aquí](https://github.com/decide-ganimedes-censo/decide-ganimedes-censo/issues/26)
+
+Bug en las issues (etiquetas) y logs de Travis, Heroku y Docker. Mensajes del debbuger de PyCharm y Django. 
+
+Referencia a enlace de un debug.
 
 ## Gestión del código fuente
 
