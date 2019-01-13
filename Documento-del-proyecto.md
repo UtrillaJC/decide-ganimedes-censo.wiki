@@ -517,21 +517,21 @@ De forma general este proceso se realizará a través de Git. A continuación de
 
       git push
 
-### Bajar los cambios de GitHub al repositorio remoto:
+### Bajar los cambios de GitHub al repositorio remoto
 
 Tan solo tendremos que utilizar el comando `git pull`.
 
-### Gestión de los Pull Request:
+### Gestión de los Pull Request
 
 Para realizar un _Pull Request_ seguiremos las instrucciones de la Wiki Principal a través del siguiente [enlace](https://github.com/decide-ganimedes/decide-ganimedes/wiki/Documento-del-proyecto#plantilla-para-la-realizaci%C3%B3n-de-pull-requests--1-2-3).
 
-Para facilitar la compresión de cómo se actualiza el código tanto el proyecto principal (decide-ganimedes) como en cada subsistema, facilitamos el siguiente esquema:
+Para facilitar la compresión de cómo se actualiza el código tanto el proyecto principal (decide-ganimedes) como en cada subsistema podemos visualizar el siguiente esquema:
 
   <p align="center">
   <img src="https://raw.githubusercontent.com/Iriabow/pepe/master/rick.jpg">
 </p>
 
-No es nada recomendable hacer _Pull Request_ desde el proyecto padre a los hijos, pues no tienen sentido a nivel conceptual. Un _Pull Request_ se debe realizarse desde los hijos al padre y actualizando los forks hijos haciendo uso de git como aparece en el esquema. Esto se explica mejor en las [Conclusiones](https://github.com/decide-ganimedes-censo/decide-ganimedes-censo/wiki/Documento-del-proyecto#conclusiones-y-trabajo-futuro) .
+Como podemos ver, no es nada recomendable hacer _Pull Request_ desde el proyecto padre a los hijos, pues no tienen sentido a nivel conceptual. Un _Pull Request_ se debe realizarse desde los hijos al padre y actualizando los forks hijos haciendo uso de git como aparece en el esquema. Esto se explica mejor en las [conclusiones](https://github.com/decide-ganimedes-censo/decide-ganimedes-censo/wiki/Documento-del-proyecto#conclusiones-y-trabajo-futuro) .
 
 ## Mapa de herramientas
 
@@ -595,12 +595,12 @@ Un Pull Repuest no es más que una solicitud para que el propietario se baje tus
 
 ***
 
-## Configurar correctamente el usuario e email de Git
+### Configurar correctamente el usuario e email de Git
 A varios de nosotros nos ha ocurrido que por falta de experiencia con la herramienta Git que los commits no aparecían con los autores correctos, provocando que las líneas de código no se contabilizasen de forma adecuada.
 
 ![image](https://user-images.githubusercontent.com/9322398/50795887-ff2a4000-12cf-11e9-8ff7-3f2aa59f40d3.png)
 
-### **Configuración en un sistema Linux (probado en [Ubuntu 18.04 Bionic Beaver [x64]](http://releases.ubuntu.com/18.04/ubuntu-18.04.1-desktop-amd64.iso))**:
+#### **Configuración en un sistema Linux (probado en [Ubuntu 18.04 Bionic Beaver [x64]](http://releases.ubuntu.com/18.04/ubuntu-18.04.1-desktop-amd64.iso))**:
 
 Para poder utilizar Git necesitamos especificar el nombre y el correo del autor que ha realizado un cambio. Para ello podemos configurarlos de dos formas distintas:
 
@@ -634,7 +634,7 @@ Si queremos borrar cualquiera de los datos añadidos ejecutamos los siguientes c
 ***
 
 
-## Formularios y QuerySet
+### Formularios y QuerySet
 Hay que tener cuidado a la hora de trabajar con los formularios si necesitamos una serie de atributos. De no utilizarse, provocarán errores a la hora de hacer makemigrations y migrate. Para su correcto funcionamiento debemos usar los siguientes campos:
 
     ModelChoiceField en lugar de ChoiceField 
@@ -645,7 +645,7 @@ Hay que tener cuidado a la hora de trabajar con los formularios si necesitamos u
 
 ***
 
-## Versiones de las imágenes utilizadas en docker-compose.yml
+### Versiones de las imágenes utilizadas en docker-compose.yml
 
 Al hacer uso del script generado para realizar el despliegue de docker, se produce un error, el cual nos informa que la base de datos postgreSQL no tiene una versión válida. Pero estos errores no han sido por el script.
 
@@ -658,14 +658,14 @@ En determinadas máquinas Linux (no en todas) aparecen errores en el despliegue 
 
 Desconozco porque ocurre, ya que a mi me pasó y lo solucioné editando el `docker-compose.yml` para que descargase una versión concreta y se solucionó, pero por diversos motivos, tuve que formatear mi equipo y al desplegarlo con la configuración del `docker-compose.yml` por defecto volvió a funcionar. No se si estará relacionado con las dependencias del sistema operativo local. 
 
-### Visualización de errores de los contenedores:
+#### Visualización de errores de los contenedores:
 
  * **Opción 1**: mediante el comando sudo docker-compose logs
  * **Opción 2**: opción 7 con el demonio de Docker ACTIVO en el script dockerManager.sh
 
 ![image](https://user-images.githubusercontent.com/9322398/50784727-cc238480-12ae-11e9-90f3-d17ef01c6cae.png)
 
-### Solución:
+#### Solución:
 
 Tendréis que indicar manualmente en el `docker-compose.yml` qué versión de imagen tenéis que descargarse para que deje de dar conflicto. Eso se ve fácilmente observando los logs que devuelven los contenedores.
 
