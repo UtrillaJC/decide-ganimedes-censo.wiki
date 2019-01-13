@@ -1040,7 +1040,7 @@ Y además compruebas previamente que se este en la rama adecuada y el deploy est
 ![travischeck](https://user-images.githubusercontent.com/19238184/51090550-8159af00-177d-11e9-92b9-b9be711cea1f.png)
 
 <p align="center">
-  <b>Imagen 62</b>: Variables de entorno.
+  <b>Imagen 62</b>: Comprobaciones de Travis.
 </p>
 
 Eso se ha conseguido mediante las variables de entorno de Travis.
@@ -1081,29 +1081,33 @@ La [licencia final](https://github.com/decide-ganimedes-censo/decide-ganimedes-c
 El despliegue se ha realizado usando Heroku, puede verse aquí desplegada la aplicación:
 
 [https://decide-ganimedes-censo.herokuapp.com/](https://decide-ganimedes-censo.herokuapp.com/)
-<p align="center">
-  <b>Imagen 65</b>:
-</p>
+
 Para ello tras crear el proyecto además de poner el [Procfile](https://github.com/decide-ganimedes-censo/decide-ganimedes-censo/blob/master/Procfile) en nuestro directorio raiz del repositorio se debe configurar lo siguiente en heroku:
 
 * Método de despliegue.
 
 ![method](https://user-images.githubusercontent.com/19238184/51090933-e2848100-1783-11e9-8cdc-fa6136d29a06.png)
+
 <p align="center">
-  <b>Imagen 66</b>:
+  <b>Imagen 64</b>: Método de despliegue.
 </p>
+
 * Buildpacks.
 
 ![buildpacks](https://user-images.githubusercontent.com/19238184/51090964-18296a00-1784-11e9-961a-1624d24cfe27.png)
+
 <p align="center">
-  <b>Imagen 67</b>:
+  <b>Imagen 65</b>: Build packs.
 </p>
+
 * Variable de Heroku.
 
 ![vars](https://user-images.githubusercontent.com/19238184/51090971-2d05fd80-1784-11e9-8a3a-5bc549f55994.png)
+
 <p align="center">
-  <b>Imagen 68</b>:
+  <b>Imagen 66</b>: Variable de Heroku.
 </p>
+
 ### Entrega
 
 La entrega de nuestro proyecto está formada por dos partes por una lado las releases que pone a disposición el código de nuestra aplicación y por otro lado el despliegue de la aplicación en Heroku. Cabe aclarar que las releases permiten diferenciar entre las versiones de desarrollo inestables y las versiones que deben ser estables para poder ser entregadas.
@@ -1115,9 +1119,11 @@ Todas las herramientas que se han utilizado a lo largo de desarrollo del proyect
   <p align="center">
   <img src="https://user-images.githubusercontent.com/9322398/51078467-923eed80-16b5-11e9-9b85-d22f9e268eb5.png">
 </p>
+
 <p align="center">
-  <b>Imagen 69</b>:
+  <b>Imagen 67</b>: Esquema del mapa de herramientas.
 </p>
+
 **Git** es el sistema de control de versiones que utilizaremos para controlar el proyecto permitiendo gestionar el ćodigo y los cambios realizados durante el desarrollo, las personas que intervinieron, etc. 
 
 **GitHub** es un servicio de alojamiento de repositorios de software gestionados por el sistema de control de versiones Git que hace posible compartir el código de una manera más fácil ofreciendo servicios adicionales tales como gestor de incidencias, sistema de Releases (mejorando los tags de Git), [tablero Kanban](https://github.com/decide-ganimedes-censo/decide-ganimedes-censo/projects/3), etc. 
@@ -1127,15 +1133,11 @@ Además, gracias a que GitHub ofrece integración con otros servicios externos q
   <p align="center">
   <img width="60%" heigth="60%" src="https://user-images.githubusercontent.com/9322398/51079996-a691e300-16d3-11e9-982f-74fcbe75682e.png">
 </p>
+
 <p align="center">
-  <b>Imagen 70</b>:
+  <b>Imagen 70</b>: Ejemplo de integración continua.
 </p>
-  <p align="center">
-  <b>Fuente</b>: <a href=https://devopsti.wordpress.com/2014/09/26/integracion-continua-ci-entrega-continua-cd-y-despliegue-continuo-cd/"> Integración continua y despliegue continuo </a>
-</p>
-  <p align="center">
-  <b>Imagen 71</b>:
-</p>
+
 **Travis CI** es un servicio de integración continua distribuido y alojado que se utiliza para crear y probar proyectos de software alojados en GitHub sin coste alguno. Ha sido utilizado para ejecutar los test unitarios, crear las releases del proyecto y "ordenar" a **Heroku** que comience el proceso de despliegue.  
 
 **Heroku** es una infraestructura de tipo [PaaS](https://en.wikipedia.org/wiki/Platform_as_a_service) que nos ofrece una plataforma de desarrollo con la que interactuamos. La idea básica es que los desarrolladores suban sus aplicaciones y que Heroku se encargue de la configuración de forma "automática". Se integra con GitHub a través de un _[webhook](https://developer.github.com/webhooks/)_ y se ejecuta cuando se produce un cambio en una rama especifica (en nuestro caso, la rama [release](https://github.com/decide-ganimedes-censo/decide-ganimedes-censo/tree/releases)).
@@ -1161,7 +1163,7 @@ Los pasos que hemos seguido para la su implementación son los siguientes:
 </p>
 
   <p align="center">
-  <b>Imagen XX</b>: cambiando el issue a En proceso
+  <b>Imagen 71</b>: cambiando el issue a En proceso
 </p>
 
 - **Paso 3**: antes de continuar, probamos que los cambios realizados se han implementado correctamente ejecutando la aplicación desde alguno de los IDE explicados en el apartado [Entorno de desarrollo](https://github.com/decide-ganimedes-censo/decide-ganimedes-censo/wiki/Documento-del-proyecto#entorno-de-desarrollo).
@@ -1171,7 +1173,7 @@ Los pasos que hemos seguido para la su implementación son los siguientes:
 </p>
 
   <p align="center">
-  <b>Imagen XX</b>: comprobando que los cambios se han implementado correctamente.
+  <b>Imagen 72</b>: comprobando que los cambios se han implementado correctamente.
 </p>
 
 - **Paso 4**: se creó la template `add_custom_census.html`, añadimos la url correspondiente en `urls.py` y la vista `views.py` para el modulo de census. [Ver commit](https://github.com/decide-ganimedes-censo/decide-ganimedes-censo/commit/7872b0fd2337609fff5bc70d209d41f92ece33cf).
@@ -1182,7 +1184,7 @@ Los pasos que hemos seguido para la su implementación son los siguientes:
 </p>
 
   <p align="center">
-  <b>Imagen XX</b>: Demostración del commit realizado 1
+  <b>Imagen 73</b>: Demostración del commit realizado 1
 </p>
 
 - **Paso 5**: nuestro coordinador [Jesus Ortíz](https://github.com/Iriabow), aunque podía haber sido otro miembro del equipo aparte del coordinador, ha comprobado que los cambios realizado son 
@@ -1193,7 +1195,7 @@ correctos y ha movido el issue del tablero Kanban de **En revisión** a la colum
 </p>
 
   <p align="center">
-  <b>Imagen XX</b>: cambiando el issue a Pendiente de subir a master(censo)
+  <b>Imagen 74</b>: cambiando el issue a Pendiente de subir a master(censo)
 </p>
 
 - **Paso 6**: una vez que los cambios se hayan volcado en la rama master, movemos el issue del tablero Kanban de **Pendiente de subir a master(censo)** a la columna **Pendiente de Pull Request**. En este momento, nuestro coordinador [Jesus Ortíz](https://github.com/Iriabow) habrá ejecutado el comando git pull con la rama master del fork principal Decide-Ganimedes-Censo para resolver todos los conflictos que puedan subir. Una vez los haya resuelto realizará una petición de Pull Request con el fork principal Decide-Ganimedes-Censo.
@@ -1203,7 +1205,7 @@ correctos y ha movido el issue del tablero Kanban de **En revisión** a la colum
 </p>
 
   <p align="center">
-  <b>Imagen XX</b>: cambiando el issue a Pendiente de Pull Request
+  <b>Imagen 75</b>: cambiando el issue a Pendiente de Pull Request
 </p>
 
 - **Paso 7**: una vez que el Pull Request haya sido aceptado por algún coordinador del los otros submodulos, movemos la issue de **Pendiente de Pull Request** a **En decide-ganimedes(master)**
@@ -1213,7 +1215,7 @@ correctos y ha movido el issue del tablero Kanban de **En revisión** a la colum
 </p>
 
   <p align="center">
-  <b>Imagen XX</b>: cambiando el issue a En decide-ganimedes(master)
+  <b>Imagen 76</b>: cambiando el issue a En decide-ganimedes(master)
 </p>
 
 - **Paso 8**: para finalizar, ya podemos cerramos el issue y damos la mejora por implementada.
@@ -1223,7 +1225,7 @@ correctos y ha movido el issue del tablero Kanban de **En revisión** a la colum
 </p>
 
   <p align="center">
-  <b>Imagen XX</b>: cerrando el issue.
+  <b>Imagen 77</b>: cerrando el issue.
 </p>
 
 ## Conclusiones y trabajo futuro
@@ -1247,13 +1249,19 @@ Un Pull Repuest no es más que una solicitud para que el propietario se baje tus
 
 ![Schema](https://raw.githubusercontent.com/Iriabow/pepe/master/rick.jpg)
 
+<p align="center">
+  <b>Imagen 78</b>: Resumen del pull request.
+</p>
+
 ### Configurar correctamente el usuario e email de Git
 A varios de nosotros nos ha ocurrido que por falta de experiencia con la herramienta Git que los commits no aparecían con los autores correctos, provocando que las líneas de código no se contabilizasen de forma adecuada.
 
 ![image](https://user-images.githubusercontent.com/9322398/50795887-ff2a4000-12cf-11e9-8ff7-3f2aa59f40d3.png)
+
 <p align="center">
-  <b>Imagen 72</b>:
+  <b>Imagen 79</b>: Configurando el usuario de git.
 </p>
+
 #### **Configuración en un sistema Linux (probado en [Ubuntu 18.04 Bionic Beaver [x64]](http://releases.ubuntu.com/18.04/ubuntu-18.04.1-desktop-amd64.iso))**:
 
 Para poder utilizar Git necesitamos especificar el nombre y el correo del autor que ha realizado un cambio. Para ello podemos configurarlos de dos formas distintas:
@@ -1291,8 +1299,9 @@ Hay que tener cuidado a la hora de trabajar con los formularios si necesitamos u
     ModelMutipleChoiceField en lugar de MultipleChoiceField.
 
 ![image](https://user-images.githubusercontent.com/9322398/50795464-9c847480-12ce-11e9-94a8-b838efbe7bf2.png)
+
 <p align="center">
-  <b>Imagen 73</b>:
+  <b>Imagen 80</b>: Ejemplo de código
 </p>
 
 ### Versiones de las imágenes utilizadas en docker-compose.yml
@@ -1300,8 +1309,9 @@ Hay que tener cuidado a la hora de trabajar con los formularios si necesitamos u
 Al hacer uso del script generado para realizar el despliegue de docker, se produce un error, el cual nos informa que la base de datos postgreSQL no tiene una versión válida. Pero estos errores no han sido por el script.
 
 ![image](https://user-images.githubusercontent.com/9322398/50798518-f12ced00-12d8-11e9-940d-117d023c824e.png)
+
 <p align="center">
-  <b>Imagen 74</b>:
+  <b>Imagen 81</b>: Versiones en docker-compose.
 </p>
 
 En determinadas máquinas Linux (no en todas) aparecen errores en el despliegue debido a que el fichero `docker-compose.yml` se descarga determinadas versiones que causan conflictos con el resto de contenedores.
@@ -1316,9 +1326,11 @@ Desconozco porque ocurre, ya que a mi me pasó y lo solucioné editando el `dock
  * **Opción 2**: opción 7 con el demonio de Docker ACTIVO en el script dockerManager.sh
 
 ![image](https://user-images.githubusercontent.com/9322398/50784727-cc238480-12ae-11e9-90f3-d17ef01c6cae.png)
+
 <p align="center">
-  <b>Imagen 75</b>:
+  <b>Imagen 82</b>: Visualizando errores en dockerManager.sh.
 </p>
+
 #### Solución:
 
 Tendréis que indicar manualmente en el `docker-compose.yml` qué versión de imagen tenéis que descargarse para que deje de dar conflicto. Eso se ve fácilmente observando los logs que devuelven los contenedores.
@@ -1326,7 +1338,8 @@ Tendréis que indicar manualmente en el `docker-compose.yml` qué versión de im
 Buscaremos una imágen en **Docker Hub** que solucione esta incidencia. En este caso, se soluciona escribiendo la versión de **[PostgreSQL 11.1-alpine](https://hub.docker.com/_/postgres)** de **[Docker Hub](https://hub.docker.com/)** en el fichero `docker-compose.yml`
 
 ![image](https://user-images.githubusercontent.com/9322398/50785278-69cb8380-12b0-11e9-985c-3d429d1a2a9b.png)
+
 <p align="center">
-  <b>Imagen 76</b>:
+  <b>Imagen 83</b>: Corrección de dockerFile.
 </p>
 
