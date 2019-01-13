@@ -44,9 +44,9 @@
 
 [Mapa de herramientas](https://github.com/decide-ganimedes-censo/decide-ganimedes-censo/wiki/Documento-del-proyecto#mapa-de-herramientas)
 
-https://github.com/decide-ganimedes-censo/decide-ganimedes-censo/wiki/Documento-del-proyecto#ejercicio-de-propuesta-de-cambio
+[Ejercicio de propuesta de cambio](https://github.com/decide-ganimedes-censo/decide-ganimedes-censo/wiki/Documento-del-proyecto#ejercicio-de-propuesta-de-cambio)
 
-https://github.com/decide-ganimedes-censo/decide-ganimedes-censo/wiki/Documento-del-proyecto#conclusiones-y-trabajo-futuro
+[Conclusiones y trabajo futuro](https://github.com/decide-ganimedes-censo/decide-ganimedes-censo/wiki/Documento-del-proyecto#conclusiones-y-trabajo-futuro)
 
 ## Resumen
 
