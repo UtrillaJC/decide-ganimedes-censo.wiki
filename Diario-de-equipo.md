@@ -22,6 +22,16 @@
      3. Se decide que todos los módulos deben trabajar con el mismo framework para maquetar CSS y con un equipo de traducción.
      4. Se discute acerca de la estructura a utilizar de los issues, los pull request y los commits. La decisión final se publicó en la wiki del repositorio padre.
 
+# 24 de Noviembre de 2018
+
+## Reunión de los coordenadores del grupo Decide-Ganimedes
+
+* **Decisiones escogidas**:
+     1. Dada a falta de conocimiento de muchos miembros de los módulos de Django, se propuso usar los apuntes de AII como apoyo.
+     2. Se habló de mejoras y possibles issues a añadir.
+     3. Se habló acerca de la organización de los forks de cada subsistema.
+     4. Se aprobó que se abriera la wiki a todos los miembros de decide-ganimedes.
+
 # 26 de noviembre de 2018
 
 * El equipo se reúne para rellenar el formulario del milestone 1 y comprobar que todo está preparado. También aprovecha para empezar a hablar acerca de qué mejoras se van a realizar en el proyecto, y se decide que David y Jesús se van a encargar de los filtros para crear censos, Marta se hará cargo del frontend de la aplicación y Juan Carlos se ocupará de las funciones de importar y exportar censos mediante archivos csv.
@@ -42,9 +52,21 @@
 
 * El equipo se reúne para rellenar el formulario del milestone 2 y comprobar que todo está preparado. Se revisa las preguntas, que los avances hechos funcionen correctamente y se apunta preguntas para hacerle al profesor acerca de los puntos que quedan por hacer, tales como Heroku y feedback acerca de posibles mejoras que añadir al proyecto.
 
+# 20 de diciembre de 2018
+
+* Un módulo no hizo un pull request de la manera correcta, lo que conllevó el fallo de todos los tests y de la aplicación en general. El proyecto no funciona y la única opción viable es hacer un retroceso en el módulo de autenticación e ir a tutoría a preguntar por posibles soluciones. 
+
 # 24 de diciembre de 2018
 
 * El equipo usa la aplicación Google Hangouts para trabajar en el proyecto, subir commits y resolver conflictos provocados por un error causado por un módulo de Decide-Ganímedes.
+
+# 28 de diciembre de 2018
+
+* Decide-Ganímedes se reúne para dar soluciones al issue #35 que afecta a todos los módulos. Se trabaja con Heroku para sacar una release, se trabaja en tareas de automatización, no se puede crear las etiquetas del proyecto y se convoca otra reunión al día siguiente para seguir trabajando en las releases.
+
+# 29 de diciembre de 2018
+
+* El equipo decide que el formato de las etiquetas sea el siguiente: vM.X.ZZZ-YYYY, donde M es el milestone, X la funcionalidad que añadamos, ZZZ el build_number de Travis e YYYY el año en el que se lance la release. Queda que el módulo Cabina suba sus cambios a Master. 
 
 # 2 de enero de 2018
 
@@ -68,4 +90,10 @@
 
 **Reunión de Ganímedes**
 
-* Los miembros de Ganímedes se reúnen para hablar acerca de los puntos que hace falta terminar, y de algunos problemas que han surgido. Se necesita arreglar el selector de idioma, el poder votar en el repositorio desplegado de Heroku, quitar el botón de panel de administración del menú principal, poner el footer más pequeño, arreglar el captcha, terminar de maquetar el CSS de los módulos faltantes y activar las librerías de Heroku. Se reparte la tarea y el equipo se pone a trabajar en ello.
+* Los miembros de Ganímedes se reúnen para hablar acerca de los puntos que hace falta terminar, y de algunos problemas que han surgido. Se necesita arreglar el selector de idioma, el poder votar en el repositorio desplegado de Heroku, quitar el botón de panel de administración del menú principal, poner el footer más pequeño, arreglar el captcha, terminar de maquetar el CSS de los módulos faltantes y activar las librerías de Heroku. Se reparte la tarea y el equipo se pone a trabajar en ello. se decide que el sábado 12 es la fecha límite para subir cambios en los repositorios.
+
+# 13 de enero de 2018
+
+**Reunión de Ganímedes**
+
+* Cierre del proyecto oficial. Valoración del trabajo y los tiempos imputados en cada tarea. El problema con el repo padre y el pull request ha hecho que nos excedamos en tiempo.
