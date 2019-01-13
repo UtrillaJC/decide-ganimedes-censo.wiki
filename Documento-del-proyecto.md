@@ -17,8 +17,9 @@ El equipo de Decide-Ganimedes-Censo ha desarrollado todo su trabajo sobre el sub
 
 ## Introducción del contexto
 
-Dentro de lo que es todo el sistema de votaciones de Decide-Ganimedes, el censo es una parte bastante importante. Este subsistema se encarga de registrar todas aquellas personas que pueden acceder **antes del comienzo** de una votación. Para simplificar el procedimiento de censado de personas se han incluido múltiples filtros que facilitan esta tarea. Además, se han implementado la importación y exportación del censo para mejorar la integración con otros sistemas y viceversa.
+Dentro de lo que es todo el sistema de votaciones de Decide-Ganimedes, el censo es una parte importante. Este subsistema se encarga de registrar todas aquellas personas que pueden acceder **antes del comienzo** de una votación. 
 
+Algunos de los cambios propuestos han consistido en simplificar el procedimiento de censado de personas se han incluido múltiples filtros que facilitan esta tarea y la importación y exportación del censo para mejorar la integración con otros sistemas y viceversa.
 
 ## Descripción del sistema
 
@@ -37,6 +38,46 @@ A continuación describimos la función que realiza cada submodulo:
  - **Mixnet**: encargada de la parte criptográfica. Consiste en una red de ordenadores (1 a n) que comparten una clave en la que sólo se podrán descifrar los votos una vez todos se pongan de acuerdo.
  - **PostProc**: en este módulo, una vez que se tienen los votos, se aplican una serie de reglas que generan un resultado coherente. Las reglas que se apliquen pueden ser muy variadas (simple, ley de paridad, ley de d'Hondt,...).
  - **Visualización**: se encarga principalmente del frontend de la aplicación en donde mostramos los resultados obtenidos mediante gráficas o tablas).
+
+### Mejoras implementados
+
+Aunque ya se ha definido en otras secciones, en el subsistema censo se han implementado las siguientes mejoras:
+
+- **Filtros avanzados:**: para simplificar la elaboración del censo para una votación, se han implementado múltiples filtros que realizan esta tarea por nosotros. Algunos de estos filtros son por edad, por sexo y un filtrado personalizado que permite utilizar varios de estos filtros.
+
+  <p align="center">
+  <img src="https://user-images.githubusercontent.com/9322398/51086760-ecd65900-174a-11e9-949c-5edd85e3e19c.png">
+</p>
+
+  <p align="center">
+  <img width="70%" heigth="70%" src="https://user-images.githubusercontent.com/9322398/51086827-70904580-174b-11e9-83cb-7ccbb41a73dc.png">
+</p>
+
+  <p align="center">
+  <img width="70%" heigth="70%" src="https://user-images.githubusercontent.com/9322398/51086901-6b7fc600-174c-11e9-8562-902d93835060.png">
+</p>
+
+- **Importación y exportación de censos**: para poder gestionar mejor los censos de la aplicación, se ha implementado la importación y exportación de censos en un fichero CSV. 
+
+  <p align="center">
+  <img src="https://user-images.githubusercontent.com/9322398/51086804-30c95e00-174b-11e9-8033-99572deec42d.png">
+</p>
+
+  <p align="center">
+  <img width="70%" heigth="70%" src="https://user-images.githubusercontent.com/9322398/51086853-c1a03980-174b-11e9-8e6b-c4b3add10cdc.png">
+</p>
+
+- **Script de gestión de Docker**: para mejorar la gestión de los contenedores de docker, se ha desarrollado el script `dockerManager.sh` que simplifica el proceso en gran medida:
+
+  <p align="center">
+  <img src="https://user-images.githubusercontent.com/9322398/51086698-15118800-174a-11e9-8e87-306abfe8b447.png">
+</p>
+
+- **Internacionalización del censo en varios idiomas: español, inglés y catalán**
+
+- **Mejorado frontend del censo utilizando materialize**
+
+- **Correcciones del Dockerfile principal**
 
 ## Planificación del proyecto
 
