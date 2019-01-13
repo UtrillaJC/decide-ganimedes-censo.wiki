@@ -1,4 +1,4 @@
-En este ejercicio describiremos el procedimiento a seguir de un cambio en Decide-Ganimedes-Censo. Para ello, hemos seleccionado el issue Importación de censo mediante archivos csv (issue [#1](https://github.com/decide-ganimedes-censo/decide-ganimedes-censo/issues/1)). 
+En este ejercicio describiremos el procedimiento a seguir de un cambio en Decide-Ganimedes-Censo. Para ello, hemos seleccionado el issue **Importación de censo mediante archivos csv** (issue [#1](https://github.com/decide-ganimedes-censo/decide-ganimedes-censo/issues/1)). 
 
 Los pasos que hemos seguido para la su implementación son los siguientes:
 
