@@ -7,36 +7,6 @@
 ## Miembros del grupo
 
 * [Ortiz Calleja, Jesús](https://github.com/Iriabow): 5
-￼
-
-Fuente: Integración continua y despliegue continuo
-
-Travis CI es un servicio de integración continua distribuido y alojado que se utiliza para crear y probar proyectos de software alojados en GitHub sin coste alguno. Ha sido utilizado para ejecutar los test unitarios, crear las releases del proyecto y "ordenar" a Heroku que comience el proceso de despliegue.
-
-Heroku .
-
-Docker es un software de gestión de contenedores que construye (build) y despliega nuestro código en local. Aunque por defecto el código se descarga desde Github (a través de una URL en el Dockerfile) no lo hemos utilizado de esta forma. En su lugar, utilizamos el código almacenado en local y para ello se ha modificado el Dockerfile y la ubicación de determinados ficheros. Las modificaciones ya están integradas en el código.
-
-Otra forma de despliegue en local es utilizando el entorno de desarrollo PyCharm. Para más información, véase el apartado [https://github.com/decide-ganimedes-censo/decide-ganimedes-censo/wiki/Documento-del-proyecto#entorno-de-desarrollo](Entorno de Desarrollo).
-
- Add a custom footer
- Pages 11
-￼
-Find a Page…
-Home
-Diario de equipo
-Documento del proyecto
-Gestión de incidencias (Provisional)
-Gestión de ramas (Provisional)
-Gestión del código (Provisional)
-Horas por tarea (David)
-Horas por tarea (Jesús)
-Horas por tarea (Marta)
-Horas por tarea (Utri)
-Lecciones aprendidas (Brainstorming)
- Add a custom sidebar
-Clone this wiki locally
-
 * [Ramírez González, Marta](https://github.com/chainwarden16): 5
 * [Romero Esparraga, David](https://github.com/davidromesp): 5
 * [Utrilla Martín, Juan Carlos](https://github.com/UtrillaJC): 5
@@ -419,8 +389,8 @@ Además, gracias a que GitHub ofrece integración con otros servicios externos q
   
 **Travis CI** es un servicio de integración continua distribuido y alojado que se utiliza para crear y probar proyectos de software alojados en GitHub sin coste alguno. Ha sido utilizado para ejecutar los test unitarios, crear las releases del proyecto y "ordenar" a **Heroku** que comience el proceso de despliegue.  
 
-**Heroku** es una infraestructura de tipo [PaaS](https://en.wikipedia.org/wiki/Platform_as_a_service) que nos ofrece una plataforma de desarrollo con la que interactuamos. La idea básica es que los desarrolladores suban sus aplicaciones y que Heroku se encargue de la configuración de forma "automática". Se integra con GitHub a través de un "[webhook](https://developer.github.com/webhooks/)" y se ejecuta cuando se produce un cambio en una rama especifica (en nuestro caso, la rama release).
+**Heroku** .
 
 **Docker** es un software de gestión de contenedores que construye (_build_) y despliega nuestro código en local. Aunque por defecto el código se descarga desde Github (a través de una URL en el Dockerfile) no lo hemos utilizado de esta forma. En su lugar, utilizamos el código almacenado en local y para ello se ha modificado el Dockerfile y la ubicación de determinados ficheros. Las modificaciones ya están integradas en el código. 
 
-Otra forma de despliegue en local es utilizando el entorno de desarrollo PyCharm. Para más información, véase el apartado [Entorno de Desarrollo](https://github.com/decide-ganimedes-censo/decide-ganimedes-censo/wiki/Documento-del-proyecto#entorno-de-desarrollo). 
+Otra forma de despliegue en local es utilizando el entorno de desarrollo PyCharm. Para más información, véase el apartado [https://github.com/decide-ganimedes-censo/decide-ganimedes-censo/wiki/Documento-del-proyecto#entorno-de-desarrollo](Entorno de Desarrollo). 
