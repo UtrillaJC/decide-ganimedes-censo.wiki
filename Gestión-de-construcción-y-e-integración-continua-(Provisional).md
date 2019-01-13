@@ -9,7 +9,7 @@ Una vez construido ejecuta los test para comprobar que la integración de los ca
 El proceso constaría de de los siguientes pasos simplificados:
 
 * Travis se encarga de configurar el sistema operativo y las dependecias del sistema necesarias en su servidor.
-* Se instalan la dependencias indicadas en el fichero [requirements.txt](https://github.com/decide-ganimedes-censo/decide-ganimedes-censo/blob/master/requirements.txt)
+* Se instalan la dependencias de python indicadas en el fichero [requirements.txt](https://github.com/decide-ganimedes-censo/decide-ganimedes-censo/blob/master/requirements.txt)
 * Se configura la base de datos.
 * Se realizan la migraciones de Django.
 * Se ejecutan los test.
