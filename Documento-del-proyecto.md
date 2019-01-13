@@ -448,9 +448,10 @@ Debido a que al comienzo de la asignatura  tuvimos problemas a la hora de utiliz
 Para simplificar el despliegue de los contenedores de Docker utilizamos la herramienta [docker-compose](https://docs.docker.com/compose/). Esto junto a las modificaciones del Dockerfile y el script dockerManager.sh nos permite mejorar la automatización.
 
 [POR TERMINAR] 
+
 ## Gestión de incidencias
 
-Hemos gestionado las incidencias a través de las issues de Github. Por regla general, cada issue se debe asociar a una tarea concreta (bug, funcionalidad, etc) y se incluye en un tablero Kanban, que controla el estado en el que se encuentra cada una. Cada estado se define una columna del tablero Kanban. 
+Hemos gestionado las incidencias a través de las issues de Github. Por regla general, cada issue se debe asociar a una tarea concreta (bug, funcionalidad, etc) y se incluye en un [tablero Kanban](https://github.com/decide-ganimedes-censo/decide-ganimedes-censo/projects/3), que controla el estado en el que se encuentra cada una. Cada estado se define en una columna del tablero Kanban. 
 ![issues](https://user-images.githubusercontent.com/19238184/51087848-c8817900-1758-11e9-82ce-82bb26c45b52.png)
 
 A continuación detallamos cada una de ellas:
@@ -461,20 +462,24 @@ A continuación detallamos cada una de ellas:
 * **Pendiente de subir a master (censo)**: tareas que están pendiente de subir a la rama principal de censo (master).  
 * **Pendiente Pull-Request**: tareas que están preparadas para ser subidas al repositorio principal (decide-ganimedes).
 * **En decide-ganimedes (master)**: tareas que están subidas al fork principal (decide-ganimedes).
-  
-![kanban1](https://user-images.githubusercontent.com/19238184/51087858-e058fd00-1758-11e9-942e-8a7412bea6ca.png)
 
-![kanban2](https://user-images.githubusercontent.com/19238184/51087863-e8b13800-1758-11e9-8e8a-6f1913c92884.png)
+  <p align="center">
+  <img src="https://user-images.githubusercontent.com/19238184/51087858-e058fd00-1758-11e9-942e-8a7412bea6ca.png">
+  <img src="https://user-images.githubusercontent.com/19238184/51087863-e8b13800-1758-11e9-8e8a-6f1913c92884.png">
+</p>
 
-En cuanto a el título de cada issue, el grupo decide-ganimedes ha establecido que deben ser breve y conciso, teniendo que llevar una descripción que describa el problema con el suficiente detalle como para que alguien ajeno pueda abordarlo.
+En cuanto al título de cada issue, el grupo Decide-Ganimedes ha establecido que una issue debe ser breve y concisa, pudiendo llevar una descripción opcional que describa el problema con el suficiente detalle como para que alguien ajeno pueda abordarlo.
 
 Las etiquetas utilizadas vienen definidas en [decide-ganimedes](https://github.com/decide-ganimedes/decide-ganimedes/wiki/Documento-del-proyecto#etiquetas-prioridades-y-tipos). 
 
-Si fuera necesario los miebros del equipo comentarán lo que crean necesario en la issue, siendo explicativos y concisos, evitando repeticiones y comentarios irrelevantes.
+Si fuera necesario los miembros del equipo comentarán lo que crean necesario en la issue, siendo lo más explicativos y concisos posible, evitando repeticiones y comentarios irrelevantes.
 
-![comentarios](https://user-images.githubusercontent.com/19238184/51087904-7d1b9a80-1759-11e9-809f-52d3d01e6195.png)
+  <p align="center">
+  <img src="https://user-images.githubusercontent.com/9322398/51088103-fae0a580-175b-11e9-8a80-0d5c12ec6995.png">
+  <img src="https://user-images.githubusercontent.com/19238184/51087904-7d1b9a80-1759-11e9-809f-52d3d01e6195.png">
+</p>
 
-En caso de que una issue sea invalida se etiquetará como invalida, duplicada si estuviera duplicada, se cerrará y se sacará del tablero kanban.
+En caso de que una issue sea invalida se etiquetará como invalida, duplicada si estuviera duplicada, se cerrará y se sacará del tablero Kanban.
 
 ![invalido](https://user-images.githubusercontent.com/19238184/51087918-b6540a80-1759-11e9-98e6-e908ce7c80a5.png)
 
