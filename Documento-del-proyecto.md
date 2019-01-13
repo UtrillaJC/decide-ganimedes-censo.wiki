@@ -528,16 +528,49 @@ El issue se cierra cuando una tarea se incluye en la columna _**En decide-ganime
 
 ## Gestión de depuración
 
-En un sistema de información pueden surgir errores muy variados. En cualquier caso, el comienzo de gestión de un error consiste en crear una issue en GitHub al que le asignamos la etiqueta _Bug_ para informar al resto del subsistema.
+### Procedimiento a seguir
+
+#### Origen de los errores
+
+En un sistema de información pueden surgir errores muy variados: error en el código de PyCharm, logs de Travis, Heroku y Docker. A continuación se muestran algunos ejemplos:
+
+  <p align="center">
+  <img src="https://user-images.githubusercontent.com/19238184/51089902-9b42c400-1774-11e9-9dd5-60df9e0a6cb8.png">
+</p>
+
+  <p align="center">
+  Imágen XX: log de error en Travis
+</p>
+
+  <p align="center">
+  <img src="https://user-images.githubusercontent.com/19238184/51089904-a7c71c80-1774-11e9-8a3c-0cdffed600ff.png">
+</p>
+
+  <p align="center">
+  Imágen XX: log de error en Heroku
+</p>
+
+
+#### Informando a los distintos miembros del equipo
+
+Independientemente del tipo de error, el comienzo de gestión de un error consiste en crear una issue en GitHub al que le asignamos la etiqueta _Bug_ para informar al resto del subsistema.
 
 Una vez creada, si fuese necesario, comienza la comunicación con el equipo para su resolución, en el que se realizan preguntas de la forma más detallada posible (añadiendo imágenes, enlaces, ...). 
 
 Ahora bien, si un bug afecta a todo el sistema. El coordinador de Decide-Ganimedes-Censo extenderá una issue al repositorio padre haciendo referencia al repositorio hijo tal y como podemos ver en el siguiente ejemplo:
 
-- **Issue del repositorio hijo:** clic [aquí](https://github.com/decide-ganimedes/decide-ganimedes/issues/63).
-- **Issue del repositorio padre:** clic [aquí](https://github.com/decide-ganimedes-censo/decide-ganimedes-censo/issues/26).
+- **Issue del repositorio padre:** clic [aquí](https://github.com/decide-ganimedes/decide-ganimedes/issues/63).
+- **Issue del repositorio hijo:** clic [aquí](https://github.com/decide-ganimedes-censo/decide-ganimedes-censo/issues/26).
 
 Para más información sobre cómo gestionar un issue, consulte el apartado [gestión de incidencias](https://github.com/decide-ganimedes-censo/decide-ganimedes-censo/wiki/Documento-del-proyecto#gesti%C3%B3n-de-incidencias).
+
+#### Depuración del código 
+
+
+
+
+
+Para más informació 
 
 PENDIENTE: Bug en las issues (etiquetas) y logs de Travis, Heroku y Docker. Mensajes del debbuger de PyCharm y Django. 
 
