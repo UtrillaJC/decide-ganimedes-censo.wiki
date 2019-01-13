@@ -327,16 +327,19 @@ La configuración de cada entorno de desarrollo depende del sistema operativo qu
 - **Paso 1**: copiamos el contenido de la licencia de PyCharm.
 
     ![image](https://user-images.githubusercontent.com/9322398/50971248-d5e1fd80-14e3-11e9-800d-12b4d3d7dd31.png)
+
 <p align="center">
-  <b>Imagen 14</b>:
+  <b>Imagen 14</b>: Contenido de la licencia.
 </p>
+
 - **Paso 2**: pegaremos la licencia abriendo el entorno de desarrollo en Help > Register > Activation code
 
   <p align="center">
   <img src="https://user-images.githubusercontent.com/9322398/50971577-9c5dc200-14e4-11e9-9bb4-abff98f6ab56.png">
 </p>
+
 <p align="center">
-  <b>Imagen 15</b>:
+  <b>Imagen 15</b>: Añadiendo la licencia a Pycharm.
 </p>
 
 #### Instalación de PyCharm Professional 18.04 sobre Ubuntu 18.04 Bionic Beaver [x64]: 
@@ -346,9 +349,11 @@ La configuración de cada entorno de desarrollo depende del sistema operativo qu
   * Usando la tienda de Software de Ubuntu:
 
     ![image](https://user-images.githubusercontent.com/9322398/50967594-d32ddb00-14d8-11e9-833a-2b9fa96fa2e0.png)
+
 <p align="center">
-  <b>Imagen 15</b>:
+  <b>Imagen 16</b>:Instalación de Pycharm.
 </p>
+
    * Mediante interfaz de comandos: 
 
          sudo snap install pycharm-professional --classic
@@ -369,56 +374,69 @@ Una vez descargado el archivo de instalación de Pycharm Professional de su pág
   <p align="center">
   <img src="https://user-images.githubusercontent.com/32366797/51077245-f0fb6b80-16a3-11e9-9e23-f65f6dc1931f.PNG">
 </p>
+
 <p align="center">
-  <b>Imagen 16</b>:
+  <b>Imagen 17</b>: Bienvenida de instalación de Pycharm.
 </p>
+
 - **Paso 2**:  en el caso de tener PyCharm ya instalado, nos aparecerá la siguiente ventana, por si queremos desinstalar la versión que tenemos ya instalada:
 
   <p align="center">
   <img src="https://user-images.githubusercontent.com/32366797/51077248-01134b00-16a4-11e9-9e49-ade75e20c02d.PNG">
 </p>
+
 <p align="center">
-  <b>Imagen 17</b>:
+  <b>Imagen 18</b>: Seleccionando la ruta de instalación.
 </p>
+
 - **Paso 3**: elegimos la carpeta donde queremos instalar PyCharm y hacemos click en _Next_:
 
   <p align="center">
   <img src="https://user-images.githubusercontent.com/32366797/51077249-01abe180-16a4-11e9-9c75-d75bea528ece.PNG">
 </p>
+
 <p align="center">
-  <b>Imagen 18</b>:
+  <b>Imagen 19</b>: Seleccionando ruta de instalación 2.
 </p>
+
 - **Paso 4**: nos aparecerá una ventana de opciones de instalación, en la que podremos añadir enlaces directos, añadir PATHS, etc. Pulsamos en _Next_ para continuar:
 
   <p align="center">
   <img src="https://user-images.githubusercontent.com/32366797/51077250-040e3b80-16a4-11e9-8d1e-97ec2541bd5b.PNG">
 </p>
+
 <p align="center">
-  <b>Imagen 19</b>:
+  <b>Imagen 20</b>: Opciones de instalación.
 </p>
+
 - **Paso 5**: Ahora escogemos la carpeta donde instalaremos JetBrains, donde PyCharm irá dentro, y hacemos click en _Install_:
 
   <p align="center">
   <img src="https://user-images.githubusercontent.com/32366797/51077251-053f6880-16a4-11e9-950c-739f9cdd7349.PNG">
 </p>
+
 <p align="center">
-  <b>Imagen 20</b>:
+  <b>Imagen 21</b>: Eligiendo el menú de inicio.
 </p>
+
 - **Paso 6**: esperamos que la instalación se complete:
 
   <p align="center">
   <img src="https://user-images.githubusercontent.com/32366797/51077252-06709580-16a4-11e9-85f2-b21cc8b2ffef.PNG">
 </p>
+
 <p align="center">
-  <b>Imagen 21</b>:
-</p>
+  <b>Imagen 22</b>: Progreso de instalación.
+</p> 
+
 - **Paso 7**: Ya tenemos Pycharm instalado, podemos ejecutar PyCharm automáticamente marcando _Run PyCharm_ y haciendo click en _Finish_:
 
   <p align="center">
   <img src="https://user-images.githubusercontent.com/32366797/51077253-07a1c280-16a4-11e9-882d-81c4e9f857b3.PNG">
 </p>
+
 <p align="center">
-  <b>Imagen 22</b>:
+  <b>Imagen 23</b>: Instalación finalizada.
 </p>
 
 ### Instalación de Sublime Text 3.1.1
@@ -445,8 +463,9 @@ Para ello, realizaremos los siguientes pasos
 - **Paso 1**: copiamos la [URL del repositorio](https://github.com/decide-ganimedes-censo/decide-ganimedes-censo.git) haciendo clic sobre el botón _Clone or Download_.
 
     ![image](https://user-images.githubusercontent.com/9322398/50982833-5a417a00-14fe-11e9-98a4-89222e4b0087.png)
+
 <p align="center">
-  <b>Imagen 23</b>:
+  <b>Imagen 24</b>:
 </p>
 - **Paso 2**: desde la terminal de comandos y desde la ubicación de nuestro PC donde queremos clonar el proyecto ejecutaremos el siguiente comando.
 
