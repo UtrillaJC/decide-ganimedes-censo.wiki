@@ -17,9 +17,27 @@ El equipo de Decide-Ganimedes-Censo ha desarrollado todo su trabajo sobre el sub
 
 ## Introducción del contexto
 
-Dentro de lo que es todo el sistema de votaciones de Decide-Ganimedes, el censo es una parte bastante importante. Este subsistema se encarga de registrar todas aquellas personas que pueden acceder **antes del comienzo** de una votación. Para simplificar el procedimiento de censado de personas se han incluido múltiples filtros que facilitan esta tarea. Además, si se requiere que un censo se exporten a otros sistemas y viceversa se han añadido funciones de importación y exportación del censo.  
+Dentro de lo que es todo el sistema de votaciones de Decide-Ganimedes, el censo es una parte bastante importante. Este subsistema se encarga de registrar todas aquellas personas que pueden acceder **antes del comienzo** de una votación. Para simplificar el procedimiento de censado de personas se han incluido múltiples filtros que facilitan esta tarea. Además, se han implementado la importación y exportación del censo para mejorar la integración con otros sistemas y viceversa.
+
 
 ## Descripción del sistema
+
+La aplicación de Decide-Ganimedes es una aplicación basada en el framework de [Django](https://www.djangoproject.com/) que ha sido desarrollado para la realización de votaciones. Se subdivide en múltiples módulos interconectados entre sí a través de una API. En el siguiente pueden visulizar todos los submodulos que participan:
+
+<p align="center">
+  <img width="60%" heigth="60%" src="https://user-images.githubusercontent.com/9322398/51086094-60279d00-1742-11e9-8d23-c1d42f092876.png">
+</p>
+
+A continuación describimos la función que realiza cada submodulo:
+
+ - **Autenticación**: controla toda la autenticación del sistema y sus votantes. 
+ - **Votación**: gestiona cada una de las votaciones que se van a realizar en el sistema y su estado (iniciada, finalizada, ...) y recuenta los resultados.
+ - **Census**: controla quien vota y quien ha votado mientras una votación esté abierta.
+ - **Cabina**:
+ - **Mixnet**:
+ - **PostProc**:
+ - **Visualización**:
+ - **Store**: 
 
 ## Planificación del proyecto
 
