@@ -570,15 +570,9 @@ Otra forma de despliegue en local es utilizando el entorno de desarrollo PyCharm
 ### Rama de desarrollo en Git
 A la hora de utilizar Git, deberíamos haber creado una rama de desarrollo para fusionar los cambios de las ramas de cada miembro del grupo decide-ganimedes-censo y no combinarlo directamente con master. De esa forma, master estará siempre estable y en la rama de trabajo podremos combinar los cambios de funcionalidades parcialmente implementadas.
 
-***
-
 ### No añadir identificadores de los issues en los mensajes de los commits
 
 Al principio se decidió que para mejorar la gestión de los issues en Docker, se añadiría una referencia de dicho issue en el mensaje de cada commit. Si es para un proyecto que no tiene ningún fork  puede ser una buena solución. El problema viene cuando dichos commits se suben al fork principal, ya que dichos issues hacen referencia al commit hijo y no al commit padre, por lo que al comprobar con qué issue corresponde, solo buscará issues en el fork en el que se encuentre, es decir, si estamos en un fork padre y miramos el issue en el commit, este hará una mala referencia pensando que es un issue del padre y no del hijo.
-
-
-***
-
 
 ### Comprendiendo el significado de Pull Request
 
@@ -591,9 +585,6 @@ Un Pull Repuest no es más que una solicitud para que el propietario se baje tus
 **Aunque no fue nuestro caso, el problema que tuvieron algunos subgrupos de decide-ganimedes fue que al final del 2º Milestone hacían Pull-Request para descargar los datos y commits directamente sobre el fork principal, provocando múltiples errores.**
 
 ![Schema](https://raw.githubusercontent.com/Iriabow/pepe/master/rick.jpg)
-
-
-***
 
 ### Configurar correctamente el usuario e email de Git
 A varios de nosotros nos ha ocurrido que por falta de experiencia con la herramienta Git que los commits no aparecían con los autores correctos, provocando que las líneas de código no se contabilizasen de forma adecuada.
@@ -630,10 +621,6 @@ Si queremos borrar cualquiera de los datos añadidos ejecutamos los siguientes c
     git config --global --unset user.name
     git config --global --unset user.email
 
-
-***
-
-
 ### Formularios y QuerySet
 Hay que tener cuidado a la hora de trabajar con los formularios si necesitamos una serie de atributos. De no utilizarse, provocarán errores a la hora de hacer makemigrations y migrate. Para su correcto funcionamiento debemos usar los siguientes campos:
 
@@ -642,8 +629,6 @@ Hay que tener cuidado a la hora de trabajar con los formularios si necesitamos u
 
 ![image](https://user-images.githubusercontent.com/9322398/50795464-9c847480-12ce-11e9-94a8-b838efbe7bf2.png)
 
-
-***
 
 ### Versiones de las imágenes utilizadas en docker-compose.yml
 
