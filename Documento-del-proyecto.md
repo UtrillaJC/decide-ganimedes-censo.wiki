@@ -17,6 +17,8 @@ El equipo de Decide-Ganimedes-Censo ha desarrollado todo su trabajo sobre el sub
 
 ## Introducción del contexto
 
+Dentro de lo que es todo el sistema de votaciones de Decide-Ganimedes, el censo es una parte bastante importante. Este subsistema se encarga de registrar todas aquellas personas que pueden acceder **antes del comienzo** de una votación. Para simplificar el procedimiento de censado de personas se han incluido múltiples filtros que facilitan esta tarea. Además, si se requiere que un censo se exporten a otros sistemas y viceversa se han añadido funciones de importación y exportación del censo.  
+
 ## Descripción del sistema
 
 ## Planificación del proyecto
