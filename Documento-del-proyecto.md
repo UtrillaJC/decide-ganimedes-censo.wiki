@@ -78,7 +78,7 @@ Aunque ya se ha definido en otras secciones, en el subsistema censo se han imple
   <img src="https://user-images.githubusercontent.com/9322398/51086698-15118800-174a-11e9-8e87-306abfe8b447.png">
 </p>
 
-- **Internacionalización del censo en varios idiomas: español, inglés y catalán**: esta mejora ha sido implementada por [Jesús Ortiz](https://github.com/Iriabow) en colaboración con el resto de subgrupos.
+- **Internacionalización del censo en varios idiomas: español, inglés y catalán**: esta mejora ha sido implementada por [Jesús Ortiz](https://github.com/Iriabow) en colaboración con el resto de subgrupos a partir de las [librerías de internacionalización de Django](https://docs.djangoproject.com/es/2.1/topics/i18n/translation/).
 
   <p align="center">
   <img src="https://user-images.githubusercontent.com/9322398/51087178-c830b000-174f-11e9-9dea-7511f2a52bc8.png">
