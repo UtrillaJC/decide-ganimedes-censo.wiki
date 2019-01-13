@@ -73,7 +73,7 @@ Aunque ya se ha definido en otras secciones, en el subsistema censo se han imple
   <img src="https://user-images.githubusercontent.com/9322398/51086698-15118800-174a-11e9-8e87-306abfe8b447.png">
 </p>
 
-- **Internacionalización del censo en varios idiomas: español, inglés y catalán**
+- **Internacionalización del censo en varios idiomas: español, inglés y catalán**: esta mejora ha sido implementada por [Jesús Ortiz](https://github.com/Iriabow) en colaboración con el resto de subgrupos.
 
 - **Mejorado frontend del censo utilizando materialize**: esta mejora ha sido implementada por [Marta Ramírez](https://github.com/chainwarden16).
 
