@@ -529,7 +529,7 @@ Para facilitar la compresión de cómo se actualiza el código tanto el proyecto
 ![Schema](https://raw.githubusercontent.com/Iriabow/pepe/master/rick.jpg)
 
 
-No es nada recomendable hacer pull requests desde el proyecto padre a los hijos, pues no tienen sentido a nivel conceptual. La pull request se debe reserva para hacerla desde los hijos al padre y actualizar los forks hijos haciendo uso de git como aparece en el esquema.
+No es nada recomendable hacer pull requests desde el proyecto padre a los hijos, pues no tienen sentido a nivel conceptual. La pull request se debe reserva para hacerla desde los hijos al padre y actualizar los forks hijos haciendo uso de git como aparece en el esquema. Esto se explica mejor en las [Conclusiones](https://github.com/decide-ganimedes-censo/decide-ganimedes-censo/wiki/Documento-del-proyecto#conclusiones-y-trabajo-futuro) .
 
 ## Mapa de herramientas
 
