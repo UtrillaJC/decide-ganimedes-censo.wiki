@@ -29,6 +29,10 @@ La aplicación de Decide-Ganimedes es una aplicación basada en el framework de 
   <img width="60%" heigth="60%" src="https://user-images.githubusercontent.com/9322398/51086094-60279d00-1742-11e9-8d23-c1d42f092876.png">
 </p>
 
+<p align="center">
+  <b>Fuente:</b> <a href="https://1984.lsi.us.es/wiki-egc/images/egc/6/6e/00-Decide1718.pdf">Esquema general de la aplicación</a>
+</p>
+
 A continuación describimos la función que realiza cada submodulo:
 
  - **Auth**: controla toda la autenticación del sistema y sus votantes. 
@@ -462,3 +466,8 @@ Además, gracias a que GitHub ofrece integración con otros servicios externos q
 **Docker** es un software de gestión de contenedores que construye (_build_) y despliega nuestro código en local. Aunque por defecto el código se descarga desde Github (a través de una URL en el Dockerfile) no lo hemos utilizado de esta forma. En su lugar, utilizamos el código almacenado en local y para ello se ha modificado el Dockerfile y la ubicación de determinados ficheros. Las modificaciones ya están integradas en el código. 
 
 Otra forma de despliegue en local es utilizando el entorno de desarrollo PyCharm. Para más información sobre este tipo de despliegue, véase el apartado [Entorno de Desarrollo](https://github.com/decide-ganimedes-censo/decide-ganimedes-censo/wiki/Documento-del-proyecto#entorno-de-desarrollo). 
+
+## Ejercicio de propuesta de cambio
+
+## Conclusiones de trabajo futuro
+
