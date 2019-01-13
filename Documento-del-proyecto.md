@@ -393,4 +393,4 @@ Además, gracias a que GitHub ofrece integración con otros servicios externos q
 
 **Docker** es un software de gestión de contenedores que construye (_build_) y despliega nuestro código en local. Aunque por defecto el código se descarga desde Github (a través de una URL en el Dockerfile) no lo hemos utilizado de esta forma. En su lugar, utilizamos el código almacenado en local y para ello se ha modificado el Dockerfile y la ubicación de determinados ficheros. Las modificaciones ya están integradas en el código. 
 
-Otra forma de despliegue en local es utilizando el entorno de desarrollo PyCharm. Para más información, véase el apartado [Entorno de Desarrollo](https://github.com/decide-ganimedes-censo/decide-ganimedes-censo/wiki/Documento-del-proyecto#entorno-de-desarrollo). 
+Otra forma de despliegue en local es utilizando el entorno de desarrollo PyCharm. Para más información sobre este tipo de despliegue, véase el apartado [Entorno de Desarrollo](https://github.com/decide-ganimedes-censo/decide-ganimedes-censo/wiki/Documento-del-proyecto#entorno-de-desarrollo). 
