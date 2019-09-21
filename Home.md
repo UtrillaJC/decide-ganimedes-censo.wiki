@@ -9,6 +9,3 @@
 ### Índice:
 
 * [Portada](https://github.com/Iriabow/decide-ganimedes-censo/wiki/Portada)
-* [Gestión de incidencias](https://github.com/decide-ganimedes-censo/decide-ganimedes-censo/wiki/Gesti%C3%B3n-de-incidencias-(Provisional))
-* [Gestión de ramas](https://github.com/decide-ganimedes-censo/decide-ganimedes-censo/wiki/Gesti%C3%B3n-de-ramas-(Provisional))
-* [Gestión de código](https://github.com/decide-ganimedes-censo/decide-ganimedes-censo/wiki/Gesti%C3%B3n-del-c%C3%B3digo-(Provisional))
